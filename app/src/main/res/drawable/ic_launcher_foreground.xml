@@ -1,0 +1,17 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Sun -->
+    <path
+        android:fillColor="#E69F00"
+        android:pathData="M54,30m-16,0a16,16 0,1 1,32 0a16,16 0,1 1,-32 0" />
+    <!-- Leaf / garden sprout -->
+    <path
+        android:fillColor="#009E73"
+        android:pathData="M30,78 C30,62 46,58 54,66 C62,58 78,62 78,78 Z" />
+    <path
+        android:fillColor="#0072B2"
+        android:pathData="M52,66 L56,66 L56,80 L52,80 Z" />
+</vector>

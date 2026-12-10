@@ -1,0 +1,4971 @@
+{
+  "grade": 1,
+  "topics": [
+    {
+      "id": "g1_tr_1",
+      "grade": 1,
+      "subject": "TURKISH",
+      "title": "Sesler ve Heceler",
+      "summaryText": "Harfleri birleştirerek heceler ve kelimeler oluştururuz. Örnek: e + l = el, el + ma = elma.",
+      "ttsSummary": "Harfleri birleştirerek heceler ve kelimeler oluştururuz. Örnek: e + l = el, el + ma = elma.",
+      "mascotTip": "Harfleri yavaşça seslendirerek birleştirelim!",
+      "imageKey": ""
+    },
+    {
+      "id": "g1_mat_1",
+      "grade": 1,
+      "subject": "MATH",
+      "title": "Toplama ve Çıkarma",
+      "summaryText": "İki grubu bir araya getirdiğimizde toplama yaparız (+). Eksildiğinde çıkarma yaparız (-).",
+      "ttsSummary": "İki grubu bir araya getirdiğimizde toplama yaparız (+). Eksildiğinde çıkarma yaparız (-).",
+      "mascotTip": "Parmaklarınla veya nesnelerle sayabilirsin!",
+      "imageKey": ""
+    },
+    {
+      "id": "g1_hb_1",
+      "grade": 1,
+      "subject": "LIFE_SCIENCE",
+      "title": "Okulum ve Güvenlik",
+      "summaryText": "Trafik ışıklarında kırmızı dur, sarı hazırlan, yeşil geç demektir.",
+      "ttsSummary": "Trafik ışıklarında kırmızı dur, sarı hazırlan, yeşil geç demektir.",
+      "mascotTip": "Kurallar hepimizi güvende tutar!",
+      "imageKey": ""
+    },
+    {
+      "id": "g1_ing_1",
+      "grade": 1,
+      "subject": "ENGLISH",
+      "title": "Colors & Numbers",
+      "summaryText": "Red = Kırmızı, Blue = Mavi, Yellow = Sarı. One = 1, Two = 2, Three = 3.",
+      "ttsSummary": "Red = Kırmızı, Blue = Mavi, Yellow = Sarı. One = 1, Two = 2, Three = 3.",
+      "mascotTip": "İngilizce kelimeleri sesli dinleyip tekrar edelim!",
+      "imageKey": ""
+    },
+    {
+      "id": "g1_gm_1",
+      "grade": 1,
+      "subject": "ARTS_MUSIC",
+      "title": "Ana Renkler ve Ritim",
+      "summaryText": "Sarı, kırmızı ve mavi ana renklerdir. Alkışla ritim tutabiliriz.",
+      "ttsSummary": "Sarı, kırmızı ve mavi ana renklerdir. Alkışla ritim tutabiliriz.",
+      "mascotTip": "Haydi alkışla 1-2-3 ritmi tutalım!",
+      "imageKey": ""
+    }
+  ],
+  "questions": [
+    {
+      "id": "g1_q001",
+      "grade": 1,
+      "subject": "TURKISH",
+      "topic": "Hece Çalışması",
+      "difficulty": "EASY",
+      "questionText": "'Elma' kelimesi kaç heceden oluşur?",
+      "imageKey": "",
+      "ttsText": "'Elma' kelimesi kaç heceden oluşur?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correctIndex": 1,
+      "explanation": "El-ma şeklinde 2 heceden oluşur."
+    },
+    {
+      "id": "g1_q002",
+      "grade": 1,
+      "subject": "TURKISH",
+      "topic": "Harf Tanıma",
+      "difficulty": "EASY",
+      "questionText": "Aşağıdakilerden hangisi sesli (ünlü) bir harftir?",
+      "imageKey": "",
+      "ttsText": "Aşağıdakilerden hangisi sesli (ünlü) bir harftir?",
+      "options": [
+        "B",
+        "K",
+        "A",
+        "M"
+      ],
+      "correctIndex": 2,
+      "explanation": "A harfi sesli (ünlü) harflerden biridir."
+    },
+    {
+      "id": "g1_q003",
+      "grade": 1,
+      "subject": "TURKISH",
+      "topic": "Büyük-Küçük Harf",
+      "difficulty": "MEDIUM",
+      "questionText": "Cümlenin ilk harfi nasıl yazılır?",
+      "imageKey": "",
+      "ttsText": "Cümlenin ilk harfi nasıl yazılır?",
+      "options": [
+        "Küçük harfle",
+        "Büyük harfle",
+        "Sadece rakamla",
+        "Fark etmez"
+      ],
+      "correctIndex": 1,
+      "explanation": "Her cümle büyük harfle başlar."
+    },
+    {
+      "id": "g1_q004",
+      "grade": 1,
+      "subject": "MATH",
+      "topic": "Toplama",
+      "difficulty": "EASY",
+      "questionText": "4 elmaya 3 elma daha eklersek kaç elma olur?",
+      "imageKey": "",
+      "ttsText": "4 elmaya 3 elma daha eklersek kaç elma olur?",
+      "options": [
+        "6",
+        "7",
+        "8",
+        "5"
+      ],
+      "correctIndex": 1,
+      "explanation": "4 + 3 = 7 elma eder."
+    },
+    {
+      "id": "g1_q005",
+      "grade": 1,
+      "subject": "MATH",
+      "topic": "Çıkarma",
+      "difficulty": "EASY",
+      "questionText": "9 balondan 4 tanesi uçarsa geriye kaç balon kalır?",
+      "imageKey": "",
+      "ttsText": "9 balondan 4 tanesi uçarsa geriye kaç balon kalır?",
+      "options": [
+        "5",
+        "4",
+        "6",
+        "3"
+      ],
+      "correctIndex": 0,
+      "explanation": "9 - 4 = 5 balon kalır."
+    },
+    {
+      "id": "g1_q006",
+      "grade": 1,
+      "subject": "MATH",
+      "topic": "Geometrik Şekiller",
+      "difficulty": "MEDIUM",
+      "questionText": "Üç kenarı ve üç köşesi olan şekil hangisidir?",
+      "imageKey": "",
+      "ttsText": "Üç kenarı ve üç köşesi olan şekil hangisidir?",
+      "options": [
+        "Kare",
+        "Daire",
+        "Üçgen",
+        "Dikdörtgen"
+      ],
+      "correctIndex": 2,
+      "explanation": "Üçgenin 3 kenarı ve 3 köşesi vardır."
+    },
+    {
+      "id": "g1_q007",
+      "grade": 1,
+      "subject": "MATH",
+      "topic": "Örüntüler",
+      "difficulty": "HARD",
+      "questionText": "2, 4, 6, ... örüntüsünde sıradaki sayı nedir?",
+      "imageKey": "",
+      "ttsText": "2, 4, 6, ... örüntüsünde sıradaki sayı nedir?",
+      "options": [
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sayılar ikişer ikişer artıyor: 6 + 2 = 8."
+    },
+    {
+      "id": "g1_q008",
+      "grade": 1,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Trafik Kuralları",
+      "difficulty": "EASY",
+      "questionText": "Trafik lambasında hangi renk yandığında karşıya geçebiliriz?",
+      "imageKey": "",
+      "ttsText": "Trafik lambasında hangi renk yandığında karşıya geçebiliriz?",
+      "options": [
+        "Kırmızı",
+        "Sarı",
+        "Yeşil",
+        "Mavi"
+      ],
+      "correctIndex": 2,
+      "explanation": "Yeşil ışık yayalar ve araçlar için geç işaretidir."
+    },
+    {
+      "id": "g1_q009",
+      "grade": 1,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Sağlıklı Yaşam",
+      "difficulty": "MEDIUM",
+      "questionText": "Dişlerimizi günde en az kaç kez fırçalamalıyız?",
+      "imageKey": "",
+      "ttsText": "Dişlerimizi günde en az kaç kez fırçalamalıyız?",
+      "options": [
+        "Hiç",
+        "2 kez",
+        "Haftada 1",
+        "Ayda 1"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sabah ve akşam olmak üzere günde en az 2 kez fırçalamalıyız."
+    },
+    {
+      "id": "g1_q010",
+      "grade": 1,
+      "subject": "ENGLISH",
+      "topic": "Colors",
+      "difficulty": "EASY",
+      "questionText": "'Blue' kelimesinin Türkçe anlamı nedir?",
+      "imageKey": "",
+      "ttsText": "What does Blue mean?",
+      "options": [
+        "Sarı",
+        "Kırmızı",
+        "Mavi",
+        "Yeşil"
+      ],
+      "correctIndex": 2,
+      "explanation": "Blue, mavi demektir."
+    },
+    {
+      "id": "g1_q011",
+      "grade": 1,
+      "subject": "ARTS_MUSIC",
+      "topic": "Ana Renkler",
+      "difficulty": "EASY",
+      "questionText": "Aşağıdakilerden hangisi ana renklerden biridir?",
+      "imageKey": "",
+      "ttsText": "Aşağıdakilerden hangisi ana renklerden biridir?",
+      "options": [
+        "Turuncu",
+        "Mor",
+        "Kırmızı",
+        "Pembe"
+      ],
+      "correctIndex": 2,
+      "explanation": "Sarı, kırmızı ve mavi ana renklerdir."
+    },
+    {
+      "id": "g1_q012",
+      "grade": 1,
+      "subject": "MATH",
+      "topic": "Toplama",
+      "difficulty": "EASY",
+      "questionText": "2 + 6 kaç eder?",
+      "imageKey": "",
+      "ttsText": "2 + 6 kaç eder?",
+      "options": [
+        "10",
+        "6",
+        "12",
+        "8"
+      ],
+      "correctIndex": 3,
+      "explanation": "2 ile 6 toplanırsa 8 eder."
+    },
+    {
+      "id": "g1_q013",
+      "grade": 1,
+      "subject": "MATH",
+      "topic": "Çıkarma",
+      "difficulty": "EASY",
+      "questionText": "8 - 3 kaç eder?",
+      "imageKey": "",
+      "ttsText": "8 - 3 kaç eder?",
+      "options": [
+        "3",
+        "8",
+        "5",
+        "2"
+      ],
+      "correctIndex": 2,
+      "explanation": "8 sayısından 3 çıkarsak 5 kalır."
+    },
+    {
+      "id": "g1_q014",
+      "grade": 1,
+      "subject": "MATH",
+      "topic": "Toplama",
+      "difficulty": "EASY",
+      "questionText": "5 + 6 kaç eder?",
+      "imageKey": "",
+      "ttsText": "5 + 6 kaç eder?",
+      "options": [
+        "11",
+        "15",
+        "8",
+        "6"
+      ],
+      "correctIndex": 0,
+      "explanation": "5 ile 6 toplanırsa 11 eder."
+    },
+    {
+      "id": "g1_q015",
+      "grade": 1,
+      "subject": "MATH",
+      "topic": "Çıkarma",
+      "difficulty": "EASY",
+      "questionText": "9 - 5 kaç eder?",
+      "imageKey": "",
+      "ttsText": "9 - 5 kaç eder?",
+      "options": [
+        "2",
+        "1",
+        "4",
+        "6"
+      ],
+      "correctIndex": 2,
+      "explanation": "9 sayısından 5 çıkarsak 4 kalır."
+    },
+    {
+      "id": "g1_q016",
+      "grade": 1,
+      "subject": "MATH",
+      "topic": "Toplama",
+      "difficulty": "EASY",
+      "questionText": "9 + 10 kaç eder?",
+      "imageKey": "",
+      "ttsText": "9 + 10 kaç eder?",
+      "options": [
+        "24",
+        "19",
+        "26",
+        "23"
+      ],
+      "correctIndex": 1,
+      "explanation": "9 ile 10 toplanırsa 19 eder."
+    },
+    {
+      "id": "g1_q017",
+      "grade": 1,
+      "subject": "MATH",
+      "topic": "Çıkarma",
+      "difficulty": "EASY",
+      "questionText": "12 - 3 kaç eder?",
+      "imageKey": "",
+      "ttsText": "12 - 3 kaç eder?",
+      "options": [
+        "5",
+        "13",
+        "9",
+        "8"
+      ],
+      "correctIndex": 2,
+      "explanation": "12 sayısından 3 çıkarsak 9 kalır."
+    },
+    {
+      "id": "g1_q018",
+      "grade": 1,
+      "subject": "MATH",
+      "topic": "Toplama",
+      "difficulty": "EASY",
+      "questionText": "8 + 9 kaç eder?",
+      "imageKey": "",
+      "ttsText": "8 + 9 kaç eder?",
+      "options": [
+        "22",
+        "17",
+        "24",
+        "23"
+      ],
+      "correctIndex": 1,
+      "explanation": "8 ile 9 toplanırsa 17 eder."
+    },
+    {
+      "id": "g1_q019",
+      "grade": 1,
+      "subject": "MATH",
+      "topic": "Çıkarma",
+      "difficulty": "EASY",
+      "questionText": "14 - 5 kaç eder?",
+      "imageKey": "",
+      "ttsText": "14 - 5 kaç eder?",
+      "options": [
+        "9",
+        "12",
+        "5",
+        "8"
+      ],
+      "correctIndex": 0,
+      "explanation": "14 sayısından 5 çıkarsak 9 kalır."
+    },
+    {
+      "id": "g1_q020",
+      "grade": 1,
+      "subject": "MATH",
+      "topic": "Çıkarma",
+      "difficulty": "EASY",
+      "questionText": "8 - 4 kaç eder?",
+      "imageKey": "",
+      "ttsText": "8 - 4 kaç eder?",
+      "options": [
+        "4",
+        "6",
+        "2",
+        "5"
+      ],
+      "correctIndex": 0,
+      "explanation": "8 sayısından 4 çıkarsak 4 kalır."
+    },
+    {
+      "id": "g1_q021",
+      "grade": 1,
+      "subject": "MATH",
+      "topic": "Toplama",
+      "difficulty": "EASY",
+      "questionText": "2 + 4 kaç eder?",
+      "imageKey": "",
+      "ttsText": "2 + 4 kaç eder?",
+      "options": [
+        "9",
+        "7",
+        "5",
+        "6"
+      ],
+      "correctIndex": 3,
+      "explanation": "2 ile 4 toplanırsa 6 eder."
+    },
+    {
+      "id": "g1_q022",
+      "grade": 1,
+      "subject": "MATH",
+      "topic": "Çıkarma",
+      "difficulty": "EASY",
+      "questionText": "12 - 2 kaç eder?",
+      "imageKey": "",
+      "ttsText": "12 - 2 kaç eder?",
+      "options": [
+        "10",
+        "9",
+        "5",
+        "13"
+      ],
+      "correctIndex": 0,
+      "explanation": "12 sayısından 2 çıkarsak 10 kalır."
+    },
+    {
+      "id": "g1_q023",
+      "grade": 1,
+      "subject": "MATH",
+      "topic": "Toplama",
+      "difficulty": "EASY",
+      "questionText": "3 + 9 kaç eder?",
+      "imageKey": "",
+      "ttsText": "3 + 9 kaç eder?",
+      "options": [
+        "8",
+        "12",
+        "13",
+        "7"
+      ],
+      "correctIndex": 1,
+      "explanation": "3 ile 9 toplanırsa 12 eder."
+    },
+    {
+      "id": "g1_q024",
+      "grade": 1,
+      "subject": "MATH",
+      "topic": "Toplama",
+      "difficulty": "EASY",
+      "questionText": "2 + 1 kaç eder?",
+      "imageKey": "",
+      "ttsText": "2 + 1 kaç eder?",
+      "options": [
+        "3",
+        "4",
+        "0",
+        "6"
+      ],
+      "correctIndex": 0,
+      "explanation": "2 ile 1 toplanırsa 3 eder."
+    },
+    {
+      "id": "g1_q025",
+      "grade": 1,
+      "subject": "MATH",
+      "topic": "Çıkarma",
+      "difficulty": "EASY",
+      "questionText": "19 - 11 kaç eder?",
+      "imageKey": "",
+      "ttsText": "19 - 11 kaç eder?",
+      "options": [
+        "8",
+        "10",
+        "4",
+        "6"
+      ],
+      "correctIndex": 0,
+      "explanation": "19 sayısından 11 çıkarsak 8 kalır."
+    },
+    {
+      "id": "g1_q026",
+      "grade": 1,
+      "subject": "MATH",
+      "topic": "Toplama",
+      "difficulty": "EASY",
+      "questionText": "8 + 10 kaç eder?",
+      "imageKey": "",
+      "ttsText": "8 + 10 kaç eder?",
+      "options": [
+        "13",
+        "18",
+        "12",
+        "19"
+      ],
+      "correctIndex": 1,
+      "explanation": "8 ile 10 toplanırsa 18 eder."
+    },
+    {
+      "id": "g1_q027",
+      "grade": 1,
+      "subject": "MATH",
+      "topic": "Çıkarma",
+      "difficulty": "EASY",
+      "questionText": "6 - 5 kaç eder?",
+      "imageKey": "",
+      "ttsText": "6 - 5 kaç eder?",
+      "options": [
+        "2",
+        "1",
+        "0",
+        "3"
+      ],
+      "correctIndex": 1,
+      "explanation": "6 sayısından 5 çıkarsak 1 kalır."
+    },
+    {
+      "id": "g1_q028",
+      "grade": 1,
+      "subject": "MATH",
+      "topic": "Toplama",
+      "difficulty": "EASY",
+      "questionText": "6 + 3 kaç eder?",
+      "imageKey": "",
+      "ttsText": "6 + 3 kaç eder?",
+      "options": [
+        "7",
+        "6",
+        "9",
+        "13"
+      ],
+      "correctIndex": 2,
+      "explanation": "6 ile 3 toplanırsa 9 eder."
+    },
+    {
+      "id": "g1_q029",
+      "grade": 1,
+      "subject": "MATH",
+      "topic": "Toplama",
+      "difficulty": "EASY",
+      "questionText": "10 + 5 kaç eder?",
+      "imageKey": "",
+      "ttsText": "10 + 5 kaç eder?",
+      "options": [
+        "16",
+        "21",
+        "15",
+        "14"
+      ],
+      "correctIndex": 2,
+      "explanation": "10 ile 5 toplanırsa 15 eder."
+    },
+    {
+      "id": "g1_q030",
+      "grade": 1,
+      "subject": "MATH",
+      "topic": "Çıkarma",
+      "difficulty": "EASY",
+      "questionText": "6 - 3 kaç eder?",
+      "imageKey": "",
+      "ttsText": "6 - 3 kaç eder?",
+      "options": [
+        "5",
+        "0",
+        "3",
+        "1"
+      ],
+      "correctIndex": 2,
+      "explanation": "6 sayısından 3 çıkarsak 3 kalır."
+    },
+    {
+      "id": "g1_q031",
+      "grade": 1,
+      "subject": "MATH",
+      "topic": "Toplama",
+      "difficulty": "EASY",
+      "questionText": "5 + 2 kaç eder?",
+      "imageKey": "",
+      "ttsText": "5 + 2 kaç eder?",
+      "options": [
+        "11",
+        "3",
+        "6",
+        "7"
+      ],
+      "correctIndex": 3,
+      "explanation": "5 ile 2 toplanırsa 7 eder."
+    },
+    {
+      "id": "g1_q032",
+      "grade": 1,
+      "subject": "MATH",
+      "topic": "Çıkarma",
+      "difficulty": "EASY",
+      "questionText": "14 - 2 kaç eder?",
+      "imageKey": "",
+      "ttsText": "14 - 2 kaç eder?",
+      "options": [
+        "7",
+        "15",
+        "17",
+        "12"
+      ],
+      "correctIndex": 3,
+      "explanation": "14 sayısından 2 çıkarsak 12 kalır."
+    },
+    {
+      "id": "g1_q033",
+      "grade": 1,
+      "subject": "MATH",
+      "topic": "Toplama",
+      "difficulty": "EASY",
+      "questionText": "10 + 4 kaç eder?",
+      "imageKey": "",
+      "ttsText": "10 + 4 kaç eder?",
+      "options": [
+        "14",
+        "19",
+        "8",
+        "18"
+      ],
+      "correctIndex": 0,
+      "explanation": "10 ile 4 toplanırsa 14 eder."
+    },
+    {
+      "id": "g1_q034",
+      "grade": 1,
+      "subject": "MATH",
+      "topic": "Çıkarma",
+      "difficulty": "EASY",
+      "questionText": "16 - 1 kaç eder?",
+      "imageKey": "",
+      "ttsText": "16 - 1 kaç eder?",
+      "options": [
+        "21",
+        "18",
+        "16",
+        "15"
+      ],
+      "correctIndex": 3,
+      "explanation": "16 sayısından 1 çıkarsak 15 kalır."
+    },
+    {
+      "id": "g1_q035",
+      "grade": 1,
+      "subject": "MATH",
+      "topic": "Toplama",
+      "difficulty": "EASY",
+      "questionText": "6 + 10 kaç eder?",
+      "imageKey": "",
+      "ttsText": "6 + 10 kaç eder?",
+      "options": [
+        "10",
+        "18",
+        "11",
+        "16"
+      ],
+      "correctIndex": 3,
+      "explanation": "6 ile 10 toplanırsa 16 eder."
+    },
+    {
+      "id": "g1_q036",
+      "grade": 1,
+      "subject": "MATH",
+      "topic": "Çıkarma",
+      "difficulty": "EASY",
+      "questionText": "8 - 1 kaç eder?",
+      "imageKey": "",
+      "ttsText": "8 - 1 kaç eder?",
+      "options": [
+        "7",
+        "4",
+        "8",
+        "9"
+      ],
+      "correctIndex": 0,
+      "explanation": "8 sayısından 1 çıkarsak 7 kalır."
+    },
+    {
+      "id": "g1_q037",
+      "grade": 1,
+      "subject": "MATH",
+      "topic": "Toplama",
+      "difficulty": "EASY",
+      "questionText": "7 + 4 kaç eder?",
+      "imageKey": "",
+      "ttsText": "7 + 4 kaç eder?",
+      "options": [
+        "13",
+        "11",
+        "9",
+        "6"
+      ],
+      "correctIndex": 1,
+      "explanation": "7 ile 4 toplanırsa 11 eder."
+    },
+    {
+      "id": "g1_q038",
+      "grade": 1,
+      "subject": "MATH",
+      "topic": "Çıkarma",
+      "difficulty": "EASY",
+      "questionText": "12 - 1 kaç eder?",
+      "imageKey": "",
+      "ttsText": "12 - 1 kaç eder?",
+      "options": [
+        "15",
+        "11",
+        "14",
+        "8"
+      ],
+      "correctIndex": 1,
+      "explanation": "12 sayısından 1 çıkarsak 11 kalır."
+    },
+    {
+      "id": "g1_q039",
+      "grade": 1,
+      "subject": "MATH",
+      "topic": "Çıkarma",
+      "difficulty": "EASY",
+      "questionText": "20 - 2 kaç eder?",
+      "imageKey": "",
+      "ttsText": "20 - 2 kaç eder?",
+      "options": [
+        "18",
+        "12",
+        "25",
+        "24"
+      ],
+      "correctIndex": 0,
+      "explanation": "20 sayısından 2 çıkarsak 18 kalır."
+    },
+    {
+      "id": "g1_q040",
+      "grade": 1,
+      "subject": "MATH",
+      "topic": "Toplama",
+      "difficulty": "EASY",
+      "questionText": "6 + 4 kaç eder?",
+      "imageKey": "",
+      "ttsText": "6 + 4 kaç eder?",
+      "options": [
+        "13",
+        "15",
+        "10",
+        "14"
+      ],
+      "correctIndex": 2,
+      "explanation": "6 ile 4 toplanırsa 10 eder."
+    },
+    {
+      "id": "g1_q041",
+      "grade": 1,
+      "subject": "MATH",
+      "topic": "Çıkarma",
+      "difficulty": "EASY",
+      "questionText": "18 - 5 kaç eder?",
+      "imageKey": "",
+      "ttsText": "18 - 5 kaç eder?",
+      "options": [
+        "13",
+        "14",
+        "18",
+        "12"
+      ],
+      "correctIndex": 0,
+      "explanation": "18 sayısından 5 çıkarsak 13 kalır."
+    },
+    {
+      "id": "g1_q042",
+      "grade": 1,
+      "subject": "MATH",
+      "topic": "Toplama",
+      "difficulty": "EASY",
+      "questionText": "3 + 2 kaç eder?",
+      "imageKey": "",
+      "ttsText": "3 + 2 kaç eder?",
+      "options": [
+        "8",
+        "5",
+        "2",
+        "3"
+      ],
+      "correctIndex": 1,
+      "explanation": "3 ile 2 toplanırsa 5 eder."
+    },
+    {
+      "id": "g1_q043",
+      "grade": 1,
+      "subject": "MATH",
+      "topic": "Toplama",
+      "difficulty": "EASY",
+      "questionText": "5 + 9 kaç eder?",
+      "imageKey": "",
+      "ttsText": "5 + 9 kaç eder?",
+      "options": [
+        "10",
+        "8",
+        "17",
+        "14"
+      ],
+      "correctIndex": 3,
+      "explanation": "5 ile 9 toplanırsa 14 eder."
+    },
+    {
+      "id": "g1_q044",
+      "grade": 1,
+      "subject": "MATH",
+      "topic": "Çıkarma",
+      "difficulty": "EASY",
+      "questionText": "18 - 12 kaç eder?",
+      "imageKey": "",
+      "ttsText": "18 - 12 kaç eder?",
+      "options": [
+        "5",
+        "3",
+        "6",
+        "9"
+      ],
+      "correctIndex": 2,
+      "explanation": "18 sayısından 12 çıkarsak 6 kalır."
+    },
+    {
+      "id": "g1_q045",
+      "grade": 1,
+      "subject": "MATH",
+      "topic": "Toplama",
+      "difficulty": "EASY",
+      "questionText": "2 + 9 kaç eder?",
+      "imageKey": "",
+      "ttsText": "2 + 9 kaç eder?",
+      "options": [
+        "6",
+        "13",
+        "11",
+        "8"
+      ],
+      "correctIndex": 2,
+      "explanation": "2 ile 9 toplanırsa 11 eder."
+    },
+    {
+      "id": "g1_q046",
+      "grade": 1,
+      "subject": "MATH",
+      "topic": "Çıkarma",
+      "difficulty": "EASY",
+      "questionText": "15 - 8 kaç eder?",
+      "imageKey": "",
+      "ttsText": "15 - 8 kaç eder?",
+      "options": [
+        "7",
+        "6",
+        "8",
+        "10"
+      ],
+      "correctIndex": 0,
+      "explanation": "15 sayısından 8 çıkarsak 7 kalır."
+    },
+    {
+      "id": "g1_q047",
+      "grade": 1,
+      "subject": "TURKISH",
+      "topic": "Hece Çalışması",
+      "difficulty": "EASY",
+      "questionText": "'Balık' kelimesi kaç heceden oluşur?",
+      "imageKey": "",
+      "ttsText": "'Balık' kelimesi kaç heceden oluşur?",
+      "options": [
+        "1",
+        "3",
+        "4",
+        "2"
+      ],
+      "correctIndex": 3,
+      "explanation": "Balık kelimesi 2 heceden oluşur."
+    },
+    {
+      "id": "g1_q048",
+      "grade": 1,
+      "subject": "TURKISH",
+      "topic": "Hece Çalışması",
+      "difficulty": "EASY",
+      "questionText": "'Kitap' kelimesi kaç heceden oluşur?",
+      "imageKey": "",
+      "ttsText": "'Kitap' kelimesi kaç heceden oluşur?",
+      "options": [
+        "4",
+        "2",
+        "1",
+        "5"
+      ],
+      "correctIndex": 1,
+      "explanation": "Kitap kelimesi 2 heceden oluşur."
+    },
+    {
+      "id": "g1_q049",
+      "grade": 1,
+      "subject": "TURKISH",
+      "topic": "Hece Çalışması",
+      "difficulty": "EASY",
+      "questionText": "'Bilgisayar' kelimesi kaç heceden oluşur?",
+      "imageKey": "",
+      "ttsText": "'Bilgisayar' kelimesi kaç heceden oluşur?",
+      "options": [
+        "5",
+        "3",
+        "1",
+        "4"
+      ],
+      "correctIndex": 3,
+      "explanation": "Bilgisayar kelimesi 4 heceden oluşur."
+    },
+    {
+      "id": "g1_q050",
+      "grade": 1,
+      "subject": "TURKISH",
+      "topic": "Hece Çalışması",
+      "difficulty": "EASY",
+      "questionText": "'Tavşan' kelimesi kaç heceden oluşur?",
+      "imageKey": "",
+      "ttsText": "'Tavşan' kelimesi kaç heceden oluşur?",
+      "options": [
+        "1",
+        "4",
+        "3",
+        "2"
+      ],
+      "correctIndex": 3,
+      "explanation": "Tavşan kelimesi 2 heceden oluşur."
+    },
+    {
+      "id": "g1_q051",
+      "grade": 1,
+      "subject": "TURKISH",
+      "topic": "Hece Çalışması",
+      "difficulty": "EASY",
+      "questionText": "'Kedi' kelimesi kaç heceden oluşur?",
+      "imageKey": "",
+      "ttsText": "'Kedi' kelimesi kaç heceden oluşur?",
+      "options": [
+        "3",
+        "4",
+        "2",
+        "1"
+      ],
+      "correctIndex": 2,
+      "explanation": "Kedi kelimesi 2 heceden oluşur."
+    },
+    {
+      "id": "g1_q052",
+      "grade": 1,
+      "subject": "TURKISH",
+      "topic": "Hece Çalışması",
+      "difficulty": "EASY",
+      "questionText": "'Araba' kelimesi kaç heceden oluşur?",
+      "imageKey": "",
+      "ttsText": "'Araba' kelimesi kaç heceden oluşur?",
+      "options": [
+        "3",
+        "1",
+        "4",
+        "5"
+      ],
+      "correctIndex": 0,
+      "explanation": "Araba kelimesi 3 heceden oluşur."
+    },
+    {
+      "id": "g1_q053",
+      "grade": 1,
+      "subject": "TURKISH",
+      "topic": "Hece Çalışması",
+      "difficulty": "EASY",
+      "questionText": "'Bisiklet' kelimesi kaç heceden oluşur?",
+      "imageKey": "",
+      "ttsText": "'Bisiklet' kelimesi kaç heceden oluşur?",
+      "options": [
+        "5",
+        "3",
+        "4",
+        "2"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bisiklet kelimesi 3 heceden oluşur."
+    },
+    {
+      "id": "g1_q054",
+      "grade": 1,
+      "subject": "TURKISH",
+      "topic": "Hece Çalışması",
+      "difficulty": "EASY",
+      "questionText": "'Bardak' kelimesi kaç heceden oluşur?",
+      "imageKey": "",
+      "ttsText": "'Bardak' kelimesi kaç heceden oluşur?",
+      "options": [
+        "1",
+        "3",
+        "4",
+        "2"
+      ],
+      "correctIndex": 3,
+      "explanation": "Bardak kelimesi 2 heceden oluşur."
+    },
+    {
+      "id": "g1_q055",
+      "grade": 1,
+      "subject": "TURKISH",
+      "topic": "Hece Çalışması",
+      "difficulty": "EASY",
+      "questionText": "'Öğretmen' kelimesi kaç heceden oluşur?",
+      "imageKey": "",
+      "ttsText": "'Öğretmen' kelimesi kaç heceden oluşur?",
+      "options": [
+        "5",
+        "3",
+        "4",
+        "2"
+      ],
+      "correctIndex": 1,
+      "explanation": "Öğretmen kelimesi 3 heceden oluşur."
+    },
+    {
+      "id": "g1_q056",
+      "grade": 1,
+      "subject": "TURKISH",
+      "topic": "Hece Çalışması",
+      "difficulty": "EASY",
+      "questionText": "'Sandalye' kelimesi kaç heceden oluşur?",
+      "imageKey": "",
+      "ttsText": "'Sandalye' kelimesi kaç heceden oluşur?",
+      "options": [
+        "4",
+        "3",
+        "2",
+        "1"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sandalye kelimesi 3 heceden oluşur."
+    },
+    {
+      "id": "g1_q057",
+      "grade": 1,
+      "subject": "TURKISH",
+      "topic": "Hece Çalışması",
+      "difficulty": "EASY",
+      "questionText": "'Ev' kelimesi kaç heceden oluşur?",
+      "imageKey": "",
+      "ttsText": "'Ev' kelimesi kaç heceden oluşur?",
+      "options": [
+        "2",
+        "5",
+        "3",
+        "1"
+      ],
+      "correctIndex": 3,
+      "explanation": "Ev kelimesi 1 heceden oluşur."
+    },
+    {
+      "id": "g1_q058",
+      "grade": 1,
+      "subject": "TURKISH",
+      "topic": "Hece Çalışması",
+      "difficulty": "EASY",
+      "questionText": "'Defter' kelimesi kaç heceden oluşur?",
+      "imageKey": "",
+      "ttsText": "'Defter' kelimesi kaç heceden oluşur?",
+      "options": [
+        "2",
+        "4",
+        "5",
+        "3"
+      ],
+      "correctIndex": 0,
+      "explanation": "Defter kelimesi 2 heceden oluşur."
+    },
+    {
+      "id": "g1_q059",
+      "grade": 1,
+      "subject": "TURKISH",
+      "topic": "Hece Çalışması",
+      "difficulty": "EASY",
+      "questionText": "'Ağaç' kelimesi kaç heceden oluşur?",
+      "imageKey": "",
+      "ttsText": "'Ağaç' kelimesi kaç heceden oluşur?",
+      "options": [
+        "1",
+        "2",
+        "5",
+        "3"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ağaç kelimesi 2 heceden oluşur."
+    },
+    {
+      "id": "g1_q060",
+      "grade": 1,
+      "subject": "TURKISH",
+      "topic": "Hece Çalışması",
+      "difficulty": "EASY",
+      "questionText": "'Portakal' kelimesi kaç heceden oluşur?",
+      "imageKey": "",
+      "ttsText": "'Portakal' kelimesi kaç heceden oluşur?",
+      "options": [
+        "3",
+        "4",
+        "1",
+        "2"
+      ],
+      "correctIndex": 0,
+      "explanation": "Portakal kelimesi 3 heceden oluşur."
+    },
+    {
+      "id": "g1_q061",
+      "grade": 1,
+      "subject": "TURKISH",
+      "topic": "Harf Tanıma",
+      "difficulty": "EASY",
+      "questionText": "Hangi kelime 'e' harfiyle başlar?",
+      "imageKey": "",
+      "ttsText": "Hangi kelime 'e' harfiyle başlar?",
+      "options": [
+        "bardak",
+        "ev",
+        "tavşan",
+        "kedi"
+      ],
+      "correctIndex": 1,
+      "explanation": "Doğru cevap 'e' harfiyle başlayan kelimedir."
+    },
+    {
+      "id": "g1_q062",
+      "grade": 1,
+      "subject": "TURKISH",
+      "topic": "Harf Tanıma",
+      "difficulty": "EASY",
+      "questionText": "Hangi kelime 'k' harfiyle başlar?",
+      "imageKey": "",
+      "ttsText": "Hangi kelime 'k' harfiyle başlar?",
+      "options": [
+        "araba",
+        "defter",
+        "kitap",
+        "ağaç"
+      ],
+      "correctIndex": 2,
+      "explanation": "Doğru cevap 'k' harfiyle başlayan kelimedir."
+    },
+    {
+      "id": "g1_q063",
+      "grade": 1,
+      "subject": "TURKISH",
+      "topic": "Harf Tanıma",
+      "difficulty": "EASY",
+      "questionText": "Hangi kelime 'a' harfiyle başlar?",
+      "imageKey": "",
+      "ttsText": "Hangi kelime 'a' harfiyle başlar?",
+      "options": [
+        "ağaç",
+        "sandalye",
+        "balık",
+        "kalem"
+      ],
+      "correctIndex": 0,
+      "explanation": "Doğru cevap 'a' harfiyle başlayan kelimedir."
+    },
+    {
+      "id": "g1_q064",
+      "grade": 1,
+      "subject": "TURKISH",
+      "topic": "Harf Tanıma",
+      "difficulty": "EASY",
+      "questionText": "Hangi kelime 'b' harfiyle başlar?",
+      "imageKey": "",
+      "ttsText": "Hangi kelime 'b' harfiyle başlar?",
+      "options": [
+        "bardak",
+        "defter",
+        "güneş",
+        "top"
+      ],
+      "correctIndex": 0,
+      "explanation": "Doğru cevap 'b' harfiyle başlayan kelimedir."
+    },
+    {
+      "id": "g1_q065",
+      "grade": 1,
+      "subject": "TURKISH",
+      "topic": "Harf Tanıma",
+      "difficulty": "EASY",
+      "questionText": "Hangi kelime 'm' harfiyle başlar?",
+      "imageKey": "",
+      "ttsText": "Hangi kelime 'm' harfiyle başlar?",
+      "options": [
+        "okul",
+        "araba",
+        "masa",
+        "güneş"
+      ],
+      "correctIndex": 2,
+      "explanation": "Doğru cevap 'm' harfiyle başlayan kelimedir."
+    },
+    {
+      "id": "g1_q066",
+      "grade": 1,
+      "subject": "TURKISH",
+      "topic": "Harf Tanıma",
+      "difficulty": "EASY",
+      "questionText": "Hangi kelime 'g' harfiyle başlar?",
+      "imageKey": "",
+      "ttsText": "Hangi kelime 'g' harfiyle başlar?",
+      "options": [
+        "tavşan",
+        "top",
+        "güneş",
+        "okul"
+      ],
+      "correctIndex": 2,
+      "explanation": "Doğru cevap 'g' harfiyle başlayan kelimedir."
+    },
+    {
+      "id": "g1_q067",
+      "grade": 1,
+      "subject": "TURKISH",
+      "topic": "Harf Tanıma",
+      "difficulty": "EASY",
+      "questionText": "Hangi kelime 'o' harfiyle başlar?",
+      "imageKey": "",
+      "ttsText": "Hangi kelime 'o' harfiyle başlar?",
+      "options": [
+        "şemsiye",
+        "okul",
+        "kitap",
+        "portakal"
+      ],
+      "correctIndex": 1,
+      "explanation": "Doğru cevap 'o' harfiyle başlayan kelimedir."
+    },
+    {
+      "id": "g1_q068",
+      "grade": 1,
+      "subject": "TURKISH",
+      "topic": "Harf Tanıma",
+      "difficulty": "EASY",
+      "questionText": "Hangi kelime 'u' harfiyle başlar?",
+      "imageKey": "",
+      "ttsText": "Hangi kelime 'u' harfiyle başlar?",
+      "options": [
+        "bardak",
+        "uçurtma",
+        "portakal",
+        "gözlük"
+      ],
+      "correctIndex": 1,
+      "explanation": "Doğru cevap 'u' harfiyle başlayan kelimedir."
+    },
+    {
+      "id": "g1_q069",
+      "grade": 1,
+      "subject": "TURKISH",
+      "topic": "Harf Tanıma",
+      "difficulty": "EASY",
+      "questionText": "Hangi kelime 't' harfiyle başlar?",
+      "imageKey": "",
+      "ttsText": "Hangi kelime 't' harfiyle başlar?",
+      "options": [
+        "kedi",
+        "bardak",
+        "okul",
+        "tavşan"
+      ],
+      "correctIndex": 3,
+      "explanation": "Doğru cevap 't' harfiyle başlayan kelimedir."
+    },
+    {
+      "id": "g1_q070",
+      "grade": 1,
+      "subject": "TURKISH",
+      "topic": "Harf Tanıma",
+      "difficulty": "EASY",
+      "questionText": "Hangi kelime 'ş' harfiyle başlar?",
+      "imageKey": "",
+      "ttsText": "Hangi kelime 'ş' harfiyle başlar?",
+      "options": [
+        "balık",
+        "ev",
+        "kedi",
+        "şemsiye"
+      ],
+      "correctIndex": 3,
+      "explanation": "Doğru cevap 'ş' harfiyle başlayan kelimedir."
+    },
+    {
+      "id": "g1_q071",
+      "grade": 1,
+      "subject": "TURKISH",
+      "topic": "Harf Tanıma",
+      "difficulty": "EASY",
+      "questionText": "'Bisiklet' kelimesinde kaç harf vardır?",
+      "imageKey": "",
+      "ttsText": "'Bisiklet' kelimesinde kaç harf vardır?",
+      "options": [
+        "4",
+        "6",
+        "5",
+        "8"
+      ],
+      "correctIndex": 3,
+      "explanation": "Bisiklet kelimesi 8 harften oluşur."
+    },
+    {
+      "id": "g1_q072",
+      "grade": 1,
+      "subject": "TURKISH",
+      "topic": "Harf Tanıma",
+      "difficulty": "EASY",
+      "questionText": "'Bardak' kelimesinde kaç harf vardır?",
+      "imageKey": "",
+      "ttsText": "'Bardak' kelimesinde kaç harf vardır?",
+      "options": [
+        "5",
+        "7",
+        "6",
+        "8"
+      ],
+      "correctIndex": 2,
+      "explanation": "Bardak kelimesi 6 harften oluşur."
+    },
+    {
+      "id": "g1_q073",
+      "grade": 1,
+      "subject": "TURKISH",
+      "topic": "Harf Tanıma",
+      "difficulty": "EASY",
+      "questionText": "'Öğretmen' kelimesinde kaç harf vardır?",
+      "imageKey": "",
+      "ttsText": "'Öğretmen' kelimesinde kaç harf vardır?",
+      "options": [
+        "2",
+        "8",
+        "4",
+        "6"
+      ],
+      "correctIndex": 1,
+      "explanation": "Öğretmen kelimesi 8 harften oluşur."
+    },
+    {
+      "id": "g1_q074",
+      "grade": 1,
+      "subject": "TURKISH",
+      "topic": "Harf Tanıma",
+      "difficulty": "EASY",
+      "questionText": "'Portakal' kelimesinde kaç harf vardır?",
+      "imageKey": "",
+      "ttsText": "'Portakal' kelimesinde kaç harf vardır?",
+      "options": [
+        "6",
+        "3",
+        "8",
+        "2"
+      ],
+      "correctIndex": 2,
+      "explanation": "Portakal kelimesi 8 harften oluşur."
+    },
+    {
+      "id": "g1_q075",
+      "grade": 1,
+      "subject": "TURKISH",
+      "topic": "Harf Tanıma",
+      "difficulty": "EASY",
+      "questionText": "'Elma' kelimesinde kaç harf vardır?",
+      "imageKey": "",
+      "ttsText": "'Elma' kelimesinde kaç harf vardır?",
+      "options": [
+        "4",
+        "7",
+        "2",
+        "5"
+      ],
+      "correctIndex": 0,
+      "explanation": "Elma kelimesi 4 harften oluşur."
+    },
+    {
+      "id": "g1_q076",
+      "grade": 1,
+      "subject": "TURKISH",
+      "topic": "Harf Tanıma",
+      "difficulty": "EASY",
+      "questionText": "'Araba' kelimesinde kaç harf vardır?",
+      "imageKey": "",
+      "ttsText": "'Araba' kelimesinde kaç harf vardır?",
+      "options": [
+        "3",
+        "5",
+        "8",
+        "4"
+      ],
+      "correctIndex": 1,
+      "explanation": "Araba kelimesi 5 harften oluşur."
+    },
+    {
+      "id": "g1_q077",
+      "grade": 1,
+      "subject": "TURKISH",
+      "topic": "Harf Tanıma",
+      "difficulty": "EASY",
+      "questionText": "'Ağaç' kelimesinde kaç harf vardır?",
+      "imageKey": "",
+      "ttsText": "'Ağaç' kelimesinde kaç harf vardır?",
+      "options": [
+        "7",
+        "4",
+        "3",
+        "8"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ağaç kelimesi 4 harften oluşur."
+    },
+    {
+      "id": "g1_q078",
+      "grade": 1,
+      "subject": "TURKISH",
+      "topic": "Harf Tanıma",
+      "difficulty": "EASY",
+      "questionText": "'At' kelimesinde kaç harf vardır?",
+      "imageKey": "",
+      "ttsText": "'At' kelimesinde kaç harf vardır?",
+      "options": [
+        "4",
+        "2",
+        "6",
+        "7"
+      ],
+      "correctIndex": 1,
+      "explanation": "At kelimesi 2 harften oluşur."
+    },
+    {
+      "id": "g1_q079",
+      "grade": 1,
+      "subject": "TURKISH",
+      "topic": "Harf Tanıma",
+      "difficulty": "EASY",
+      "questionText": "'Bilgisayar' kelimesinde kaç harf vardır?",
+      "imageKey": "",
+      "ttsText": "'Bilgisayar' kelimesinde kaç harf vardır?",
+      "options": [
+        "5",
+        "2",
+        "10",
+        "4"
+      ],
+      "correctIndex": 2,
+      "explanation": "Bilgisayar kelimesi 10 harften oluşur."
+    },
+    {
+      "id": "g1_q080",
+      "grade": 1,
+      "subject": "TURKISH",
+      "topic": "Harf Tanıma",
+      "difficulty": "EASY",
+      "questionText": "'Kitap' kelimesinde kaç harf vardır?",
+      "imageKey": "",
+      "ttsText": "'Kitap' kelimesinde kaç harf vardır?",
+      "options": [
+        "6",
+        "4",
+        "7",
+        "5"
+      ],
+      "correctIndex": 3,
+      "explanation": "Kitap kelimesi 5 harften oluşur."
+    },
+    {
+      "id": "g1_q081",
+      "grade": 1,
+      "subject": "TURKISH",
+      "topic": "Harf Tanıma",
+      "difficulty": "EASY",
+      "questionText": "'Okul' kelimesinde kaç harf vardır?",
+      "imageKey": "",
+      "ttsText": "'Okul' kelimesinde kaç harf vardır?",
+      "options": [
+        "8",
+        "3",
+        "4",
+        "6"
+      ],
+      "correctIndex": 2,
+      "explanation": "Okul kelimesi 4 harften oluşur."
+    },
+    {
+      "id": "g1_q082",
+      "grade": 1,
+      "subject": "TURKISH",
+      "topic": "Harf Tanıma",
+      "difficulty": "EASY",
+      "questionText": "'Top' kelimesinde kaç harf vardır?",
+      "imageKey": "",
+      "ttsText": "'Top' kelimesinde kaç harf vardır?",
+      "options": [
+        "3",
+        "7",
+        "8",
+        "2"
+      ],
+      "correctIndex": 0,
+      "explanation": "Top kelimesi 3 harften oluşur."
+    },
+    {
+      "id": "g1_q083",
+      "grade": 1,
+      "subject": "TURKISH",
+      "topic": "Zıt Anlamlı Kelimeler",
+      "difficulty": "EASY",
+      "questionText": "'büyük' kelimesinin zıt anlamlısı hangisidir?",
+      "imageKey": "",
+      "ttsText": "'büyük' kelimesinin zıt anlamlısı hangisidir?",
+      "options": [
+        "kapalı",
+        "küçük",
+        "yanlış",
+        "kısa"
+      ],
+      "correctIndex": 1,
+      "explanation": "'büyük' kelimesinin zıt anlamlısı 'küçük' kelimesidir."
+    },
+    {
+      "id": "g1_q084",
+      "grade": 1,
+      "subject": "TURKISH",
+      "topic": "Zıt Anlamlı Kelimeler",
+      "difficulty": "EASY",
+      "questionText": "'sıcak' kelimesinin zıt anlamlısı hangisidir?",
+      "imageKey": "",
+      "ttsText": "'sıcak' kelimesinin zıt anlamlısı hangisidir?",
+      "options": [
+        "uzak",
+        "kirli",
+        "soğuk",
+        "kısa"
+      ],
+      "correctIndex": 2,
+      "explanation": "'sıcak' kelimesinin zıt anlamlısı 'soğuk' kelimesidir."
+    },
+    {
+      "id": "g1_q085",
+      "grade": 1,
+      "subject": "TURKISH",
+      "topic": "Zıt Anlamlı Kelimeler",
+      "difficulty": "EASY",
+      "questionText": "'hızlı' kelimesinin zıt anlamlısı hangisidir?",
+      "imageKey": "",
+      "ttsText": "'hızlı' kelimesinin zıt anlamlısı hangisidir?",
+      "options": [
+        "alçak",
+        "uzak",
+        "fakir",
+        "yavaş"
+      ],
+      "correctIndex": 3,
+      "explanation": "'hızlı' kelimesinin zıt anlamlısı 'yavaş' kelimesidir."
+    },
+    {
+      "id": "g1_q086",
+      "grade": 1,
+      "subject": "TURKISH",
+      "topic": "Zıt Anlamlı Kelimeler",
+      "difficulty": "EASY",
+      "questionText": "'uzun' kelimesinin zıt anlamlısı hangisidir?",
+      "imageKey": "",
+      "ttsText": "'uzun' kelimesinin zıt anlamlısı hangisidir?",
+      "options": [
+        "kısa",
+        "ince",
+        "boş",
+        "eski"
+      ],
+      "correctIndex": 0,
+      "explanation": "'uzun' kelimesinin zıt anlamlısı 'kısa' kelimesidir."
+    },
+    {
+      "id": "g1_q087",
+      "grade": 1,
+      "subject": "TURKISH",
+      "topic": "Zıt Anlamlı Kelimeler",
+      "difficulty": "EASY",
+      "questionText": "'açık' kelimesinin zıt anlamlısı hangisidir?",
+      "imageKey": "",
+      "ttsText": "'açık' kelimesinin zıt anlamlısı hangisidir?",
+      "options": [
+        "çirkin",
+        "kapalı",
+        "kötü",
+        "yumuşak"
+      ],
+      "correctIndex": 1,
+      "explanation": "'açık' kelimesinin zıt anlamlısı 'kapalı' kelimesidir."
+    },
+    {
+      "id": "g1_q088",
+      "grade": 1,
+      "subject": "TURKISH",
+      "topic": "Zıt Anlamlı Kelimeler",
+      "difficulty": "EASY",
+      "questionText": "'yüksek' kelimesinin zıt anlamlısı hangisidir?",
+      "imageKey": "",
+      "ttsText": "'yüksek' kelimesinin zıt anlamlısı hangisidir?",
+      "options": [
+        "kapalı",
+        "alçak",
+        "kirli",
+        "fakir"
+      ],
+      "correctIndex": 1,
+      "explanation": "'yüksek' kelimesinin zıt anlamlısı 'alçak' kelimesidir."
+    },
+    {
+      "id": "g1_q089",
+      "grade": 1,
+      "subject": "TURKISH",
+      "topic": "Zıt Anlamlı Kelimeler",
+      "difficulty": "EASY",
+      "questionText": "'temiz' kelimesinin zıt anlamlısı hangisidir?",
+      "imageKey": "",
+      "ttsText": "'temiz' kelimesinin zıt anlamlısı hangisidir?",
+      "options": [
+        "boş",
+        "karanlık",
+        "eski",
+        "kirli"
+      ],
+      "correctIndex": 3,
+      "explanation": "'temiz' kelimesinin zıt anlamlısı 'kirli' kelimesidir."
+    },
+    {
+      "id": "g1_q090",
+      "grade": 1,
+      "subject": "TURKISH",
+      "topic": "Zıt Anlamlı Kelimeler",
+      "difficulty": "EASY",
+      "questionText": "'dolu' kelimesinin zıt anlamlısı hangisidir?",
+      "imageKey": "",
+      "ttsText": "'dolu' kelimesinin zıt anlamlısı hangisidir?",
+      "options": [
+        "eski",
+        "boş",
+        "yumuşak",
+        "kötü"
+      ],
+      "correctIndex": 1,
+      "explanation": "'dolu' kelimesinin zıt anlamlısı 'boş' kelimesidir."
+    },
+    {
+      "id": "g1_q091",
+      "grade": 1,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Trafik Kuralları",
+      "difficulty": "EASY",
+      "questionText": "Kırmızı ışık yandığında yayalar ne yapmalıdır?",
+      "imageKey": "",
+      "ttsText": "Kırmızı ışık yandığında yayalar ne yapmalıdır?",
+      "options": [
+        "Gözlerini kapatmalıdır",
+        "Hızlıca geçmelidir",
+        "Durmalıdır",
+        "Koşarak karşıya geçmelidir"
+      ],
+      "correctIndex": 2,
+      "explanation": "Kırmızı ışık durmak anlamına gelir."
+    },
+    {
+      "id": "g1_q092",
+      "grade": 1,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Trafik Kuralları",
+      "difficulty": "EASY",
+      "questionText": "Yaya olarak karşıya geçerken en güvenli yer hangisidir?",
+      "imageKey": "",
+      "ttsText": "Yaya olarak karşıya geçerken en güvenli yer hangisidir?",
+      "options": [
+        "Otoyolun ortası",
+        "Viraj",
+        "Park yeri",
+        "Yaya geçidi"
+      ],
+      "correctIndex": 3,
+      "explanation": "Yaya geçidi, yayaların güvenle geçmesi için yapılmıştır."
+    },
+    {
+      "id": "g1_q093",
+      "grade": 1,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Okulum ve Güvenlik",
+      "difficulty": "EASY",
+      "questionText": "Tanımadığın biri sana şeker teklif ederse ne yapmalısın?",
+      "imageKey": "",
+      "ttsText": "Tanımadığın biri sana şeker teklif ederse ne yapmalısın?",
+      "options": [
+        "Hemen alırım",
+        "Peşinden giderim",
+        "Almam ve ailemize haber veririm",
+        "Adresimi söylerim"
+      ],
+      "correctIndex": 2,
+      "explanation": "Yabancılardan şey almamak ve güvenilir bir yetişkine haber vermek önemlidir."
+    },
+    {
+      "id": "g1_q094",
+      "grade": 1,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Sağlıklı Yaşam",
+      "difficulty": "EASY",
+      "questionText": "Ellerimizi ne zaman yıkamalıyız?",
+      "imageKey": "",
+      "ttsText": "Ellerimizi ne zaman yıkamalıyız?",
+      "options": [
+        "Sadece kirli olduğunda",
+        "Sadece sabah",
+        "Hiçbir zaman",
+        "Yemekten önce ve tuvaletten sonra"
+      ],
+      "correctIndex": 3,
+      "explanation": "Mikropları uzak tutmak için bu anlarda el yıkanmalıdır."
+    },
+    {
+      "id": "g1_q095",
+      "grade": 1,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Sağlıklı Yaşam",
+      "difficulty": "EASY",
+      "questionText": "Sağlıklı beslenmek için hangisi tercih edilmelidir?",
+      "imageKey": "",
+      "ttsText": "Sağlıklı beslenmek için hangisi tercih edilmelidir?",
+      "options": [
+        "Hiç su içmemek",
+        "Meyve ve sebze",
+        "Sadece şekerleme",
+        "Sadece gazlı içecek"
+      ],
+      "correctIndex": 1,
+      "explanation": "Meyve ve sebzeler vücudumuz için gerekli vitaminleri sağlar."
+    },
+    {
+      "id": "g1_q096",
+      "grade": 1,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Okulum ve Güvenlik",
+      "difficulty": "MEDIUM",
+      "questionText": "Acil bir durumda aranabilecek numara hangisidir?",
+      "imageKey": "",
+      "ttsText": "Acil bir durumda aranabilecek numara hangisidir?",
+      "options": [
+        "199",
+        "112",
+        "110",
+        "444"
+      ],
+      "correctIndex": 1,
+      "explanation": "112 Acil Çağrı Merkezi acil durumlarda aranabilir."
+    },
+    {
+      "id": "g1_q097",
+      "grade": 1,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Sağlıklı Yaşam",
+      "difficulty": "MEDIUM",
+      "questionText": "Dişlerimizi günde kaç kez fırçalamalıyız?",
+      "imageKey": "",
+      "ttsText": "Dişlerimizi günde kaç kez fırçalamalıyız?",
+      "options": [
+        "En az 2 kez",
+        "Yılda bir",
+        "Hiç",
+        "Bir ayda bir"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dişleri korumak için günde en az iki kez fırçalamak önerilir."
+    },
+    {
+      "id": "g1_q098",
+      "grade": 1,
+      "subject": "ENGLISH",
+      "topic": "Colors",
+      "difficulty": "EASY",
+      "questionText": "'red' kelimesinin Türkçe karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'red' kelimesinin Türkçe karşılığı nedir?",
+      "options": [
+        "mor",
+        "kırmızı",
+        "siyah",
+        "yeşil"
+      ],
+      "correctIndex": 1,
+      "explanation": "'red' kelimesi Türkçe'de 'kırmızı' demektir."
+    },
+    {
+      "id": "g1_q099",
+      "grade": 1,
+      "subject": "ENGLISH",
+      "topic": "Colors",
+      "difficulty": "EASY",
+      "questionText": "'kırmızı' kelimesinin İngilizce karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'kırmızı' kelimesinin İngilizce karşılığı nedir?",
+      "options": [
+        "brown",
+        "green",
+        "white",
+        "red"
+      ],
+      "correctIndex": 3,
+      "explanation": "'kırmızı' kelimesi İngilizce'de 'red' demektir."
+    },
+    {
+      "id": "g1_q100",
+      "grade": 1,
+      "subject": "ENGLISH",
+      "topic": "Colors",
+      "difficulty": "EASY",
+      "questionText": "'blue' kelimesinin Türkçe karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'blue' kelimesinin Türkçe karşılığı nedir?",
+      "options": [
+        "turuncu",
+        "siyah",
+        "mavi",
+        "kırmızı"
+      ],
+      "correctIndex": 2,
+      "explanation": "'blue' kelimesi Türkçe'de 'mavi' demektir."
+    },
+    {
+      "id": "g1_q101",
+      "grade": 1,
+      "subject": "ENGLISH",
+      "topic": "Colors",
+      "difficulty": "EASY",
+      "questionText": "'mavi' kelimesinin İngilizce karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'mavi' kelimesinin İngilizce karşılığı nedir?",
+      "options": [
+        "purple",
+        "pink",
+        "orange",
+        "blue"
+      ],
+      "correctIndex": 3,
+      "explanation": "'mavi' kelimesi İngilizce'de 'blue' demektir."
+    },
+    {
+      "id": "g1_q102",
+      "grade": 1,
+      "subject": "ENGLISH",
+      "topic": "Colors",
+      "difficulty": "EASY",
+      "questionText": "'green' kelimesinin Türkçe karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'green' kelimesinin Türkçe karşılığı nedir?",
+      "options": [
+        "beyaz",
+        "kahverengi",
+        "yeşil",
+        "siyah"
+      ],
+      "correctIndex": 2,
+      "explanation": "'green' kelimesi Türkçe'de 'yeşil' demektir."
+    },
+    {
+      "id": "g1_q103",
+      "grade": 1,
+      "subject": "ENGLISH",
+      "topic": "Colors",
+      "difficulty": "EASY",
+      "questionText": "'yeşil' kelimesinin İngilizce karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'yeşil' kelimesinin İngilizce karşılığı nedir?",
+      "options": [
+        "black",
+        "green",
+        "red",
+        "white"
+      ],
+      "correctIndex": 1,
+      "explanation": "'yeşil' kelimesi İngilizce'de 'green' demektir."
+    },
+    {
+      "id": "g1_q104",
+      "grade": 1,
+      "subject": "ENGLISH",
+      "topic": "Colors",
+      "difficulty": "EASY",
+      "questionText": "'yellow' kelimesinin Türkçe karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'yellow' kelimesinin Türkçe karşılığı nedir?",
+      "options": [
+        "siyah",
+        "beyaz",
+        "sarı",
+        "kahverengi"
+      ],
+      "correctIndex": 2,
+      "explanation": "'yellow' kelimesi Türkçe'de 'sarı' demektir."
+    },
+    {
+      "id": "g1_q105",
+      "grade": 1,
+      "subject": "ENGLISH",
+      "topic": "Colors",
+      "difficulty": "EASY",
+      "questionText": "'sarı' kelimesinin İngilizce karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'sarı' kelimesinin İngilizce karşılığı nedir?",
+      "options": [
+        "yellow",
+        "red",
+        "brown",
+        "white"
+      ],
+      "correctIndex": 0,
+      "explanation": "'sarı' kelimesi İngilizce'de 'yellow' demektir."
+    },
+    {
+      "id": "g1_q106",
+      "grade": 1,
+      "subject": "ENGLISH",
+      "topic": "Colors",
+      "difficulty": "EASY",
+      "questionText": "'black' kelimesinin Türkçe karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'black' kelimesinin Türkçe karşılığı nedir?",
+      "options": [
+        "beyaz",
+        "siyah",
+        "mavi",
+        "mor"
+      ],
+      "correctIndex": 1,
+      "explanation": "'black' kelimesi Türkçe'de 'siyah' demektir."
+    },
+    {
+      "id": "g1_q107",
+      "grade": 1,
+      "subject": "ENGLISH",
+      "topic": "Colors",
+      "difficulty": "EASY",
+      "questionText": "'siyah' kelimesinin İngilizce karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'siyah' kelimesinin İngilizce karşılığı nedir?",
+      "options": [
+        "black",
+        "brown",
+        "orange",
+        "red"
+      ],
+      "correctIndex": 0,
+      "explanation": "'siyah' kelimesi İngilizce'de 'black' demektir."
+    },
+    {
+      "id": "g1_q108",
+      "grade": 1,
+      "subject": "ENGLISH",
+      "topic": "Colors",
+      "difficulty": "EASY",
+      "questionText": "'white' kelimesinin Türkçe karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'white' kelimesinin Türkçe karşılığı nedir?",
+      "options": [
+        "pembe",
+        "mavi",
+        "turuncu",
+        "beyaz"
+      ],
+      "correctIndex": 3,
+      "explanation": "'white' kelimesi Türkçe'de 'beyaz' demektir."
+    },
+    {
+      "id": "g1_q109",
+      "grade": 1,
+      "subject": "ENGLISH",
+      "topic": "Colors",
+      "difficulty": "EASY",
+      "questionText": "'beyaz' kelimesinin İngilizce karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'beyaz' kelimesinin İngilizce karşılığı nedir?",
+      "options": [
+        "yellow",
+        "blue",
+        "white",
+        "brown"
+      ],
+      "correctIndex": 2,
+      "explanation": "'beyaz' kelimesi İngilizce'de 'white' demektir."
+    },
+    {
+      "id": "g1_q110",
+      "grade": 1,
+      "subject": "ENGLISH",
+      "topic": "Colors",
+      "difficulty": "EASY",
+      "questionText": "'orange' kelimesinin Türkçe karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'orange' kelimesinin Türkçe karşılığı nedir?",
+      "options": [
+        "yeşil",
+        "kahverengi",
+        "turuncu",
+        "sarı"
+      ],
+      "correctIndex": 2,
+      "explanation": "'orange' kelimesi Türkçe'de 'turuncu' demektir."
+    },
+    {
+      "id": "g1_q111",
+      "grade": 1,
+      "subject": "ENGLISH",
+      "topic": "Colors",
+      "difficulty": "EASY",
+      "questionText": "'turuncu' kelimesinin İngilizce karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'turuncu' kelimesinin İngilizce karşılığı nedir?",
+      "options": [
+        "green",
+        "orange",
+        "yellow",
+        "brown"
+      ],
+      "correctIndex": 1,
+      "explanation": "'turuncu' kelimesi İngilizce'de 'orange' demektir."
+    },
+    {
+      "id": "g1_q112",
+      "grade": 1,
+      "subject": "ENGLISH",
+      "topic": "Colors",
+      "difficulty": "EASY",
+      "questionText": "'pink' kelimesinin Türkçe karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'pink' kelimesinin Türkçe karşılığı nedir?",
+      "options": [
+        "kırmızı",
+        "turuncu",
+        "pembe",
+        "yeşil"
+      ],
+      "correctIndex": 2,
+      "explanation": "'pink' kelimesi Türkçe'de 'pembe' demektir."
+    },
+    {
+      "id": "g1_q113",
+      "grade": 1,
+      "subject": "ENGLISH",
+      "topic": "Colors",
+      "difficulty": "EASY",
+      "questionText": "'pembe' kelimesinin İngilizce karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'pembe' kelimesinin İngilizce karşılığı nedir?",
+      "options": [
+        "red",
+        "orange",
+        "white",
+        "pink"
+      ],
+      "correctIndex": 3,
+      "explanation": "'pembe' kelimesi İngilizce'de 'pink' demektir."
+    },
+    {
+      "id": "g1_q114",
+      "grade": 1,
+      "subject": "ENGLISH",
+      "topic": "Colors",
+      "difficulty": "EASY",
+      "questionText": "'brown' kelimesinin Türkçe karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'brown' kelimesinin Türkçe karşılığı nedir?",
+      "options": [
+        "pembe",
+        "beyaz",
+        "mor",
+        "kahverengi"
+      ],
+      "correctIndex": 3,
+      "explanation": "'brown' kelimesi Türkçe'de 'kahverengi' demektir."
+    },
+    {
+      "id": "g1_q115",
+      "grade": 1,
+      "subject": "ENGLISH",
+      "topic": "Colors",
+      "difficulty": "EASY",
+      "questionText": "'kahverengi' kelimesinin İngilizce karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'kahverengi' kelimesinin İngilizce karşılığı nedir?",
+      "options": [
+        "yellow",
+        "white",
+        "brown",
+        "blue"
+      ],
+      "correctIndex": 2,
+      "explanation": "'kahverengi' kelimesi İngilizce'de 'brown' demektir."
+    },
+    {
+      "id": "g1_q116",
+      "grade": 1,
+      "subject": "ENGLISH",
+      "topic": "Colors",
+      "difficulty": "EASY",
+      "questionText": "'purple' kelimesinin Türkçe karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'purple' kelimesinin Türkçe karşılığı nedir?",
+      "options": [
+        "turuncu",
+        "beyaz",
+        "mor",
+        "yeşil"
+      ],
+      "correctIndex": 2,
+      "explanation": "'purple' kelimesi Türkçe'de 'mor' demektir."
+    },
+    {
+      "id": "g1_q117",
+      "grade": 1,
+      "subject": "ENGLISH",
+      "topic": "Colors",
+      "difficulty": "EASY",
+      "questionText": "'mor' kelimesinin İngilizce karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'mor' kelimesinin İngilizce karşılığı nedir?",
+      "options": [
+        "green",
+        "blue",
+        "red",
+        "purple"
+      ],
+      "correctIndex": 3,
+      "explanation": "'mor' kelimesi İngilizce'de 'purple' demektir."
+    },
+    {
+      "id": "g1_q118",
+      "grade": 1,
+      "subject": "ENGLISH",
+      "topic": "Numbers",
+      "difficulty": "EASY",
+      "questionText": "'one' kelimesinin Türkçe karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'one' kelimesinin Türkçe karşılığı nedir?",
+      "options": [
+        "bir",
+        "dokuz",
+        "üç",
+        "beş"
+      ],
+      "correctIndex": 0,
+      "explanation": "'one' kelimesi Türkçe'de 'bir' demektir."
+    },
+    {
+      "id": "g1_q119",
+      "grade": 1,
+      "subject": "ENGLISH",
+      "topic": "Numbers",
+      "difficulty": "EASY",
+      "questionText": "'bir' kelimesinin İngilizce karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'bir' kelimesinin İngilizce karşılığı nedir?",
+      "options": [
+        "two",
+        "three",
+        "one",
+        "seven"
+      ],
+      "correctIndex": 2,
+      "explanation": "'bir' kelimesi İngilizce'de 'one' demektir."
+    },
+    {
+      "id": "g1_q120",
+      "grade": 1,
+      "subject": "ENGLISH",
+      "topic": "Numbers",
+      "difficulty": "EASY",
+      "questionText": "'two' kelimesinin Türkçe karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'two' kelimesinin Türkçe karşılığı nedir?",
+      "options": [
+        "iki",
+        "üç",
+        "on",
+        "dokuz"
+      ],
+      "correctIndex": 0,
+      "explanation": "'two' kelimesi Türkçe'de 'iki' demektir."
+    },
+    {
+      "id": "g1_q121",
+      "grade": 1,
+      "subject": "ENGLISH",
+      "topic": "Numbers",
+      "difficulty": "EASY",
+      "questionText": "'iki' kelimesinin İngilizce karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'iki' kelimesinin İngilizce karşılığı nedir?",
+      "options": [
+        "eight",
+        "one",
+        "two",
+        "three"
+      ],
+      "correctIndex": 2,
+      "explanation": "'iki' kelimesi İngilizce'de 'two' demektir."
+    },
+    {
+      "id": "g1_q122",
+      "grade": 1,
+      "subject": "ENGLISH",
+      "topic": "Numbers",
+      "difficulty": "EASY",
+      "questionText": "'three' kelimesinin Türkçe karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'three' kelimesinin Türkçe karşılığı nedir?",
+      "options": [
+        "dokuz",
+        "on",
+        "bir",
+        "üç"
+      ],
+      "correctIndex": 3,
+      "explanation": "'three' kelimesi Türkçe'de 'üç' demektir."
+    },
+    {
+      "id": "g1_q123",
+      "grade": 1,
+      "subject": "ENGLISH",
+      "topic": "Numbers",
+      "difficulty": "EASY",
+      "questionText": "'üç' kelimesinin İngilizce karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'üç' kelimesinin İngilizce karşılığı nedir?",
+      "options": [
+        "four",
+        "three",
+        "two",
+        "seven"
+      ],
+      "correctIndex": 1,
+      "explanation": "'üç' kelimesi İngilizce'de 'three' demektir."
+    },
+    {
+      "id": "g1_q124",
+      "grade": 1,
+      "subject": "ENGLISH",
+      "topic": "Numbers",
+      "difficulty": "EASY",
+      "questionText": "'four' kelimesinin Türkçe karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'four' kelimesinin Türkçe karşılığı nedir?",
+      "options": [
+        "altı",
+        "üç",
+        "dört",
+        "yedi"
+      ],
+      "correctIndex": 2,
+      "explanation": "'four' kelimesi Türkçe'de 'dört' demektir."
+    },
+    {
+      "id": "g1_q125",
+      "grade": 1,
+      "subject": "ENGLISH",
+      "topic": "Numbers",
+      "difficulty": "EASY",
+      "questionText": "'dört' kelimesinin İngilizce karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'dört' kelimesinin İngilizce karşılığı nedir?",
+      "options": [
+        "four",
+        "one",
+        "five",
+        "ten"
+      ],
+      "correctIndex": 0,
+      "explanation": "'dört' kelimesi İngilizce'de 'four' demektir."
+    },
+    {
+      "id": "g1_q126",
+      "grade": 1,
+      "subject": "ENGLISH",
+      "topic": "Numbers",
+      "difficulty": "EASY",
+      "questionText": "'five' kelimesinin Türkçe karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'five' kelimesinin Türkçe karşılığı nedir?",
+      "options": [
+        "altı",
+        "sekiz",
+        "beş",
+        "dört"
+      ],
+      "correctIndex": 2,
+      "explanation": "'five' kelimesi Türkçe'de 'beş' demektir."
+    },
+    {
+      "id": "g1_q127",
+      "grade": 1,
+      "subject": "ENGLISH",
+      "topic": "Numbers",
+      "difficulty": "EASY",
+      "questionText": "'beş' kelimesinin İngilizce karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'beş' kelimesinin İngilizce karşılığı nedir?",
+      "options": [
+        "three",
+        "five",
+        "eight",
+        "one"
+      ],
+      "correctIndex": 1,
+      "explanation": "'beş' kelimesi İngilizce'de 'five' demektir."
+    },
+    {
+      "id": "g1_q128",
+      "grade": 1,
+      "subject": "ENGLISH",
+      "topic": "Numbers",
+      "difficulty": "EASY",
+      "questionText": "'six' kelimesinin Türkçe karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'six' kelimesinin Türkçe karşılığı nedir?",
+      "options": [
+        "altı",
+        "sekiz",
+        "dört",
+        "yedi"
+      ],
+      "correctIndex": 0,
+      "explanation": "'six' kelimesi Türkçe'de 'altı' demektir."
+    },
+    {
+      "id": "g1_q129",
+      "grade": 1,
+      "subject": "ENGLISH",
+      "topic": "Numbers",
+      "difficulty": "EASY",
+      "questionText": "'altı' kelimesinin İngilizce karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'altı' kelimesinin İngilizce karşılığı nedir?",
+      "options": [
+        "four",
+        "nine",
+        "six",
+        "two"
+      ],
+      "correctIndex": 2,
+      "explanation": "'altı' kelimesi İngilizce'de 'six' demektir."
+    },
+    {
+      "id": "g1_q130",
+      "grade": 1,
+      "subject": "ENGLISH",
+      "topic": "Numbers",
+      "difficulty": "EASY",
+      "questionText": "'seven' kelimesinin Türkçe karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'seven' kelimesinin Türkçe karşılığı nedir?",
+      "options": [
+        "dört",
+        "iki",
+        "yedi",
+        "bir"
+      ],
+      "correctIndex": 2,
+      "explanation": "'seven' kelimesi Türkçe'de 'yedi' demektir."
+    },
+    {
+      "id": "g1_q131",
+      "grade": 1,
+      "subject": "ENGLISH",
+      "topic": "Numbers",
+      "difficulty": "EASY",
+      "questionText": "'yedi' kelimesinin İngilizce karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'yedi' kelimesinin İngilizce karşılığı nedir?",
+      "options": [
+        "two",
+        "ten",
+        "three",
+        "seven"
+      ],
+      "correctIndex": 3,
+      "explanation": "'yedi' kelimesi İngilizce'de 'seven' demektir."
+    },
+    {
+      "id": "g1_q132",
+      "grade": 1,
+      "subject": "ENGLISH",
+      "topic": "Numbers",
+      "difficulty": "EASY",
+      "questionText": "'eight' kelimesinin Türkçe karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'eight' kelimesinin Türkçe karşılığı nedir?",
+      "options": [
+        "yedi",
+        "dokuz",
+        "sekiz",
+        "altı"
+      ],
+      "correctIndex": 2,
+      "explanation": "'eight' kelimesi Türkçe'de 'sekiz' demektir."
+    },
+    {
+      "id": "g1_q133",
+      "grade": 1,
+      "subject": "ENGLISH",
+      "topic": "Numbers",
+      "difficulty": "EASY",
+      "questionText": "'sekiz' kelimesinin İngilizce karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'sekiz' kelimesinin İngilizce karşılığı nedir?",
+      "options": [
+        "four",
+        "eight",
+        "seven",
+        "three"
+      ],
+      "correctIndex": 1,
+      "explanation": "'sekiz' kelimesi İngilizce'de 'eight' demektir."
+    },
+    {
+      "id": "g1_q134",
+      "grade": 1,
+      "subject": "ENGLISH",
+      "topic": "Numbers",
+      "difficulty": "EASY",
+      "questionText": "'nine' kelimesinin Türkçe karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'nine' kelimesinin Türkçe karşılığı nedir?",
+      "options": [
+        "dokuz",
+        "üç",
+        "beş",
+        "on"
+      ],
+      "correctIndex": 0,
+      "explanation": "'nine' kelimesi Türkçe'de 'dokuz' demektir."
+    },
+    {
+      "id": "g1_q135",
+      "grade": 1,
+      "subject": "ENGLISH",
+      "topic": "Numbers",
+      "difficulty": "EASY",
+      "questionText": "'dokuz' kelimesinin İngilizce karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'dokuz' kelimesinin İngilizce karşılığı nedir?",
+      "options": [
+        "eight",
+        "four",
+        "nine",
+        "five"
+      ],
+      "correctIndex": 2,
+      "explanation": "'dokuz' kelimesi İngilizce'de 'nine' demektir."
+    },
+    {
+      "id": "g1_q136",
+      "grade": 1,
+      "subject": "ENGLISH",
+      "topic": "Numbers",
+      "difficulty": "EASY",
+      "questionText": "'ten' kelimesinin Türkçe karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'ten' kelimesinin Türkçe karşılığı nedir?",
+      "options": [
+        "üç",
+        "on",
+        "sekiz",
+        "dört"
+      ],
+      "correctIndex": 1,
+      "explanation": "'ten' kelimesi Türkçe'de 'on' demektir."
+    },
+    {
+      "id": "g1_q137",
+      "grade": 1,
+      "subject": "ENGLISH",
+      "topic": "Numbers",
+      "difficulty": "EASY",
+      "questionText": "'on' kelimesinin İngilizce karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'on' kelimesinin İngilizce karşılığı nedir?",
+      "options": [
+        "two",
+        "ten",
+        "five",
+        "seven"
+      ],
+      "correctIndex": 1,
+      "explanation": "'on' kelimesi İngilizce'de 'ten' demektir."
+    },
+    {
+      "id": "g1_q138",
+      "grade": 1,
+      "subject": "ARTS_MUSIC",
+      "topic": "Ana Renkler",
+      "difficulty": "EASY",
+      "questionText": "Aşağıdakilerden hangisi ana renk değildir?",
+      "imageKey": "",
+      "ttsText": "Aşağıdakilerden hangisi ana renk değildir?",
+      "options": [
+        "Yeşil",
+        "Kırmızı",
+        "Sarı",
+        "Mavi"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ana renkler kırmızı, sarı ve mavidir. Yeşil karışımdan oluşur."
+    },
+    {
+      "id": "g1_q139",
+      "grade": 1,
+      "subject": "ARTS_MUSIC",
+      "topic": "Ana Renkler",
+      "difficulty": "EASY",
+      "questionText": "Kırmızı ve sarı renk karıştırılırsa hangi renk oluşur?",
+      "imageKey": "",
+      "ttsText": "Kırmızı ve sarı renk karıştırılırsa hangi renk oluşur?",
+      "options": [
+        "Mor",
+        "Turuncu",
+        "Pembe",
+        "Yeşil"
+      ],
+      "correctIndex": 1,
+      "explanation": "Kırmızı ve sarının karışımı turuncu renk verir."
+    },
+    {
+      "id": "g1_q140",
+      "grade": 1,
+      "subject": "ARTS_MUSIC",
+      "topic": "Ana Renkler",
+      "difficulty": "EASY",
+      "questionText": "Mavi ve sarı renk karıştırılırsa hangi renk oluşur?",
+      "imageKey": "",
+      "ttsText": "Mavi ve sarı renk karıştırılırsa hangi renk oluşur?",
+      "options": [
+        "Mor",
+        "Kahverengi",
+        "Yeşil",
+        "Turuncu"
+      ],
+      "correctIndex": 2,
+      "explanation": "Mavi ve sarının karışımı yeşil renk verir."
+    },
+    {
+      "id": "g1_q141",
+      "grade": 1,
+      "subject": "ARTS_MUSIC",
+      "topic": "Ana Renkler",
+      "difficulty": "MEDIUM",
+      "questionText": "Kırmızı ve mavi renk karıştırılırsa hangi renk oluşur?",
+      "imageKey": "",
+      "ttsText": "Kırmızı ve mavi renk karıştırılırsa hangi renk oluşur?",
+      "options": [
+        "Turuncu",
+        "Yeşil",
+        "Mor",
+        "Siyah"
+      ],
+      "correctIndex": 2,
+      "explanation": "Kırmızı ve mavinin karışımı mor renk verir."
+    },
+    {
+      "id": "g1_q142",
+      "grade": 1,
+      "subject": "ARTS_MUSIC",
+      "topic": "Ana Renkler",
+      "difficulty": "EASY",
+      "questionText": "Ritim nedir?",
+      "imageKey": "",
+      "ttsText": "Ritim nedir?",
+      "options": [
+        "Sessiz bir an",
+        "Bir çalgının adı",
+        "Yüksek bir ses",
+        "Seslerin düzenli tekrarı"
+      ],
+      "correctIndex": 3,
+      "explanation": "Ritim, seslerin ve vuruşların düzenli tekrarıdır."
+    },
+    {
+      "id": "g1_q143",
+      "grade": 1,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Okulum ve Güvenlik",
+      "difficulty": "EASY",
+      "questionText": "Okula giderken hangi yolu kullanmalıyız?",
+      "imageKey": "",
+      "ttsText": "Okula giderken hangi yolu kullanmalıyız?",
+      "options": [
+        "Kaldırım",
+        "Yolun ortası",
+        "Otoyol",
+        "Tren rayı"
+      ],
+      "correctIndex": 0,
+      "explanation": "Yayalar güvenli oldukları için kaldırımdan yürümelidir."
+    },
+    {
+      "id": "g1_q144",
+      "grade": 1,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Okulum ve Güvenlik",
+      "difficulty": "EASY",
+      "questionText": "Okul servisine binerken doğru davranış nedir?",
+      "imageKey": "",
+      "ttsText": "Okul servisine binerken doğru davranış nedir?",
+      "options": [
+        "Kapıya itişmek",
+        "Sıraya girip sırayla binmek",
+        "Önce bağırıp koşmak",
+        "Sürücüyü beklememek"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sıraya girmek herkesin güvenli binmesini sağlar."
+    },
+    {
+      "id": "g1_q145",
+      "grade": 1,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Sağlıklı Yaşam",
+      "difficulty": "EASY",
+      "questionText": "Sağlıklı bir uyku için hangi alışkanlık doğrudur?",
+      "imageKey": "",
+      "ttsText": "Sağlıklı bir uyku için hangi alışkanlık doğrudur?",
+      "options": [
+        "Her gece aynı saatte yatmak",
+        "Gündüz hiç uyumamak",
+        "Yatakta telefonla oynamak",
+        "Her gece geç yatmak"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzenli uyku saatleri vücudun dinlenmesine yardım eder."
+    },
+    {
+      "id": "g1_q146",
+      "grade": 1,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Sağlıklı Yaşam",
+      "difficulty": "EASY",
+      "questionText": "Bisiklet sürerken güvenlik için ne takılmalıdır?",
+      "imageKey": "",
+      "ttsText": "Bisiklet sürerken güvenlik için ne takılmalıdır?",
+      "options": [
+        "Gözlük",
+        "Eldiven",
+        "Kask",
+        "Şapka"
+      ],
+      "correctIndex": 2,
+      "explanation": "Kask, kafayı düşme ve çarpmalara karşı korur."
+    },
+    {
+      "id": "g1_q147",
+      "grade": 1,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Okulum ve Güvenlik",
+      "difficulty": "MEDIUM",
+      "questionText": "Babanın erkek kardeşi kimdir?",
+      "imageKey": "",
+      "ttsText": "Babanın erkek kardeşi kimdir?",
+      "options": [
+        "Dayı",
+        "Kuzen",
+        "Amca",
+        "Teyze"
+      ],
+      "correctIndex": 2,
+      "explanation": "Babanın erkek kardeşi amcadır."
+    },
+    {
+      "id": "g1_q148",
+      "grade": 1,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Okulum ve Güvenlik",
+      "difficulty": "MEDIUM",
+      "questionText": "Annenin erkek kardeşi kimdir?",
+      "imageKey": "",
+      "ttsText": "Annenin erkek kardeşi kimdir?",
+      "options": [
+        "Kuzen",
+        "Amca",
+        "Yeğen",
+        "Dayı"
+      ],
+      "correctIndex": 3,
+      "explanation": "Annenin erkek kardeşi dayıdır."
+    },
+    {
+      "id": "g1_q149",
+      "grade": 1,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Okulum ve Güvenlik",
+      "difficulty": "MEDIUM",
+      "questionText": "Annenin annesi kimdir?",
+      "imageKey": "",
+      "ttsText": "Annenin annesi kimdir?",
+      "options": [
+        "Teyze",
+        "Büyükanne",
+        "Yenge",
+        "Halam"
+      ],
+      "correctIndex": 1,
+      "explanation": "Annenin annesi büyükannedir."
+    },
+    {
+      "id": "g1_q150",
+      "grade": 1,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Okulum ve Güvenlik",
+      "difficulty": "EASY",
+      "questionText": "Babanın babası kimdir?",
+      "imageKey": "",
+      "ttsText": "Babanın babası kimdir?",
+      "options": [
+        "teyze",
+        "amca",
+        "büyükbaba",
+        "hala"
+      ],
+      "correctIndex": 2,
+      "explanation": "Babanın babası büyükbaba olarak adlandırılır."
+    },
+    {
+      "id": "g1_q151",
+      "grade": 1,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Okulum ve Güvenlik",
+      "difficulty": "EASY",
+      "questionText": "Babanın kız kardeşi kimdir?",
+      "imageKey": "",
+      "ttsText": "Babanın kız kardeşi kimdir?",
+      "options": [
+        "büyükbaba",
+        "büyükanne",
+        "hala",
+        "amca"
+      ],
+      "correctIndex": 2,
+      "explanation": "Babanın kız kardeşi hala olarak adlandırılır."
+    },
+    {
+      "id": "g1_q152",
+      "grade": 1,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Okulum ve Güvenlik",
+      "difficulty": "EASY",
+      "questionText": "Annenin kız kardeşi kimdir?",
+      "imageKey": "",
+      "ttsText": "Annenin kız kardeşi kimdir?",
+      "options": [
+        "hala",
+        "dayı",
+        "amca",
+        "teyze"
+      ],
+      "correctIndex": 3,
+      "explanation": "Annenin kız kardeşi teyze olarak adlandırılır."
+    },
+    {
+      "id": "g1_q153",
+      "grade": 1,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Trafik Kuralları",
+      "difficulty": "EASY",
+      "questionText": "Yeşil ışık ne anlama gelir?",
+      "imageKey": "",
+      "ttsText": "Yeşil ışık ne anlama gelir?",
+      "options": [
+        "geçebilirsiniz",
+        "yolu kapatın",
+        "hızlanın",
+        "dur"
+      ],
+      "correctIndex": 0,
+      "explanation": "Yeşil ışık için doğru davranış 'geçebilirsiniz'."
+    },
+    {
+      "id": "g1_q154",
+      "grade": 1,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Trafik Kuralları",
+      "difficulty": "EASY",
+      "questionText": "Kırmızı ışık ne anlama gelir?",
+      "imageKey": "",
+      "ttsText": "Kırmızı ışık ne anlama gelir?",
+      "options": [
+        "geçebilirsiniz",
+        "dur",
+        "hızlanın",
+        "gaza basın"
+      ],
+      "correctIndex": 1,
+      "explanation": "Kırmızı ışık için doğru davranış 'dur'."
+    },
+    {
+      "id": "g1_q155",
+      "grade": 1,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Trafik Kuralları",
+      "difficulty": "EASY",
+      "questionText": "Sarı ışık ne anlama gelir?",
+      "imageKey": "",
+      "ttsText": "Sarı ışık ne anlama gelir?",
+      "options": [
+        "yolu kapatın",
+        "hazırlanın, dikkatli olun",
+        "gaza basın",
+        "hızlanın"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sarı ışık için doğru davranış 'hazırlanın, dikkatli olun'."
+    },
+    {
+      "id": "g1_q156",
+      "grade": 1,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Sağlıklı Yaşam",
+      "difficulty": "EASY",
+      "questionText": "Aşağıdaki davranışlardan hangisi sağlıklıdır?",
+      "imageKey": "",
+      "ttsText": "Aşağıdaki davranışlardan hangisi sağlıklıdır?",
+      "options": [
+        "Her gün dişlerini fırçalamak",
+        "Dişlerini yıkamadan yatmak",
+        "Hiç dişini fırçalamamak",
+        "Gece geç saatlere kadar telefonla oynamak"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bu davranış vücudumuzu korur."
+    },
+    {
+      "id": "g1_q157",
+      "grade": 1,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Okulum ve Güvenlik",
+      "difficulty": "EASY",
+      "questionText": "Aşağıdaki davranışlardan hangisi güvenlidir?",
+      "imageKey": "",
+      "ttsText": "Aşağıdaki davranışlardan hangisi güvenlidir?",
+      "options": [
+        "Kaskı olmadan bisiklet sürmek",
+        "Yaya geçidinden geçmek",
+        "Kırmızı ışıkta karşıya geçmek",
+        "Yabancıdan şeker almak"
+      ],
+      "correctIndex": 1,
+      "explanation": "Güvenli davranışlar kazaları ve tehlikeleri önler."
+    },
+    {
+      "id": "g1_q158",
+      "grade": 1,
+      "subject": "ARTS_MUSIC",
+      "topic": "Ana Renkler",
+      "difficulty": "EASY",
+      "questionText": "Aşağıdakilerden hangisi ana renktir?",
+      "imageKey": "",
+      "ttsText": "Aşağıdakilerden hangisi ana renktir?",
+      "options": [
+        "beyaz",
+        "yeşil",
+        "kırmızı",
+        "pembe"
+      ],
+      "correctIndex": 2,
+      "explanation": "Kırmızı bir ana renktir."
+    },
+    {
+      "id": "g1_q159",
+      "grade": 1,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Sağlıklı Yaşam",
+      "difficulty": "EASY",
+      "questionText": "Göz ile hangi duyumuzu kullanırız?",
+      "imageKey": "",
+      "ttsText": "Göz ile hangi duyumuzu kullanırız?",
+      "options": [
+        "görme",
+        "tatma",
+        "işitme",
+        "koklama"
+      ],
+      "correctIndex": 0,
+      "explanation": "Göz ile görme duyusu sağlanır."
+    },
+    {
+      "id": "g1_q160",
+      "grade": 1,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Sağlıklı Yaşam",
+      "difficulty": "EASY",
+      "questionText": "Kulak ile hangi duyumuzu kullanırız?",
+      "imageKey": "",
+      "ttsText": "Kulak ile hangi duyumuzu kullanırız?",
+      "options": [
+        "işitme",
+        "dokunma",
+        "tatma",
+        "koklama"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kulak ile işitme duyusu sağlanır."
+    },
+    {
+      "id": "g1_q161",
+      "grade": 1,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Sağlıklı Yaşam",
+      "difficulty": "EASY",
+      "questionText": "Burun ile hangi duyumuzu kullanırız?",
+      "imageKey": "",
+      "ttsText": "Burun ile hangi duyumuzu kullanırız?",
+      "options": [
+        "koklama",
+        "işitme",
+        "görme",
+        "tatma"
+      ],
+      "correctIndex": 0,
+      "explanation": "Burun ile koklama duyusu sağlanır."
+    },
+    {
+      "id": "g1_q162",
+      "grade": 1,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Sağlıklı Yaşam",
+      "difficulty": "EASY",
+      "questionText": "Dil ile hangi duyumuzu kullanırız?",
+      "imageKey": "",
+      "ttsText": "Dil ile hangi duyumuzu kullanırız?",
+      "options": [
+        "görme",
+        "tatma",
+        "dokunma",
+        "işitme"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dil ile tatma duyusu sağlanır."
+    },
+    {
+      "id": "g1_q163",
+      "grade": 1,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Sağlıklı Yaşam",
+      "difficulty": "EASY",
+      "questionText": "Deri ile hangi duyumuzu kullanırız?",
+      "imageKey": "",
+      "ttsText": "Deri ile hangi duyumuzu kullanırız?",
+      "options": [
+        "işitme",
+        "dokunma",
+        "tatma",
+        "görme"
+      ],
+      "correctIndex": 1,
+      "explanation": "Deri ile dokunma duyusu sağlanır."
+    },
+    {
+      "id": "g1_q164",
+      "grade": 1,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Sağlıklı Yaşam",
+      "difficulty": "EASY",
+      "questionText": "Aşağıdaki davranışlardan hangisi sağlığa zararlıdır?",
+      "imageKey": "",
+      "ttsText": "Aşağıdaki davranışlardan hangisi sağlığa zararlıdır?",
+      "options": [
+        "Her gün dişlerini fırçalamak",
+        "Sabah kahvaltı yapmak",
+        "Gece geç saatlere kadar ekranda kalmak",
+        "Yemekten önce eller yıkamak"
+      ],
+      "correctIndex": 2,
+      "explanation": "Bu davranış sağlığa zarar verir."
+    },
+    {
+      "id": "g1_q165",
+      "grade": 1,
+      "subject": "MATH",
+      "topic": "Problem Çözme",
+      "difficulty": "MEDIUM",
+      "questionText": "Mert'in 8 elmai var. 8 elma daha alırsa toplam kaç elma olur?",
+      "imageKey": "",
+      "ttsText": "Mert'in 8 elmai var. 8 elma daha alırsa toplam kaç elma olur?",
+      "options": [
+        "19",
+        "16",
+        "18",
+        "17"
+      ],
+      "correctIndex": 1,
+      "explanation": "Problemi işlem sırasına göre çözdük."
+    },
+    {
+      "id": "g1_q166",
+      "grade": 1,
+      "subject": "MATH",
+      "topic": "Problem Çözme",
+      "difficulty": "MEDIUM",
+      "questionText": "Can'in 8 elmai var. 1 elma daha alırsa toplam kaç elma olur?",
+      "imageKey": "",
+      "ttsText": "Can'in 8 elmai var. 1 elma daha alırsa toplam kaç elma olur?",
+      "options": [
+        "9",
+        "7",
+        "12",
+        "10"
+      ],
+      "correctIndex": 0,
+      "explanation": "Problemi işlem sırasına göre çözdük."
+    },
+    {
+      "id": "g1_q167",
+      "grade": 1,
+      "subject": "MATH",
+      "topic": "Problem Çözme",
+      "difficulty": "MEDIUM",
+      "questionText": "Mert'in 8 çiçeki var. 4 çiçek daha alırsa toplam kaç çiçek olur?",
+      "imageKey": "",
+      "ttsText": "Mert'in 8 çiçeki var. 4 çiçek daha alırsa toplam kaç çiçek olur?",
+      "options": [
+        "11",
+        "12",
+        "14",
+        "13"
+      ],
+      "correctIndex": 1,
+      "explanation": "Problemi işlem sırasına göre çözdük."
+    },
+    {
+      "id": "g1_q168",
+      "grade": 1,
+      "subject": "MATH",
+      "topic": "Problem Çözme",
+      "difficulty": "MEDIUM",
+      "questionText": "Ali'in 7 çiçeki var. 6 çiçek daha alırsa toplam kaç çiçek olur?",
+      "imageKey": "",
+      "ttsText": "Ali'in 7 çiçeki var. 6 çiçek daha alırsa toplam kaç çiçek olur?",
+      "options": [
+        "16",
+        "14",
+        "13",
+        "12"
+      ],
+      "correctIndex": 2,
+      "explanation": "Problemi işlem sırasına göre çözdük."
+    },
+    {
+      "id": "g1_q169",
+      "grade": 1,
+      "subject": "MATH",
+      "topic": "Problem Çözme",
+      "difficulty": "MEDIUM",
+      "questionText": "Elif'in 4 elmai var. 6 elma daha alırsa toplam kaç elma olur?",
+      "imageKey": "",
+      "ttsText": "Elif'in 4 elmai var. 6 elma daha alırsa toplam kaç elma olur?",
+      "options": [
+        "10",
+        "8",
+        "11",
+        "13"
+      ],
+      "correctIndex": 0,
+      "explanation": "Problemi işlem sırasına göre çözdük."
+    },
+    {
+      "id": "g1_q170",
+      "grade": 1,
+      "subject": "MATH",
+      "topic": "Problem Çözme",
+      "difficulty": "MEDIUM",
+      "questionText": "Mert'in 12 elmai var. 4 elma daha alırsa toplam kaç elma olur?",
+      "imageKey": "",
+      "ttsText": "Mert'in 12 elmai var. 4 elma daha alırsa toplam kaç elma olur?",
+      "options": [
+        "19",
+        "15",
+        "16",
+        "14"
+      ],
+      "correctIndex": 2,
+      "explanation": "Problemi işlem sırasına göre çözdük."
+    },
+    {
+      "id": "g1_q171",
+      "grade": 1,
+      "subject": "MATH",
+      "topic": "Problem Çözme",
+      "difficulty": "MEDIUM",
+      "questionText": "Mert'in 6 bilyei var. 4 bilye daha alırsa toplam kaç bilye olur?",
+      "imageKey": "",
+      "ttsText": "Mert'in 6 bilyei var. 4 bilye daha alırsa toplam kaç bilye olur?",
+      "options": [
+        "8",
+        "13",
+        "10",
+        "11"
+      ],
+      "correctIndex": 2,
+      "explanation": "Problemi işlem sırasına göre çözdük."
+    },
+    {
+      "id": "g1_q172",
+      "grade": 1,
+      "subject": "MATH",
+      "topic": "Problem Çözme",
+      "difficulty": "MEDIUM",
+      "questionText": "Zeynep'in 11 topi var. 7 top daha alırsa toplam kaç top olur?",
+      "imageKey": "",
+      "ttsText": "Zeynep'in 11 topi var. 7 top daha alırsa toplam kaç top olur?",
+      "options": [
+        "19",
+        "17",
+        "21",
+        "18"
+      ],
+      "correctIndex": 3,
+      "explanation": "Problemi işlem sırasına göre çözdük."
+    },
+    {
+      "id": "g1_q173",
+      "grade": 1,
+      "subject": "MATH",
+      "topic": "Problem Çözme",
+      "difficulty": "MEDIUM",
+      "questionText": "Zeynep'in 6 kitapi var. 3 kitap daha alırsa toplam kaç kitap olur?",
+      "imageKey": "",
+      "ttsText": "Zeynep'in 6 kitapi var. 3 kitap daha alırsa toplam kaç kitap olur?",
+      "options": [
+        "7",
+        "8",
+        "9",
+        "12"
+      ],
+      "correctIndex": 2,
+      "explanation": "Problemi işlem sırasına göre çözdük."
+    },
+    {
+      "id": "g1_q174",
+      "grade": 1,
+      "subject": "MATH",
+      "topic": "Problem Çözme",
+      "difficulty": "MEDIUM",
+      "questionText": "Mert'in 11 çiçeki var. 8 çiçek daha alırsa toplam kaç çiçek olur?",
+      "imageKey": "",
+      "ttsText": "Mert'in 11 çiçeki var. 8 çiçek daha alırsa toplam kaç çiçek olur?",
+      "options": [
+        "19",
+        "20",
+        "22",
+        "17"
+      ],
+      "correctIndex": 0,
+      "explanation": "Problemi işlem sırasına göre çözdük."
+    },
+    {
+      "id": "g1_q175",
+      "grade": 1,
+      "subject": "MATH",
+      "topic": "Problem Çözme",
+      "difficulty": "MEDIUM",
+      "questionText": "Can'in 9 bilyei var. 6 bilye daha alırsa toplam kaç bilye olur?",
+      "imageKey": "",
+      "ttsText": "Can'in 9 bilyei var. 6 bilye daha alırsa toplam kaç bilye olur?",
+      "options": [
+        "18",
+        "15",
+        "17",
+        "14"
+      ],
+      "correctIndex": 1,
+      "explanation": "Problemi işlem sırasına göre çözdük."
+    },
+    {
+      "id": "g1_q176",
+      "grade": 1,
+      "subject": "MATH",
+      "topic": "Problem Çözme",
+      "difficulty": "MEDIUM",
+      "questionText": "Elif'in 4 kalemi var. 8 kalem daha alırsa toplam kaç kalem olur?",
+      "imageKey": "",
+      "ttsText": "Elif'in 4 kalemi var. 8 kalem daha alırsa toplam kaç kalem olur?",
+      "options": [
+        "10",
+        "13",
+        "11",
+        "12"
+      ],
+      "correctIndex": 3,
+      "explanation": "Problemi işlem sırasına göre çözdük."
+    },
+    {
+      "id": "g1_q177",
+      "grade": 1,
+      "subject": "MATH",
+      "topic": "Problem Çözme",
+      "difficulty": "MEDIUM",
+      "questionText": "Can'in 3 kitapi var. 5 kitap daha alırsa toplam kaç kitap olur?",
+      "imageKey": "",
+      "ttsText": "Can'in 3 kitapi var. 5 kitap daha alırsa toplam kaç kitap olur?",
+      "options": [
+        "9",
+        "8",
+        "10",
+        "6"
+      ],
+      "correctIndex": 1,
+      "explanation": "Problemi işlem sırasına göre çözdük."
+    },
+    {
+      "id": "g1_q178",
+      "grade": 1,
+      "subject": "MATH",
+      "topic": "Problem Çözme",
+      "difficulty": "MEDIUM",
+      "questionText": "Ali'in 2 topi var. 3 top daha alırsa toplam kaç top olur?",
+      "imageKey": "",
+      "ttsText": "Ali'in 2 topi var. 3 top daha alırsa toplam kaç top olur?",
+      "options": [
+        "5",
+        "4",
+        "7",
+        "8"
+      ],
+      "correctIndex": 0,
+      "explanation": "Problemi işlem sırasına göre çözdük."
+    },
+    {
+      "id": "g1_q179",
+      "grade": 1,
+      "subject": "MATH",
+      "topic": "Problem Çözme",
+      "difficulty": "MEDIUM",
+      "questionText": "Zeynep'in 11 çiçeki var. 1 çiçek daha alırsa toplam kaç çiçek olur?",
+      "imageKey": "",
+      "ttsText": "Zeynep'in 11 çiçeki var. 1 çiçek daha alırsa toplam kaç çiçek olur?",
+      "options": [
+        "11",
+        "15",
+        "10",
+        "12"
+      ],
+      "correctIndex": 3,
+      "explanation": "Problemi işlem sırasına göre çözdük."
+    },
+    {
+      "id": "g1_q180",
+      "grade": 1,
+      "subject": "MATH",
+      "topic": "Problem Çözme",
+      "difficulty": "MEDIUM",
+      "questionText": "Can'in 2 kalemi var. 7 kalem daha alırsa toplam kaç kalem olur?",
+      "imageKey": "",
+      "ttsText": "Can'in 2 kalemi var. 7 kalem daha alırsa toplam kaç kalem olur?",
+      "options": [
+        "10",
+        "12",
+        "9",
+        "7"
+      ],
+      "correctIndex": 2,
+      "explanation": "Problemi işlem sırasına göre çözdük."
+    },
+    {
+      "id": "g1_q181",
+      "grade": 1,
+      "subject": "ENGLISH",
+      "topic": "School Objects",
+      "difficulty": "EASY",
+      "questionText": "'book' kelimesinin Türkçe karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'book' kelimesinin Türkçe karşılığı nedir?",
+      "options": [
+        "pencere",
+        "sıra",
+        "kitap",
+        "kalem"
+      ],
+      "correctIndex": 2,
+      "explanation": "'book' Türkçe'de 'kitap' demektir."
+    },
+    {
+      "id": "g1_q182",
+      "grade": 1,
+      "subject": "ENGLISH",
+      "topic": "School Objects",
+      "difficulty": "EASY",
+      "questionText": "'kitap' kelimesinin İngilizce karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'kitap' kelimesinin İngilizce karşılığı nedir?",
+      "options": [
+        "door",
+        "apple",
+        "book",
+        "desk"
+      ],
+      "correctIndex": 2,
+      "explanation": "'kitap' İngilizce'de 'book' demektir."
+    },
+    {
+      "id": "g1_q183",
+      "grade": 1,
+      "subject": "ENGLISH",
+      "topic": "School Objects",
+      "difficulty": "EASY",
+      "questionText": "'pen' kelimesinin Türkçe karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'pen' kelimesinin Türkçe karşılığı nedir?",
+      "options": [
+        "pencere",
+        "şişe",
+        "kalem",
+        "tahta"
+      ],
+      "correctIndex": 2,
+      "explanation": "'pen' Türkçe'de 'kalem' demektir."
+    },
+    {
+      "id": "g1_q184",
+      "grade": 1,
+      "subject": "ENGLISH",
+      "topic": "School Objects",
+      "difficulty": "EASY",
+      "questionText": "'kalem' kelimesinin İngilizce karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'kalem' kelimesinin İngilizce karşılığı nedir?",
+      "options": [
+        "pen",
+        "chair",
+        "board",
+        "apple"
+      ],
+      "correctIndex": 0,
+      "explanation": "'kalem' İngilizce'de 'pen' demektir."
+    },
+    {
+      "id": "g1_q185",
+      "grade": 1,
+      "subject": "ENGLISH",
+      "topic": "School Objects",
+      "difficulty": "EASY",
+      "questionText": "'bag' kelimesinin Türkçe karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'bag' kelimesinin Türkçe karşılığı nedir?",
+      "options": [
+        "tahta",
+        "çanta",
+        "sıra",
+        "kitap"
+      ],
+      "correctIndex": 1,
+      "explanation": "'bag' Türkçe'de 'çanta' demektir."
+    },
+    {
+      "id": "g1_q186",
+      "grade": 1,
+      "subject": "ENGLISH",
+      "topic": "School Objects",
+      "difficulty": "EASY",
+      "questionText": "'çanta' kelimesinin İngilizce karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'çanta' kelimesinin İngilizce karşılığı nedir?",
+      "options": [
+        "board",
+        "bag",
+        "chair",
+        "desk"
+      ],
+      "correctIndex": 1,
+      "explanation": "'çanta' İngilizce'de 'bag' demektir."
+    },
+    {
+      "id": "g1_q187",
+      "grade": 1,
+      "subject": "ENGLISH",
+      "topic": "School Objects",
+      "difficulty": "EASY",
+      "questionText": "'desk' kelimesinin Türkçe karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'desk' kelimesinin Türkçe karşılığı nedir?",
+      "options": [
+        "sıra",
+        "çanta",
+        "şişe",
+        "tahta"
+      ],
+      "correctIndex": 0,
+      "explanation": "'desk' Türkçe'de 'sıra' demektir."
+    },
+    {
+      "id": "g1_q188",
+      "grade": 1,
+      "subject": "ENGLISH",
+      "topic": "School Objects",
+      "difficulty": "EASY",
+      "questionText": "'sıra' kelimesinin İngilizce karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'sıra' kelimesinin İngilizce karşılığı nedir?",
+      "options": [
+        "book",
+        "bottle",
+        "desk",
+        "bag"
+      ],
+      "correctIndex": 2,
+      "explanation": "'sıra' İngilizce'de 'desk' demektir."
+    },
+    {
+      "id": "g1_q189",
+      "grade": 1,
+      "subject": "ENGLISH",
+      "topic": "School Objects",
+      "difficulty": "EASY",
+      "questionText": "'board' kelimesinin Türkçe karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'board' kelimesinin Türkçe karşılığı nedir?",
+      "options": [
+        "kalem",
+        "elma",
+        "tahta",
+        "çanta"
+      ],
+      "correctIndex": 2,
+      "explanation": "'board' Türkçe'de 'tahta' demektir."
+    },
+    {
+      "id": "g1_q190",
+      "grade": 1,
+      "subject": "ENGLISH",
+      "topic": "School Objects",
+      "difficulty": "EASY",
+      "questionText": "'tahta' kelimesinin İngilizce karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'tahta' kelimesinin İngilizce karşılığı nedir?",
+      "options": [
+        "pen",
+        "board",
+        "chair",
+        "bag"
+      ],
+      "correctIndex": 1,
+      "explanation": "'tahta' İngilizce'de 'board' demektir."
+    },
+    {
+      "id": "g1_q191",
+      "grade": 1,
+      "subject": "ENGLISH",
+      "topic": "School Objects",
+      "difficulty": "EASY",
+      "questionText": "'door' kelimesinin Türkçe karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'door' kelimesinin Türkçe karşılığı nedir?",
+      "options": [
+        "kapı",
+        "sıra",
+        "elma",
+        "çanta"
+      ],
+      "correctIndex": 0,
+      "explanation": "'door' Türkçe'de 'kapı' demektir."
+    },
+    {
+      "id": "g1_q192",
+      "grade": 1,
+      "subject": "ENGLISH",
+      "topic": "School Objects",
+      "difficulty": "EASY",
+      "questionText": "'kapı' kelimesinin İngilizce karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'kapı' kelimesinin İngilizce karşılığı nedir?",
+      "options": [
+        "door",
+        "bag",
+        "pen",
+        "chair"
+      ],
+      "correctIndex": 0,
+      "explanation": "'kapı' İngilizce'de 'door' demektir."
+    },
+    {
+      "id": "g1_q193",
+      "grade": 1,
+      "subject": "ENGLISH",
+      "topic": "School Objects",
+      "difficulty": "EASY",
+      "questionText": "'window' kelimesinin Türkçe karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'window' kelimesinin Türkçe karşılığı nedir?",
+      "options": [
+        "pencere",
+        "elma",
+        "kitap",
+        "kapı"
+      ],
+      "correctIndex": 0,
+      "explanation": "'window' Türkçe'de 'pencere' demektir."
+    },
+    {
+      "id": "g1_q194",
+      "grade": 1,
+      "subject": "ENGLISH",
+      "topic": "School Objects",
+      "difficulty": "EASY",
+      "questionText": "'pencere' kelimesinin İngilizce karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'pencere' kelimesinin İngilizce karşılığı nedir?",
+      "options": [
+        "door",
+        "chair",
+        "window",
+        "bottle"
+      ],
+      "correctIndex": 2,
+      "explanation": "'pencere' İngilizce'de 'window' demektir."
+    },
+    {
+      "id": "g1_q195",
+      "grade": 1,
+      "subject": "ENGLISH",
+      "topic": "School Objects",
+      "difficulty": "EASY",
+      "questionText": "'chair' kelimesinin Türkçe karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'chair' kelimesinin Türkçe karşılığı nedir?",
+      "options": [
+        "sıra",
+        "elma",
+        "sandalye",
+        "çanta"
+      ],
+      "correctIndex": 2,
+      "explanation": "'chair' Türkçe'de 'sandalye' demektir."
+    },
+    {
+      "id": "g1_q196",
+      "grade": 1,
+      "subject": "ENGLISH",
+      "topic": "School Objects",
+      "difficulty": "EASY",
+      "questionText": "'sandalye' kelimesinin İngilizce karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'sandalye' kelimesinin İngilizce karşılığı nedir?",
+      "options": [
+        "chair",
+        "apple",
+        "board",
+        "door"
+      ],
+      "correctIndex": 0,
+      "explanation": "'sandalye' İngilizce'de 'chair' demektir."
+    },
+    {
+      "id": "g1_q197",
+      "grade": 1,
+      "subject": "ENGLISH",
+      "topic": "School Objects",
+      "difficulty": "EASY",
+      "questionText": "'bottle' kelimesinin Türkçe karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'bottle' kelimesinin Türkçe karşılığı nedir?",
+      "options": [
+        "çanta",
+        "sıra",
+        "kitap",
+        "şişe"
+      ],
+      "correctIndex": 3,
+      "explanation": "'bottle' Türkçe'de 'şişe' demektir."
+    },
+    {
+      "id": "g1_q198",
+      "grade": 1,
+      "subject": "ENGLISH",
+      "topic": "School Objects",
+      "difficulty": "EASY",
+      "questionText": "'şişe' kelimesinin İngilizce karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'şişe' kelimesinin İngilizce karşılığı nedir?",
+      "options": [
+        "door",
+        "chair",
+        "bottle",
+        "window"
+      ],
+      "correctIndex": 2,
+      "explanation": "'şişe' İngilizce'de 'bottle' demektir."
+    },
+    {
+      "id": "g1_q199",
+      "grade": 1,
+      "subject": "ENGLISH",
+      "topic": "School Objects",
+      "difficulty": "EASY",
+      "questionText": "'apple' kelimesinin Türkçe karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'apple' kelimesinin Türkçe karşılığı nedir?",
+      "options": [
+        "tahta",
+        "kalem",
+        "elma",
+        "çanta"
+      ],
+      "correctIndex": 2,
+      "explanation": "'apple' Türkçe'de 'elma' demektir."
+    },
+    {
+      "id": "g1_q200",
+      "grade": 1,
+      "subject": "ENGLISH",
+      "topic": "School Objects",
+      "difficulty": "EASY",
+      "questionText": "'elma' kelimesinin İngilizce karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'elma' kelimesinin İngilizce karşılığı nedir?",
+      "options": [
+        "bottle",
+        "board",
+        "apple",
+        "bag"
+      ],
+      "correctIndex": 2,
+      "explanation": "'elma' İngilizce'de 'apple' demektir."
+    },
+    {
+      "id": "g1_q201",
+      "grade": 1,
+      "subject": "LIFE_SCIENCE",
+      "topic": "İhtiyaç ve İstek",
+      "difficulty": "EASY",
+      "questionText": "Aşağıdakilerden hangisi temel bir ihtiyaçtır?",
+      "imageKey": "",
+      "ttsText": "Aşağıdakilerden hangisi temel bir ihtiyaçtır?",
+      "options": [
+        "video oyunu",
+        "oyuncak",
+        "su",
+        "süs eşyası"
+      ],
+      "correctIndex": 2,
+      "explanation": "Yaşamımızı sürdürmek için ihtiyacımız olan şeylerdir."
+    },
+    {
+      "id": "g1_q202",
+      "grade": 1,
+      "subject": "TURKISH",
+      "topic": "Harf Tanıma",
+      "difficulty": "EASY",
+      "questionText": "Hangi kelime 'a' harfi ile biter?",
+      "imageKey": "",
+      "ttsText": "Hangi kelime 'a' harfi ile biter?",
+      "options": [
+        "kitap",
+        "okul",
+        "masa",
+        "kalem"
+      ],
+      "correctIndex": 2,
+      "explanation": "Doğru cevap 'a' harfi ile biten kelimedir."
+    },
+    {
+      "id": "g1_q203",
+      "grade": 1,
+      "subject": "TURKISH",
+      "topic": "Harf Tanıma",
+      "difficulty": "EASY",
+      "questionText": "Hangi kelime 'p' harfi ile biter?",
+      "imageKey": "",
+      "ttsText": "Hangi kelime 'p' harfi ile biter?",
+      "options": [
+        "okul",
+        "top",
+        "masa",
+        "elma"
+      ],
+      "correctIndex": 1,
+      "explanation": "Doğru cevap 'p' harfi ile biten kelimedir."
+    },
+    {
+      "id": "g1_q204",
+      "grade": 1,
+      "subject": "TURKISH",
+      "topic": "Harf Tanıma",
+      "difficulty": "EASY",
+      "questionText": "Hangi kelime 'l' harfi ile biter?",
+      "imageKey": "",
+      "ttsText": "Hangi kelime 'l' harfi ile biter?",
+      "options": [
+        "elma",
+        "okul",
+        "kitap",
+        "masa"
+      ],
+      "correctIndex": 1,
+      "explanation": "Doğru cevap 'l' harfi ile biten kelimedir."
+    },
+    {
+      "id": "g1_q205",
+      "grade": 1,
+      "subject": "TURKISH",
+      "topic": "Harf Tanıma",
+      "difficulty": "EASY",
+      "questionText": "Hangi kelime 'm' harfi ile biter?",
+      "imageKey": "",
+      "ttsText": "Hangi kelime 'm' harfi ile biter?",
+      "options": [
+        "kitap",
+        "elma",
+        "masa",
+        "kalem"
+      ],
+      "correctIndex": 3,
+      "explanation": "Doğru cevap 'm' harfi ile biten kelimedir."
+    },
+    {
+      "id": "g1_q206",
+      "grade": 1,
+      "subject": "TURKISH",
+      "topic": "Harf Tanıma",
+      "difficulty": "EASY",
+      "questionText": "Hangi kelime 'r' harfi ile biter?",
+      "imageKey": "",
+      "ttsText": "Hangi kelime 'r' harfi ile biter?",
+      "options": [
+        "defter",
+        "masa",
+        "elma",
+        "kitap"
+      ],
+      "correctIndex": 0,
+      "explanation": "Doğru cevap 'r' harfi ile biten kelimedir."
+    },
+    {
+      "id": "g1_q207",
+      "grade": 1,
+      "subject": "TURKISH",
+      "topic": "Harf Tanıma",
+      "difficulty": "EASY",
+      "questionText": "Hangi kelime 'v' harfi ile biter?",
+      "imageKey": "",
+      "ttsText": "Hangi kelime 'v' harfi ile biter?",
+      "options": [
+        "ev",
+        "elma",
+        "masa",
+        "kitap"
+      ],
+      "correctIndex": 0,
+      "explanation": "Doğru cevap 'v' harfi ile biten kelimedir."
+    },
+    {
+      "id": "g1_q208",
+      "grade": 1,
+      "subject": "TURKISH",
+      "topic": "Harf Tanıma",
+      "difficulty": "EASY",
+      "questionText": "Hangi kelime 'k' harfi ile biter?",
+      "imageKey": "",
+      "ttsText": "Hangi kelime 'k' harfi ile biter?",
+      "options": [
+        "elma",
+        "balık",
+        "kitap",
+        "masa"
+      ],
+      "correctIndex": 1,
+      "explanation": "Doğru cevap 'k' harfi ile biten kelimedir."
+    },
+    {
+      "id": "g1_q209",
+      "grade": 1,
+      "subject": "TURKISH",
+      "topic": "Harf Tanıma",
+      "difficulty": "EASY",
+      "questionText": "Hangi kelime 'i' harfi ile biter?",
+      "imageKey": "",
+      "ttsText": "Hangi kelime 'i' harfi ile biter?",
+      "options": [
+        "masa",
+        "kedi",
+        "elma",
+        "kitap"
+      ],
+      "correctIndex": 1,
+      "explanation": "Doğru cevap 'i' harfi ile biten kelimedir."
+    },
+    {
+      "id": "g1_q210",
+      "grade": 1,
+      "subject": "ARTS_MUSIC",
+      "topic": "Ana Renkler",
+      "difficulty": "EASY",
+      "questionText": "Ana renklerden biri hangisidir?",
+      "imageKey": "",
+      "ttsText": "Ana renklerden biri hangisidir?",
+      "options": [
+        "turuncu",
+        "yeşil",
+        "kırmızı",
+        "mor"
+      ],
+      "correctIndex": 2,
+      "explanation": "Kırmızı ana renklerdendir."
+    },
+    {
+      "id": "g1_q211",
+      "grade": 1,
+      "subject": "ARTS_MUSIC",
+      "topic": "Renkler",
+      "difficulty": "EASY",
+      "questionText": "Güneş genellikle hangi renktedir?",
+      "imageKey": "",
+      "ttsText": "Güneş genellikle hangi renktedir?",
+      "options": [
+        "mavi",
+        "turuncu",
+        "sarı",
+        "mor"
+      ],
+      "correctIndex": 2,
+      "explanation": "Güneş genellikle sarı görünür."
+    },
+    {
+      "id": "g1_q212",
+      "grade": 1,
+      "subject": "ARTS_MUSIC",
+      "topic": "Renkler",
+      "difficulty": "EASY",
+      "questionText": "Gökyüzü genellikle hangi renktedir?",
+      "imageKey": "",
+      "ttsText": "Gökyüzü genellikle hangi renktedir?",
+      "options": [
+        "turuncu",
+        "siyah",
+        "mor",
+        "mavi"
+      ],
+      "correctIndex": 3,
+      "explanation": "Gökyüzü genellikle mavi görünür."
+    },
+    {
+      "id": "g1_q213",
+      "grade": 1,
+      "subject": "ARTS_MUSIC",
+      "topic": "Renkler",
+      "difficulty": "EASY",
+      "questionText": "Çimen genellikle hangi renktedir?",
+      "imageKey": "",
+      "ttsText": "Çimen genellikle hangi renktedir?",
+      "options": [
+        "turuncu",
+        "yeşil",
+        "siyah",
+        "kırmızı"
+      ],
+      "correctIndex": 1,
+      "explanation": "Çimen genellikle yeşil görünür."
+    },
+    {
+      "id": "g1_q214",
+      "grade": 1,
+      "subject": "ARTS_MUSIC",
+      "topic": "Renkler",
+      "difficulty": "EASY",
+      "questionText": "Gül genellikle hangi renktedir?",
+      "imageKey": "",
+      "ttsText": "Gül genellikle hangi renktedir?",
+      "options": [
+        "yeşil",
+        "kırmızı",
+        "mor",
+        "siyah"
+      ],
+      "correctIndex": 1,
+      "explanation": "Gül genellikle kırmızı görünür."
+    },
+    {
+      "id": "g1_q215",
+      "grade": 1,
+      "subject": "ARTS_MUSIC",
+      "topic": "Renkler",
+      "difficulty": "EASY",
+      "questionText": "Kar genellikle hangi renktedir?",
+      "imageKey": "",
+      "ttsText": "Kar genellikle hangi renktedir?",
+      "options": [
+        "beyaz",
+        "siyah",
+        "mavi",
+        "yeşil"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kar genellikle beyaz görünür."
+    },
+    {
+      "id": "g1_q216",
+      "grade": 1,
+      "subject": "ARTS_MUSIC",
+      "topic": "Renkler",
+      "difficulty": "EASY",
+      "questionText": "Gece genellikle hangi renktedir?",
+      "imageKey": "",
+      "ttsText": "Gece genellikle hangi renktedir?",
+      "options": [
+        "beyaz",
+        "mor",
+        "turuncu",
+        "siyah"
+      ],
+      "correctIndex": 3,
+      "explanation": "Gece genellikle siyah görünür."
+    },
+    {
+      "id": "g1_q217",
+      "grade": 1,
+      "subject": "ARTS_MUSIC",
+      "topic": "Çalgılar",
+      "difficulty": "EASY",
+      "questionText": "Davul hangi tür bir çalgıdır?",
+      "imageKey": "",
+      "ttsText": "Davul hangi tür bir çalgıdır?",
+      "options": [
+        "vurmalı çalgı",
+        "telli çalgı",
+        "üflemeli çalgı",
+        "yaylı çalgı"
+      ],
+      "correctIndex": 0,
+      "explanation": "Davul vurmalı bir çalgıdır."
+    },
+    {
+      "id": "g1_q218",
+      "grade": 1,
+      "subject": "ARTS_MUSIC",
+      "topic": "Çalgılar",
+      "difficulty": "EASY",
+      "questionText": "Keman hangi tür bir çalgıdır?",
+      "imageKey": "",
+      "ttsText": "Keman hangi tür bir çalgıdır?",
+      "options": [
+        "vurmalı çalgı",
+        "telli çalgı",
+        "üflemeli çalgı",
+        "yaylı çalgı"
+      ],
+      "correctIndex": 3,
+      "explanation": "Keman yaylı bir çalgıdır."
+    },
+    {
+      "id": "g1_q219",
+      "grade": 1,
+      "subject": "ARTS_MUSIC",
+      "topic": "Çalgılar",
+      "difficulty": "EASY",
+      "questionText": "Flüt hangi tür bir çalgıdır?",
+      "imageKey": "",
+      "ttsText": "Flüt hangi tür bir çalgıdır?",
+      "options": [
+        "yaylı çalgı",
+        "üflemeli çalgı",
+        "vurmalı çalgı",
+        "telli çalgı"
+      ],
+      "correctIndex": 1,
+      "explanation": "Flüt üflemeli bir çalgıdır."
+    },
+    {
+      "id": "g1_q220",
+      "grade": 1,
+      "subject": "ARTS_MUSIC",
+      "topic": "Çalgılar",
+      "difficulty": "EASY",
+      "questionText": "Piyano hangi tür bir çalgıdır?",
+      "imageKey": "",
+      "ttsText": "Piyano hangi tür bir çalgıdır?",
+      "options": [
+        "tuşlu çalgı",
+        "yaylı çalgı",
+        "telli çalgı",
+        "üflemeli çalgı"
+      ],
+      "correctIndex": 0,
+      "explanation": "Piyano tuşlu bir çalgıdır."
+    },
+    {
+      "id": "g1_q221",
+      "grade": 1,
+      "subject": "ARTS_MUSIC",
+      "topic": "Çalgılar",
+      "difficulty": "EASY",
+      "questionText": "Bağlama hangi tür bir çalgıdır?",
+      "imageKey": "",
+      "ttsText": "Bağlama hangi tür bir çalgıdır?",
+      "options": [
+        "vurmalı çalgı",
+        "telli çalgı",
+        "üflemeli çalgı",
+        "yaylı çalgı"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bağlama telli bir çalgıdır."
+    },
+    {
+      "id": "g1_q222",
+      "grade": 1,
+      "subject": "ARTS_MUSIC",
+      "topic": "Sanat Eserleri",
+      "difficulty": "EASY",
+      "questionText": "Resim hangi boyutta bir sanat eseridir?",
+      "imageKey": "",
+      "ttsText": "Resim hangi boyutta bir sanat eseridir?",
+      "options": [
+        "dört boyutlu",
+        "hareketli",
+        "iki boyutlu",
+        "sadece dijital"
+      ],
+      "correctIndex": 2,
+      "explanation": "Resim iki boyutlu bir sanat eseridir."
+    },
+    {
+      "id": "g1_q223",
+      "grade": 1,
+      "subject": "ARTS_MUSIC",
+      "topic": "Sanat Eserleri",
+      "difficulty": "EASY",
+      "questionText": "Heykel hangi boyutta bir sanat eseridir?",
+      "imageKey": "",
+      "ttsText": "Heykel hangi boyutta bir sanat eseridir?",
+      "options": [
+        "sadece dijital",
+        "üç boyutlu",
+        "hareketli",
+        "dört boyutlu"
+      ],
+      "correctIndex": 1,
+      "explanation": "Heykel üç boyutlu bir sanat eseridir."
+    },
+    {
+      "id": "g1_q224",
+      "grade": 1,
+      "subject": "ARTS_MUSIC",
+      "topic": "Sanat Eserleri",
+      "difficulty": "EASY",
+      "questionText": "Fotoğraf hangi boyutta bir sanat eseridir?",
+      "imageKey": "",
+      "ttsText": "Fotoğraf hangi boyutta bir sanat eseridir?",
+      "options": [
+        "iki boyutlu",
+        "hareketli",
+        "sadece dijital",
+        "dört boyutlu"
+      ],
+      "correctIndex": 0,
+      "explanation": "Fotoğraf iki boyutlu bir sanat eseridir."
+    },
+    {
+      "id": "g1_q225",
+      "grade": 1,
+      "subject": "ARTS_MUSIC",
+      "topic": "Sanat Eserleri",
+      "difficulty": "EASY",
+      "questionText": "Kukla hangi boyutta bir sanat eseridir?",
+      "imageKey": "",
+      "ttsText": "Kukla hangi boyutta bir sanat eseridir?",
+      "options": [
+        "sadece dijital",
+        "dört boyutlu",
+        "hareketli",
+        "üç boyutlu"
+      ],
+      "correctIndex": 3,
+      "explanation": "Kukla üç boyutlu bir sanat eseridir."
+    },
+    {
+      "id": "g1_q226",
+      "grade": 1,
+      "subject": "ARTS_MUSIC",
+      "topic": "Sanat Eserleri",
+      "difficulty": "EASY",
+      "questionText": "Maske hangi boyutta bir sanat eseridir?",
+      "imageKey": "",
+      "ttsText": "Maske hangi boyutta bir sanat eseridir?",
+      "options": [
+        "hareketli",
+        "sadece dijital",
+        "üç boyutlu",
+        "dört boyutlu"
+      ],
+      "correctIndex": 2,
+      "explanation": "Maske üç boyutlu bir sanat eseridir."
+    },
+    {
+      "id": "g1_q227",
+      "grade": 1,
+      "subject": "ARTS_MUSIC",
+      "topic": "Sanat Eserleri",
+      "difficulty": "EASY",
+      "questionText": "Baskı hangi boyutta bir sanat eseridir?",
+      "imageKey": "",
+      "ttsText": "Baskı hangi boyutta bir sanat eseridir?",
+      "options": [
+        "sadece dijital",
+        "dört boyutlu",
+        "hareketli",
+        "iki boyutlu"
+      ],
+      "correctIndex": 3,
+      "explanation": "Baskı iki boyutlu bir sanat eseridir."
+    },
+    {
+      "id": "g1_q228",
+      "grade": 1,
+      "subject": "ARTS_MUSIC",
+      "topic": "Müzik Terimleri",
+      "difficulty": "EASY",
+      "questionText": "Tempo nedir?",
+      "imageKey": "",
+      "ttsText": "Tempo nedir?",
+      "options": [
+        "çalgının adı",
+        "sessizlik",
+        "müziğin hızı",
+        "sesin rengi"
+      ],
+      "correctIndex": 2,
+      "explanation": "Tempo, müziğin hızı demektir."
+    },
+    {
+      "id": "g1_q229",
+      "grade": 1,
+      "subject": "ARTS_MUSIC",
+      "topic": "Müzik Terimleri",
+      "difficulty": "EASY",
+      "questionText": "Melodi nedir?",
+      "imageKey": "",
+      "ttsText": "Melodi nedir?",
+      "options": [
+        "sesin rengi",
+        "birbiri ardından gelen seslerin ezgisi",
+        "sessizlik",
+        "çalgının adı"
+      ],
+      "correctIndex": 1,
+      "explanation": "Melodi, birbiri ardından gelen seslerin ezgisi demektir."
+    },
+    {
+      "id": "g1_q230",
+      "grade": 1,
+      "subject": "ARTS_MUSIC",
+      "topic": "Renk Karışımları",
+      "difficulty": "EASY",
+      "questionText": "Kırmızı ve sarı karıştırılırsa ne oluşur?",
+      "imageKey": "",
+      "ttsText": "Kırmızı ve sarı karıştırılırsa ne oluşur?",
+      "options": [
+        "pembe",
+        "turuncu",
+        "siyah",
+        "beyaz"
+      ],
+      "correctIndex": 1,
+      "explanation": "Kırmızı ve sarı turuncu verir."
+    },
+    {
+      "id": "g1_q231",
+      "grade": 1,
+      "subject": "ARTS_MUSIC",
+      "topic": "Renk Karışımları",
+      "difficulty": "EASY",
+      "questionText": "Sarı ve mavi karıştırılırsa ne oluşur?",
+      "imageKey": "",
+      "ttsText": "Sarı ve mavi karıştırılırsa ne oluşur?",
+      "options": [
+        "siyah",
+        "pembe",
+        "yeşil",
+        "beyaz"
+      ],
+      "correctIndex": 2,
+      "explanation": "Sarı ve mavi yeşil verir."
+    },
+    {
+      "id": "g1_q232",
+      "grade": 1,
+      "subject": "ARTS_MUSIC",
+      "topic": "Renk Karışımları",
+      "difficulty": "EASY",
+      "questionText": "Kırmızı ve mavi karıştırılırsa ne oluşur?",
+      "imageKey": "",
+      "ttsText": "Kırmızı ve mavi karıştırılırsa ne oluşur?",
+      "options": [
+        "siyah",
+        "beyaz",
+        "mor",
+        "pembe"
+      ],
+      "correctIndex": 2,
+      "explanation": "Kırmızı ve mavi mor verir."
+    },
+    {
+      "id": "g1_q233",
+      "grade": 1,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Okulum ve Güvenlik",
+      "difficulty": "EASY",
+      "questionText": "Aşağıdakilerden hangisi güvenli bir davranıştır?",
+      "imageKey": "",
+      "ttsText": "Aşağıdakilerden hangisi güvenli bir davranıştır?",
+      "options": [
+        "Yabancıdan şeker almak",
+        "Yaya geçidinden geçmek",
+        "Kırmızı ışıkta karşıya geçmek",
+        "Yolda top oynamak"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bu davranış kazaları önler."
+    },
+    {
+      "id": "g1_q234",
+      "grade": 1,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Okulum ve Güvenlik",
+      "difficulty": "EASY",
+      "questionText": "Aşağıdakilerden hangisi tehlikeli bir davranıştır?",
+      "imageKey": "",
+      "ttsText": "Aşağıdakilerden hangisi tehlikeli bir davranıştır?",
+      "options": [
+        "Servise sıraya girerek binmek",
+        "Yolda top oynamak",
+        "Bisiklet sürerken kask takmak",
+        "Ellerimi yıkamadan ağza dokunmamak"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bu davranış kazalara yol açabilir."
+    },
+    {
+      "id": "g1_q235",
+      "grade": 1,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Okulum ve Güvenlik",
+      "difficulty": "EASY",
+      "questionText": "Aile içinde annenin babası kimdir?",
+      "imageKey": "",
+      "ttsText": "Aile içinde annenin babası kimdir?",
+      "options": [
+        "amca",
+        "büyükbaba",
+        "büyükanne",
+        "kuzen"
+      ],
+      "correctIndex": 1,
+      "explanation": "Annenin babası büyükbaba olur."
+    },
+    {
+      "id": "g1_q236",
+      "grade": 1,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Okulum ve Güvenlik",
+      "difficulty": "EASY",
+      "questionText": "Aile içinde annenin kız kardeşi kimdir?",
+      "imageKey": "",
+      "ttsText": "Aile içinde annenin kız kardeşi kimdir?",
+      "options": [
+        "dayı",
+        "kuzen",
+        "teyze",
+        "amca"
+      ],
+      "correctIndex": 2,
+      "explanation": "Annenin kız kardeşi teyze olur."
+    },
+    {
+      "id": "g1_q237",
+      "grade": 1,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Okulum ve Güvenlik",
+      "difficulty": "EASY",
+      "questionText": "Okul çantası nedir?",
+      "imageKey": "",
+      "ttsText": "Okul çantası nedir?",
+      "options": [
+        "su depolanan kap",
+        "okula götürülen eşya",
+        "yemek pişirilen yer",
+        "uyumak için kullanılan eşya"
+      ],
+      "correctIndex": 1,
+      "explanation": "Okul çantası okula götürülen eşya olarak kullanılır."
+    },
+    {
+      "id": "g1_q238",
+      "grade": 1,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Okulum ve Güvenlik",
+      "difficulty": "EASY",
+      "questionText": "Kalem nedir?",
+      "imageKey": "",
+      "ttsText": "Kalem nedir?",
+      "options": [
+        "uyumak için kullanılan eşya",
+        "yazmak için kullanılan eşya",
+        "yemek pişirilen yer",
+        "su depolanan kap"
+      ],
+      "correctIndex": 1,
+      "explanation": "Kalem yazmak için kullanılan eşya olarak kullanılır."
+    },
+    {
+      "id": "g1_q239",
+      "grade": 1,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Okulum ve Güvenlik",
+      "difficulty": "EASY",
+      "questionText": "Makas nedir?",
+      "imageKey": "",
+      "ttsText": "Makas nedir?",
+      "options": [
+        "yemek pişirilen yer",
+        "uyumak için kullanılan eşya",
+        "kesmek için kullanılan eşya",
+        "su depolanan kap"
+      ],
+      "correctIndex": 2,
+      "explanation": "Makas kesmek için kullanılan eşya olarak kullanılır."
+    },
+    {
+      "id": "g1_q240",
+      "grade": 1,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Okulum ve Güvenlik",
+      "difficulty": "EASY",
+      "questionText": "Silgi nedir?",
+      "imageKey": "",
+      "ttsText": "Silgi nedir?",
+      "options": [
+        "su depolanan kap",
+        "uyumak için kullanılan eşya",
+        "yazıyı silmek için kullanılan eşya",
+        "yemek pişirilen yer"
+      ],
+      "correctIndex": 2,
+      "explanation": "Silgi yazıyı silmek için kullanılan eşya olarak kullanılır."
+    },
+    {
+      "id": "g1_q241",
+      "grade": 1,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Sağlıklı Yaşam",
+      "difficulty": "EASY",
+      "questionText": "Hangi davranış sağlığımız için iyidir?",
+      "imageKey": "",
+      "ttsText": "Hangi davranış sağlığımız için iyidir?",
+      "options": [
+        "Gece geç saatlere kadar uyanık kalmak",
+        "Kirli ellerle yemek yemek",
+        "Sabah dişlerini fırçalamak",
+        "Hiç su içmemek"
+      ],
+      "correctIndex": 2,
+      "explanation": "Bu davranış sağlığı destekler."
+    },
+    {
+      "id": "g1_q242",
+      "grade": 1,
+      "subject": "ARTS_MUSIC",
+      "topic": "Çalgılar",
+      "difficulty": "EASY",
+      "questionText": "Davul hangi gruba girer?",
+      "imageKey": "",
+      "ttsText": "Davul hangi gruba girer?",
+      "options": [
+        "vurmalı çalgı",
+        "telli çalgı",
+        "üflemeli çalgı",
+        "yaylı çalgı"
+      ],
+      "correctIndex": 0,
+      "explanation": "Davul vurmalı çalgıdır."
+    },
+    {
+      "id": "g1_q243",
+      "grade": 1,
+      "subject": "ARTS_MUSIC",
+      "topic": "Çalgılar",
+      "difficulty": "EASY",
+      "questionText": "Keman hangi gruba girer?",
+      "imageKey": "",
+      "ttsText": "Keman hangi gruba girer?",
+      "options": [
+        "vurmalı çalgı",
+        "telli çalgı",
+        "yaylı çalgı",
+        "üflemeli çalgı"
+      ],
+      "correctIndex": 2,
+      "explanation": "Keman yaylı çalgıdır."
+    },
+    {
+      "id": "g1_q244",
+      "grade": 1,
+      "subject": "ARTS_MUSIC",
+      "topic": "Çalgılar",
+      "difficulty": "EASY",
+      "questionText": "Flüt hangi gruba girer?",
+      "imageKey": "",
+      "ttsText": "Flüt hangi gruba girer?",
+      "options": [
+        "telli çalgı",
+        "üflemeli çalgı",
+        "vurmalı çalgı",
+        "yaylı çalgı"
+      ],
+      "correctIndex": 1,
+      "explanation": "Flüt üflemeli çalgıdır."
+    },
+    {
+      "id": "g1_q245",
+      "grade": 1,
+      "subject": "ARTS_MUSIC",
+      "topic": "Çalgılar",
+      "difficulty": "EASY",
+      "questionText": "Piyano hangi gruba girer?",
+      "imageKey": "",
+      "ttsText": "Piyano hangi gruba girer?",
+      "options": [
+        "telli çalgı",
+        "yaylı çalgı",
+        "tuşlu çalgı",
+        "üflemeli çalgı"
+      ],
+      "correctIndex": 2,
+      "explanation": "Piyano tuşlu çalgıdır."
+    },
+    {
+      "id": "g1_q246",
+      "grade": 1,
+      "subject": "ARTS_MUSIC",
+      "topic": "Çalgılar",
+      "difficulty": "EASY",
+      "questionText": "Bağlama hangi gruba girer?",
+      "imageKey": "",
+      "ttsText": "Bağlama hangi gruba girer?",
+      "options": [
+        "üflemeli çalgı",
+        "vurmalı çalgı",
+        "telli çalgı",
+        "yaylı çalgı"
+      ],
+      "correctIndex": 2,
+      "explanation": "Bağlama telli çalgıdır."
+    },
+    {
+      "id": "g1_q247",
+      "grade": 1,
+      "subject": "ARTS_MUSIC",
+      "topic": "Çalgılar",
+      "difficulty": "EASY",
+      "questionText": "Gitar hangi gruba girer?",
+      "imageKey": "",
+      "ttsText": "Gitar hangi gruba girer?",
+      "options": [
+        "üflemeli çalgı",
+        "vurmalı çalgı",
+        "yaylı çalgı",
+        "telli çalgı"
+      ],
+      "correctIndex": 3,
+      "explanation": "Gitar telli çalgıdır."
+    },
+    {
+      "id": "g1_q248",
+      "grade": 1,
+      "subject": "ARTS_MUSIC",
+      "topic": "Çalgılar",
+      "difficulty": "EASY",
+      "questionText": "Zurna hangi gruba girer?",
+      "imageKey": "",
+      "ttsText": "Zurna hangi gruba girer?",
+      "options": [
+        "vurmalı çalgı",
+        "telli çalgı",
+        "yaylı çalgı",
+        "üflemeli çalgı"
+      ],
+      "correctIndex": 3,
+      "explanation": "Zurna üflemeli çalgıdır."
+    },
+    {
+      "id": "g1_q249",
+      "grade": 1,
+      "subject": "ARTS_MUSIC",
+      "topic": "Sanat Eserleri",
+      "difficulty": "EASY",
+      "questionText": "Karakalem çizim hangi boyutta bir sanat eseridir?",
+      "imageKey": "",
+      "ttsText": "Karakalem çizim hangi boyutta bir sanat eseridir?",
+      "options": [
+        "hareketli",
+        "sadece dijital",
+        "iki boyutlu",
+        "dört boyutlu"
+      ],
+      "correctIndex": 2,
+      "explanation": "Karakalem çizim iki boyutlu bir eserdir."
+    },
+    {
+      "id": "g1_q250",
+      "grade": 1,
+      "subject": "ARTS_MUSIC",
+      "topic": "Sanat Eserleri",
+      "difficulty": "EASY",
+      "questionText": "Kolaj hangi boyutta bir sanat eseridir?",
+      "imageKey": "",
+      "ttsText": "Kolaj hangi boyutta bir sanat eseridir?",
+      "options": [
+        "sadece dijital",
+        "dört boyutlu",
+        "iki boyutlu",
+        "hareketli"
+      ],
+      "correctIndex": 2,
+      "explanation": "Kolaj iki boyutlu bir eserdir."
+    },
+    {
+      "id": "g1_q251",
+      "grade": 1,
+      "subject": "ARTS_MUSIC",
+      "topic": "Sanat Eserleri",
+      "difficulty": "EASY",
+      "questionText": "Origami hangi boyutta bir sanat eseridir?",
+      "imageKey": "",
+      "ttsText": "Origami hangi boyutta bir sanat eseridir?",
+      "options": [
+        "hareketli",
+        "sadece dijital",
+        "dört boyutlu",
+        "üç boyutlu"
+      ],
+      "correctIndex": 3,
+      "explanation": "Origami üç boyutlu bir eserdir."
+    },
+    {
+      "id": "g1_q252",
+      "grade": 1,
+      "subject": "ARTS_MUSIC",
+      "topic": "Sanat Eserleri",
+      "difficulty": "EASY",
+      "questionText": "Seramik hangi boyutta bir sanat eseridir?",
+      "imageKey": "",
+      "ttsText": "Seramik hangi boyutta bir sanat eseridir?",
+      "options": [
+        "sadece dijital",
+        "üç boyutlu",
+        "hareketli",
+        "dört boyutlu"
+      ],
+      "correctIndex": 1,
+      "explanation": "Seramik üç boyutlu bir eserdir."
+    },
+    {
+      "id": "g1_q253",
+      "grade": 1,
+      "subject": "ARTS_MUSIC",
+      "topic": "Sanat Eserleri",
+      "difficulty": "EASY",
+      "questionText": "Vazo hangi boyutta bir sanat eseridir?",
+      "imageKey": "",
+      "ttsText": "Vazo hangi boyutta bir sanat eseridir?",
+      "options": [
+        "sadece dijital",
+        "dört boyutlu",
+        "üç boyutlu",
+        "hareketli"
+      ],
+      "correctIndex": 2,
+      "explanation": "Vazo üç boyutlu bir eserdir."
+    },
+    {
+      "id": "g1_q254",
+      "grade": 1,
+      "subject": "ARTS_MUSIC",
+      "topic": "Renk Karışımları",
+      "difficulty": "EASY",
+      "questionText": "Yeşil rengi hangi iki rengin karışımıyla oluşur?",
+      "imageKey": "",
+      "ttsText": "Yeşil rengi hangi iki rengin karışımıyla oluşur?",
+      "options": [
+        "mavi ve sarı",
+        "kırmızı ve yeşil",
+        "mavi ve beyaz",
+        "sarı ve siyah"
+      ],
+      "correctIndex": 0,
+      "explanation": "Yeşil mavi ve sarı karışımıyla elde edilir."
+    },
+    {
+      "id": "g1_q255",
+      "grade": 1,
+      "subject": "ARTS_MUSIC",
+      "topic": "Renk Karışımları",
+      "difficulty": "EASY",
+      "questionText": "Turuncu rengi hangi iki rengin karışımıyla oluşur?",
+      "imageKey": "",
+      "ttsText": "Turuncu rengi hangi iki rengin karışımıyla oluşur?",
+      "options": [
+        "sarı ve siyah",
+        "kırmızı ve yeşil",
+        "kırmızı ve sarı",
+        "mavi ve beyaz"
+      ],
+      "correctIndex": 2,
+      "explanation": "Turuncu kırmızı ve sarı karışımıyla elde edilir."
+    },
+    {
+      "id": "g1_q256",
+      "grade": 1,
+      "subject": "ARTS_MUSIC",
+      "topic": "Renk Karışımları",
+      "difficulty": "EASY",
+      "questionText": "Mor rengi hangi iki rengin karışımıyla oluşur?",
+      "imageKey": "",
+      "ttsText": "Mor rengi hangi iki rengin karışımıyla oluşur?",
+      "options": [
+        "kırmızı ve yeşil",
+        "sarı ve siyah",
+        "mavi ve beyaz",
+        "kırmızı ve mavi"
+      ],
+      "correctIndex": 3,
+      "explanation": "Mor kırmızı ve mavi karışımıyla elde edilir."
+    },
+    {
+      "id": "g1_q257",
+      "grade": 1,
+      "subject": "ARTS_MUSIC",
+      "topic": "Renkler",
+      "difficulty": "EASY",
+      "questionText": "Muz genellikle hangi renktedir?",
+      "imageKey": "",
+      "ttsText": "Muz genellikle hangi renktedir?",
+      "options": [
+        "beyaz",
+        "yeşil",
+        "sarı",
+        "kırmızı"
+      ],
+      "correctIndex": 2,
+      "explanation": "Muz genellikle sarı renktedir."
+    },
+    {
+      "id": "g1_q258",
+      "grade": 1,
+      "subject": "ARTS_MUSIC",
+      "topic": "Renkler",
+      "difficulty": "EASY",
+      "questionText": "Çilek genellikle hangi renktedir?",
+      "imageKey": "",
+      "ttsText": "Çilek genellikle hangi renktedir?",
+      "options": [
+        "siyah",
+        "pembe",
+        "mor",
+        "kırmızı"
+      ],
+      "correctIndex": 3,
+      "explanation": "Çilek genellikle kırmızı renktedir."
+    },
+    {
+      "id": "g1_q259",
+      "grade": 1,
+      "subject": "ARTS_MUSIC",
+      "topic": "Renkler",
+      "difficulty": "EASY",
+      "questionText": "Okyanus genellikle hangi renktedir?",
+      "imageKey": "",
+      "ttsText": "Okyanus genellikle hangi renktedir?",
+      "options": [
+        "mavi",
+        "mor",
+        "beyaz",
+        "yeşil"
+      ],
+      "correctIndex": 0,
+      "explanation": "Okyanus genellikle mavi renktedir."
+    },
+    {
+      "id": "g1_q260",
+      "grade": 1,
+      "subject": "ARTS_MUSIC",
+      "topic": "Renkler",
+      "difficulty": "EASY",
+      "questionText": "Ağaç yaprağı genellikle hangi renktedir?",
+      "imageKey": "",
+      "ttsText": "Ağaç yaprağı genellikle hangi renktedir?",
+      "options": [
+        "mor",
+        "beyaz",
+        "yeşil",
+        "sarı"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ağaç yaprağı genellikle yeşil renktedir."
+    },
+    {
+      "id": "g1_q261",
+      "grade": 1,
+      "subject": "ARTS_MUSIC",
+      "topic": "Renkler",
+      "difficulty": "EASY",
+      "questionText": "Havuç genellikle hangi renktedir?",
+      "imageKey": "",
+      "ttsText": "Havuç genellikle hangi renktedir?",
+      "options": [
+        "siyah",
+        "beyaz",
+        "turuncu",
+        "mavi"
+      ],
+      "correctIndex": 2,
+      "explanation": "Havuç genellikle turuncu renktedir."
+    },
+    {
+      "id": "g1_q262",
+      "grade": 1,
+      "subject": "ARTS_MUSIC",
+      "topic": "Renkler",
+      "difficulty": "EASY",
+      "questionText": "Üzüm genellikle hangi renktedir?",
+      "imageKey": "",
+      "ttsText": "Üzüm genellikle hangi renktedir?",
+      "options": [
+        "mor",
+        "yeşil",
+        "pembe",
+        "kırmızı"
+      ],
+      "correctIndex": 0,
+      "explanation": "Üzüm genellikle mor renktedir."
+    },
+    {
+      "id": "g1_q263",
+      "grade": 1,
+      "subject": "ARTS_MUSIC",
+      "topic": "Müzik Terimleri",
+      "difficulty": "EASY",
+      "questionText": "Dinamik nedir?",
+      "imageKey": "",
+      "ttsText": "Dinamik nedir?",
+      "options": [
+        "sessizlik",
+        "çalgının adı",
+        "sesin rengi",
+        "sesin kuvvetli ya da hafif olması"
+      ],
+      "correctIndex": 3,
+      "explanation": "Dinamik, sesin kuvvetli ya da hafif olması demektir."
+    },
+    {
+      "id": "g1_q264",
+      "grade": 1,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Sağlıklı Yaşam",
+      "difficulty": "EASY",
+      "questionText": "Tuvaletten sonra ne yapmalıyız?",
+      "imageKey": "",
+      "ttsText": "Tuvaletten sonra ne yapmalıyız?",
+      "options": [
+        "Hiçbir şey yapmamak",
+        "Ayakkabı giymek",
+        "Ellerimizi yıkamak",
+        "Yüzümüzü boyamak"
+      ],
+      "correctIndex": 2,
+      "explanation": "Bu davranış sağlığımızı ve güvenliğimizi korur."
+    },
+    {
+      "id": "g1_q265",
+      "grade": 1,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Sağlıklı Yaşam",
+      "difficulty": "EASY",
+      "questionText": "Yemekten önce ne yapmalıyız?",
+      "imageKey": "",
+      "ttsText": "Yemekten önce ne yapmalıyız?",
+      "options": [
+        "Masayı kirletmek",
+        "Ellerimizi yıkamak",
+        "Yüksek sesle konuşmak",
+        "Yemeği dağıtmak"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bu davranış sağlığımızı ve güvenliğimizi korur."
+    },
+    {
+      "id": "g1_q266",
+      "grade": 1,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Sağlıklı Yaşam",
+      "difficulty": "EASY",
+      "questionText": "Aşağıdakilerden hangisi sağlıklı bir yiyecektir?",
+      "imageKey": "",
+      "ttsText": "Aşağıdakilerden hangisi sağlıklı bir yiyecektir?",
+      "options": [
+        "Şekerleme",
+        "Elma",
+        "Gazlı içecek",
+        "Cips"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bu davranış sağlığımızı ve güvenliğimizi korur."
+    },
+    {
+      "id": "g1_q267",
+      "grade": 1,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Sağlıklı Yaşam",
+      "difficulty": "EASY",
+      "questionText": "Dişlerimizi hangi eşya ile fırçalarız?",
+      "imageKey": "",
+      "ttsText": "Dişlerimizi hangi eşya ile fırçalarız?",
+      "options": [
+        "Tarak",
+        "Diş fırçası",
+        "Makas",
+        "Kalem"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bu davranış sağlığımızı ve güvenliğimizi korur."
+    },
+    {
+      "id": "g1_q268",
+      "grade": 1,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Sağlıklı Yaşam",
+      "difficulty": "EASY",
+      "questionText": "Bir kaza olduğunda ilk ne yapılmalı?",
+      "imageKey": "",
+      "ttsText": "Bir kaza olduğunda ilk ne yapılmalı?",
+      "options": [
+        "Kaçıp gitmek",
+        "Olay yerinde gülmek",
+        "Yetişkin birine haber vermek",
+        "Eşyaları toplamak"
+      ],
+      "correctIndex": 2,
+      "explanation": "Bu davranış sağlığımızı ve güvenliğimizi korur."
+    },
+    {
+      "id": "g1_q269",
+      "grade": 1,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Sağlıklı Yaşam",
+      "difficulty": "EASY",
+      "questionText": "Sokakta tanımadığımız biri bizi çağırırsa ne yapmalıyız?",
+      "imageKey": "",
+      "ttsText": "Sokakta tanımadığımız biri bizi çağırırsa ne yapmalıyız?",
+      "options": [
+        "Hemen uzaklaşıp yetişkinden yardım istemek",
+        "Onunla konuşmak",
+        "Bakıp gülmek",
+        "Yanına gitmek"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bu davranış sağlığımızı ve güvenliğimizi korur."
+    },
+    {
+      "id": "g1_q270",
+      "grade": 1,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Sağlıklı Yaşam",
+      "difficulty": "EASY",
+      "questionText": "Yangın sırasında ne yapılmaz?",
+      "imageKey": "",
+      "ttsText": "Yangın sırasında ne yapılmaz?",
+      "options": [
+        "Yetişkini çağırmak",
+        "Yere eğilerek çıkmak",
+        "Asansöre binmek",
+        "Merdivenden inmek"
+      ],
+      "correctIndex": 2,
+      "explanation": "Bu davranış sağlığımızı ve güvenliğimizi korur."
+    },
+    {
+      "id": "g1_q271",
+      "grade": 1,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Sağlıklı Yaşam",
+      "difficulty": "EASY",
+      "questionText": "Yağmurlu bir günde hangi eşya kullanılır?",
+      "imageKey": "",
+      "ttsText": "Yağmurlu bir günde hangi eşya kullanılır?",
+      "options": [
+        "Mayo",
+        "Güneş gözlüğü",
+        "Şemsiye",
+        "Kürek"
+      ],
+      "correctIndex": 2,
+      "explanation": "Bu davranış sağlığımızı ve güvenliğimizi korur."
+    },
+    {
+      "id": "g1_q272",
+      "grade": 1,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Sağlıklı Yaşam",
+      "difficulty": "EASY",
+      "questionText": "Okulda sınıf kurallarına uymak neyi gösterir?",
+      "imageKey": "",
+      "ttsText": "Okulda sınıf kurallarına uymak neyi gösterir?",
+      "options": [
+        "Saygıyı",
+        "Tembelliği",
+        "Kayıtsızlığı",
+        "Gürültüyü"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bu davranış sağlığımızı ve güvenliğimizi korur."
+    },
+    {
+      "id": "g1_q273",
+      "grade": 1,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Sağlıklı Yaşam",
+      "difficulty": "EASY",
+      "questionText": "Oyun oynarken arkadaşımıza nasıl davranmalıyız?",
+      "imageKey": "",
+      "ttsText": "Oyun oynarken arkadaşımıza nasıl davranmalıyız?",
+      "options": [
+        "Oyunu bozmalıyız",
+        "Paylaşımcı olmalıyız",
+        "Onu dışlamalıyız",
+        "Kavga etmeliyiz"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bu davranış sağlığımızı ve güvenliğimizi korur."
+    }
+  ]
+}

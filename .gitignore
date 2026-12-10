@@ -1,0 +1,19 @@
+# Gradle / Android build output
+.gradle/
+build/
+**/build/
+.idea/
+*.iml
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Signing: never commit keystores or passwords
+*.jks
+*.keystore
+keystore.properties
+
+# OS junk
+.DS_Store
+Thumbs.db

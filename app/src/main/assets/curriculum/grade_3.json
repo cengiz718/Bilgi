@@ -1,0 +1,6097 @@
+{
+  "grade": 3,
+  "topics": [
+    {
+      "id": "g3_tr_1",
+      "grade": 3,
+      "subject": "TURKISH",
+      "title": "Eş Anlamlı Kelimeler",
+      "summaryText": "Yazılışları farklı ama anlamları aynı olan kelimelerdir. Örnek: Okul - Mektep, Öğrenci - Talebe.",
+      "ttsSummary": "Yazılışları farklı ama anlamları aynı olan kelimelerdir. Örnek: Okul - Mektep, Öğrenci - Talebe.",
+      "mascotTip": "Aynı anlama gelen farklı kelimeleri bulalım!",
+      "imageKey": ""
+    },
+    {
+      "id": "g3_mat_1",
+      "grade": 3,
+      "subject": "MATH",
+      "title": "Bölme İşlemi ve Uzunluk",
+      "summaryText": "Bölme, eşit paylaştırmadır. Uzunluk ölçüsü temel birimi metredir (m).",
+      "ttsSummary": "Bölme, eşit paylaştırmadır. Uzunluk ölçüsü temel birimi metredir (m).",
+      "mascotTip": "1 metre = 100 santimetre olduğunu unutma!",
+      "imageKey": ""
+    },
+    {
+      "id": "g3_fen_1",
+      "grade": 3,
+      "subject": "SCIENCE",
+      "title": "Canlılar ve Madde",
+      "summaryText": "Bitkiler, hayvanlar ve insanlar canlı varlıklardır. Maddeler katı, sıvı ve gaz halde bulunur.",
+      "ttsSummary": "Bitkiler, hayvanlar ve insanlar canlı varlıklardır. Maddeler katı, sıvı ve gaz halde bulunur.",
+      "mascotTip": "Çevrendeki katı ve sıvı maddelere örnekler düşün!",
+      "imageKey": ""
+    },
+    {
+      "id": "g3_hb_1",
+      "grade": 3,
+      "subject": "LIFE_SCIENCE",
+      "title": "Toplum Kuralları",
+      "summaryText": "Ortak yaşam alanlarını temiz tutmak ve sıraya uymak toplum kurallarındandır.",
+      "ttsSummary": "Ortak yaşam alanlarını temiz tutmak ve sıraya uymak toplum kurallarındandır.",
+      "mascotTip": "Saygılı davranmak herkesi mutlu eder!",
+      "imageKey": ""
+    },
+    {
+      "id": "g3_ing_1",
+      "grade": 3,
+      "subject": "ENGLISH",
+      "title": "Family",
+      "summaryText": "Mother = Anne, Father = Baba, Sister = Kız kardeş, Brother = Erkek kardeş.",
+      "ttsSummary": "Mother = Anne, Father = Baba, Sister = Kız kardeş, Brother = Erkek kardeş.",
+      "mascotTip": "Aile bireylerini İngilizce söyleyelim!",
+      "imageKey": ""
+    },
+    {
+      "id": "g3_gm_1",
+      "grade": 3,
+      "subject": "ARTS_MUSIC",
+      "title": "Nota Süreleri ve Sanat Eserleri",
+      "summaryText": "Notalar farklı sürelerde çalınır. Dörtlük nota bir vuruş, yarım nota iki vuruş, bütün nota dört vuruş alır. Sanat eserleri iki ya da üç boyutlu olabilir.",
+      "ttsSummary": "Notalar farklı sürelerde çalınır. Dörtlük nota bir vuruş, yarım nota iki vuruş, bütün nota dört vuruş alır. Sanat eserleri iki ya da üç boyutlu olabilir.",
+      "mascotTip": "Vuruşları ayaklarınla sayarak ritmi hissedelim!",
+      "imageKey": ""
+    }
+  ],
+  "questions": [
+    {
+      "id": "g3_q001",
+      "grade": 3,
+      "subject": "TURKISH",
+      "topic": "Eş Anlam",
+      "difficulty": "EASY",
+      "questionText": "'Hediye' kelimesinin eş anlamlısı hangisidir?",
+      "imageKey": "",
+      "ttsText": "'Hediye' kelimesinin eş anlamlısı hangisidir?",
+      "options": [
+        "Armağan",
+        "Soru",
+        "Kitap",
+        "Oyun"
+      ],
+      "correctIndex": 0,
+      "explanation": "Hediye ve armağan aynı anlama gelir."
+    },
+    {
+      "id": "g3_q002",
+      "grade": 3,
+      "subject": "TURKISH",
+      "topic": "Noktalama",
+      "difficulty": "MEDIUM",
+      "questionText": "Sevinç, korku veya şaşırma bildiren cümlelerin sonuna ne konur?",
+      "imageKey": "",
+      "ttsText": "Sevinç, korku veya şaşırma bildiren cümlelerin sonuna ne konur?",
+      "options": [
+        "Nokta",
+        "Virgül",
+        "Ünlem (!)",
+        "Soru işareti"
+      ],
+      "correctIndex": 2,
+      "explanation": "Duygu bildiren cümlelerin sonuna ünlem (!) işareti konur."
+    },
+    {
+      "id": "g3_q003",
+      "grade": 3,
+      "subject": "MATH",
+      "topic": "Bölme",
+      "difficulty": "EASY",
+      "questionText": "18 cevizi 3 arkadaşa eşit paylaştırırsak her birine kaç ceviz düşer?",
+      "imageKey": "",
+      "ttsText": "18 cevizi 3 arkadaşa eşit paylaştırırsak her birine kaç ceviz düşer?",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "4"
+      ],
+      "correctIndex": 1,
+      "explanation": "18 / 3 = 6 ceviz düşer."
+    },
+    {
+      "id": "g3_q004",
+      "grade": 3,
+      "subject": "MATH",
+      "topic": "Uzunluk Ölçme",
+      "difficulty": "MEDIUM",
+      "questionText": "2 metre kaç santimetredir?",
+      "imageKey": "",
+      "ttsText": "2 metre kaç santimetredir?",
+      "options": [
+        "20 cm",
+        "100 cm",
+        "200 cm",
+        "2000 cm"
+      ],
+      "correctIndex": 2,
+      "explanation": "1 m = 100 cm olduğu için 2 m = 200 cm'dir."
+    },
+    {
+      "id": "g3_q005",
+      "grade": 3,
+      "subject": "MATH",
+      "topic": "Problem Çözme",
+      "difficulty": "HARD",
+      "questionText": "Bir sınıfta 14 kız, kızlardan 3 fazla erkek öğrenci vardır. Sınıf mevcudu kaçtır?",
+      "imageKey": "",
+      "ttsText": "Bir sınıfta 14 kız, kızlardan 3 fazla erkek öğrenci vardır. Sınıf mevcudu kaçtır?",
+      "options": [
+        "28",
+        "31",
+        "25",
+        "17"
+      ],
+      "correctIndex": 1,
+      "explanation": "Erkekler: 14 + 3 = 17. Toplam: 14 + 17 = 31."
+    },
+    {
+      "id": "g3_q006",
+      "grade": 3,
+      "subject": "SCIENCE",
+      "topic": "Maddenin Halleri",
+      "difficulty": "EASY",
+      "questionText": "Su, süt ve zeytinyağı maddenin hangi haline örnektir?",
+      "imageKey": "",
+      "ttsText": "Su, süt ve zeytinyağı maddenin hangi haline örnektir?",
+      "options": [
+        "Katı",
+        "Sıvı",
+        "Gaz",
+        "Plazma"
+      ],
+      "correctIndex": 1,
+      "explanation": "Akışkan olan su, süt ve yağ sıvı haldedir."
+    },
+    {
+      "id": "g3_q007",
+      "grade": 3,
+      "subject": "SCIENCE",
+      "topic": "Canlılar",
+      "difficulty": "EASY",
+      "questionText": "Aşağıdakilerden hangisi bir canlı varlıktır?",
+      "imageKey": "",
+      "ttsText": "Aşağıdakilerden hangisi bir canlı varlıktır?",
+      "options": [
+        "Taş",
+        "Papatya",
+        "Masa",
+        "Bulut"
+      ],
+      "correctIndex": 1,
+      "explanation": "Papatya büyüyen ve beslenen canlı bir bitkidir."
+    },
+    {
+      "id": "g3_q008",
+      "grade": 3,
+      "subject": "SCIENCE",
+      "topic": "Kuvvet",
+      "difficulty": "MEDIUM",
+      "questionText": "Duran bir topa ayağımızla vurduğumuzda topa ne uygulamış oluruz?",
+      "imageKey": "",
+      "ttsText": "Duran bir topa ayağımızla vurduğumuzda topa ne uygulamış oluruz?",
+      "options": [
+        "İtme kuvveti",
+        "Çekme kuvveti",
+        "Isı",
+        "Işık"
+      ],
+      "correctIndex": 0,
+      "explanation": "Topa vurarak itme kuvveti uygularız."
+    },
+    {
+      "id": "g3_q009",
+      "grade": 3,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Doğayı Koruma",
+      "difficulty": "MEDIUM",
+      "questionText": "Kağıt ve cam atıkları geri dönüşüm kutusuna atmak ne sağlar?",
+      "imageKey": "",
+      "ttsText": "Kağıt ve cam atıkları geri dönüşüm kutusuna atmak ne sağlar?",
+      "options": [
+        "Çevreyi kirletir",
+        "Doğayı ve ağaçları korur",
+        "Zaman kaybıdır",
+        "Hiçbir şey"
+      ],
+      "correctIndex": 1,
+      "explanation": "Geri dönüşüm doğal kaynaklarımızı korur."
+    },
+    {
+      "id": "g3_q010",
+      "grade": 3,
+      "subject": "ENGLISH",
+      "topic": "Family",
+      "difficulty": "EASY",
+      "questionText": "'Mother' kelimesinin Türkçe karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "Who is Mother?",
+      "options": [
+        "Baba",
+        "Kardeş",
+        "Anne",
+        "Teyze"
+      ],
+      "correctIndex": 2,
+      "explanation": "Mother, anne demektir."
+    },
+    {
+      "id": "g3_q011",
+      "grade": 3,
+      "subject": "MATH",
+      "topic": "Bölme",
+      "difficulty": "MEDIUM",
+      "questionText": "36 : 9 kaç eder?",
+      "imageKey": "",
+      "ttsText": "36 : 9 kaç eder?",
+      "options": [
+        "1",
+        "4",
+        "6",
+        "3"
+      ],
+      "correctIndex": 1,
+      "explanation": "36 sayısı 9 ile 4 kez bölünebilir."
+    },
+    {
+      "id": "g3_q012",
+      "grade": 3,
+      "subject": "MATH",
+      "topic": "Toplama ve Çıkarma (1000'e kadar)",
+      "difficulty": "HARD",
+      "questionText": "339 + 147 kaç eder?",
+      "imageKey": "",
+      "ttsText": "339 + 147 kaç eder?",
+      "options": [
+        "486",
+        "397",
+        "452",
+        "364"
+      ],
+      "correctIndex": 0,
+      "explanation": "339 + 147 = 486"
+    },
+    {
+      "id": "g3_q013",
+      "grade": 3,
+      "subject": "MATH",
+      "topic": "Çarpma Tablosu",
+      "difficulty": "MEDIUM",
+      "questionText": "4 x 9 kaç eder?",
+      "imageKey": "",
+      "ttsText": "4 x 9 kaç eder?",
+      "options": [
+        "36",
+        "24",
+        "33",
+        "29"
+      ],
+      "correctIndex": 0,
+      "explanation": "4 x 9 = 36"
+    },
+    {
+      "id": "g3_q014",
+      "grade": 3,
+      "subject": "MATH",
+      "topic": "Bölme",
+      "difficulty": "MEDIUM",
+      "questionText": "70 : 7 kaç eder?",
+      "imageKey": "",
+      "ttsText": "70 : 7 kaç eder?",
+      "options": [
+        "11",
+        "9",
+        "10",
+        "7"
+      ],
+      "correctIndex": 2,
+      "explanation": "70 sayısı 7 ile 10 kez bölünebilir."
+    },
+    {
+      "id": "g3_q015",
+      "grade": 3,
+      "subject": "MATH",
+      "topic": "Toplama ve Çıkarma (1000'e kadar)",
+      "difficulty": "HARD",
+      "questionText": "404 + 445 kaç eder?",
+      "imageKey": "",
+      "ttsText": "404 + 445 kaç eder?",
+      "options": [
+        "834",
+        "849",
+        "691",
+        "939"
+      ],
+      "correctIndex": 1,
+      "explanation": "404 + 445 = 849"
+    },
+    {
+      "id": "g3_q016",
+      "grade": 3,
+      "subject": "MATH",
+      "topic": "Çarpma Tablosu",
+      "difficulty": "MEDIUM",
+      "questionText": "5 x 9 kaç eder?",
+      "imageKey": "",
+      "ttsText": "5 x 9 kaç eder?",
+      "options": [
+        "47",
+        "42",
+        "35",
+        "45"
+      ],
+      "correctIndex": 3,
+      "explanation": "5 x 9 = 45"
+    },
+    {
+      "id": "g3_q017",
+      "grade": 3,
+      "subject": "MATH",
+      "topic": "Bölme",
+      "difficulty": "MEDIUM",
+      "questionText": "32 : 4 kaç eder?",
+      "imageKey": "",
+      "ttsText": "32 : 4 kaç eder?",
+      "options": [
+        "11",
+        "4",
+        "9",
+        "8"
+      ],
+      "correctIndex": 3,
+      "explanation": "32 sayısı 4 ile 8 kez bölünebilir."
+    },
+    {
+      "id": "g3_q018",
+      "grade": 3,
+      "subject": "MATH",
+      "topic": "Toplama ve Çıkarma (1000'e kadar)",
+      "difficulty": "HARD",
+      "questionText": "149 + 216 kaç eder?",
+      "imageKey": "",
+      "ttsText": "149 + 216 kaç eder?",
+      "options": [
+        "365",
+        "401",
+        "256",
+        "422"
+      ],
+      "correctIndex": 0,
+      "explanation": "149 + 216 = 365"
+    },
+    {
+      "id": "g3_q019",
+      "grade": 3,
+      "subject": "MATH",
+      "topic": "Çarpma Tablosu",
+      "difficulty": "MEDIUM",
+      "questionText": "6 x 9 kaç eder?",
+      "imageKey": "",
+      "ttsText": "6 x 9 kaç eder?",
+      "options": [
+        "65",
+        "50",
+        "70",
+        "54"
+      ],
+      "correctIndex": 3,
+      "explanation": "6 x 9 = 54"
+    },
+    {
+      "id": "g3_q020",
+      "grade": 3,
+      "subject": "MATH",
+      "topic": "Bölme",
+      "difficulty": "MEDIUM",
+      "questionText": "48 : 6 kaç eder?",
+      "imageKey": "",
+      "ttsText": "48 : 6 kaç eder?",
+      "options": [
+        "8",
+        "7",
+        "5",
+        "4"
+      ],
+      "correctIndex": 0,
+      "explanation": "48 sayısı 6 ile 8 kez bölünebilir."
+    },
+    {
+      "id": "g3_q021",
+      "grade": 3,
+      "subject": "MATH",
+      "topic": "Toplama ve Çıkarma (1000'e kadar)",
+      "difficulty": "HARD",
+      "questionText": "430 + 374 kaç eder?",
+      "imageKey": "",
+      "ttsText": "430 + 374 kaç eder?",
+      "options": [
+        "804",
+        "1038",
+        "858",
+        "982"
+      ],
+      "correctIndex": 0,
+      "explanation": "430 + 374 = 804"
+    },
+    {
+      "id": "g3_q022",
+      "grade": 3,
+      "subject": "MATH",
+      "topic": "Çarpma Tablosu",
+      "difficulty": "MEDIUM",
+      "questionText": "5 x 4 kaç eder?",
+      "imageKey": "",
+      "ttsText": "5 x 4 kaç eder?",
+      "options": [
+        "20",
+        "21",
+        "15",
+        "13"
+      ],
+      "correctIndex": 0,
+      "explanation": "5 x 4 = 20"
+    },
+    {
+      "id": "g3_q023",
+      "grade": 3,
+      "subject": "MATH",
+      "topic": "Bölme",
+      "difficulty": "MEDIUM",
+      "questionText": "18 : 9 kaç eder?",
+      "imageKey": "",
+      "ttsText": "18 : 9 kaç eder?",
+      "options": [
+        "2",
+        "1",
+        "4",
+        "5"
+      ],
+      "correctIndex": 0,
+      "explanation": "18 sayısı 9 ile 2 kez bölünebilir."
+    },
+    {
+      "id": "g3_q024",
+      "grade": 3,
+      "subject": "MATH",
+      "topic": "Toplama ve Çıkarma (1000'e kadar)",
+      "difficulty": "HARD",
+      "questionText": "298 + 418 kaç eder?",
+      "imageKey": "",
+      "ttsText": "298 + 418 kaç eder?",
+      "options": [
+        "808",
+        "921",
+        "572",
+        "716"
+      ],
+      "correctIndex": 3,
+      "explanation": "298 + 418 = 716"
+    },
+    {
+      "id": "g3_q025",
+      "grade": 3,
+      "subject": "MATH",
+      "topic": "Bölme",
+      "difficulty": "MEDIUM",
+      "questionText": "9 : 3 kaç eder?",
+      "imageKey": "",
+      "ttsText": "9 : 3 kaç eder?",
+      "options": [
+        "4",
+        "1",
+        "6",
+        "3"
+      ],
+      "correctIndex": 3,
+      "explanation": "9 sayısı 3 ile 3 kez bölünebilir."
+    },
+    {
+      "id": "g3_q026",
+      "grade": 3,
+      "subject": "MATH",
+      "topic": "Toplama ve Çıkarma (1000'e kadar)",
+      "difficulty": "HARD",
+      "questionText": "437 + 177 kaç eder?",
+      "imageKey": "",
+      "ttsText": "437 + 177 kaç eder?",
+      "options": [
+        "565",
+        "614",
+        "640",
+        "775"
+      ],
+      "correctIndex": 1,
+      "explanation": "437 + 177 = 614"
+    },
+    {
+      "id": "g3_q027",
+      "grade": 3,
+      "subject": "MATH",
+      "topic": "Çarpma Tablosu",
+      "difficulty": "MEDIUM",
+      "questionText": "3 x 3 kaç eder?",
+      "imageKey": "",
+      "ttsText": "3 x 3 kaç eder?",
+      "options": [
+        "10",
+        "11",
+        "9",
+        "5"
+      ],
+      "correctIndex": 2,
+      "explanation": "3 x 3 = 9"
+    },
+    {
+      "id": "g3_q028",
+      "grade": 3,
+      "subject": "MATH",
+      "topic": "Bölme",
+      "difficulty": "MEDIUM",
+      "questionText": "18 : 2 kaç eder?",
+      "imageKey": "",
+      "ttsText": "18 : 2 kaç eder?",
+      "options": [
+        "5",
+        "9",
+        "10",
+        "13"
+      ],
+      "correctIndex": 1,
+      "explanation": "18 sayısı 2 ile 9 kez bölünebilir."
+    },
+    {
+      "id": "g3_q029",
+      "grade": 3,
+      "subject": "MATH",
+      "topic": "Toplama ve Çıkarma (1000'e kadar)",
+      "difficulty": "HARD",
+      "questionText": "124 + 308 kaç eder?",
+      "imageKey": "",
+      "ttsText": "124 + 308 kaç eder?",
+      "options": [
+        "323",
+        "366",
+        "322",
+        "432"
+      ],
+      "correctIndex": 3,
+      "explanation": "124 + 308 = 432"
+    },
+    {
+      "id": "g3_q030",
+      "grade": 3,
+      "subject": "MATH",
+      "topic": "Çarpma Tablosu",
+      "difficulty": "MEDIUM",
+      "questionText": "2 x 4 kaç eder?",
+      "imageKey": "",
+      "ttsText": "2 x 4 kaç eder?",
+      "options": [
+        "11",
+        "5",
+        "9",
+        "8"
+      ],
+      "correctIndex": 3,
+      "explanation": "2 x 4 = 8"
+    },
+    {
+      "id": "g3_q031",
+      "grade": 3,
+      "subject": "MATH",
+      "topic": "Bölme",
+      "difficulty": "MEDIUM",
+      "questionText": "42 : 6 kaç eder?",
+      "imageKey": "",
+      "ttsText": "42 : 6 kaç eder?",
+      "options": [
+        "7",
+        "4",
+        "10",
+        "5"
+      ],
+      "correctIndex": 0,
+      "explanation": "42 sayısı 6 ile 7 kez bölünebilir."
+    },
+    {
+      "id": "g3_q032",
+      "grade": 3,
+      "subject": "MATH",
+      "topic": "Toplama ve Çıkarma (1000'e kadar)",
+      "difficulty": "HARD",
+      "questionText": "478 + 233 kaç eder?",
+      "imageKey": "",
+      "ttsText": "478 + 233 kaç eder?",
+      "options": [
+        "711",
+        "753",
+        "920",
+        "529"
+      ],
+      "correctIndex": 0,
+      "explanation": "478 + 233 = 711"
+    },
+    {
+      "id": "g3_q033",
+      "grade": 3,
+      "subject": "MATH",
+      "topic": "Çarpma Tablosu",
+      "difficulty": "MEDIUM",
+      "questionText": "3 x 5 kaç eder?",
+      "imageKey": "",
+      "ttsText": "3 x 5 kaç eder?",
+      "options": [
+        "15",
+        "13",
+        "9",
+        "21"
+      ],
+      "correctIndex": 0,
+      "explanation": "3 x 5 = 15"
+    },
+    {
+      "id": "g3_q034",
+      "grade": 3,
+      "subject": "MATH",
+      "topic": "Bölme",
+      "difficulty": "MEDIUM",
+      "questionText": "72 : 9 kaç eder?",
+      "imageKey": "",
+      "ttsText": "72 : 9 kaç eder?",
+      "options": [
+        "8",
+        "5",
+        "9",
+        "12"
+      ],
+      "correctIndex": 0,
+      "explanation": "72 sayısı 9 ile 8 kez bölünebilir."
+    },
+    {
+      "id": "g3_q035",
+      "grade": 3,
+      "subject": "MATH",
+      "topic": "Toplama ve Çıkarma (1000'e kadar)",
+      "difficulty": "HARD",
+      "questionText": "228 + 345 kaç eder?",
+      "imageKey": "",
+      "ttsText": "228 + 345 kaç eder?",
+      "options": [
+        "693",
+        "480",
+        "418",
+        "573"
+      ],
+      "correctIndex": 3,
+      "explanation": "228 + 345 = 573"
+    },
+    {
+      "id": "g3_q036",
+      "grade": 3,
+      "subject": "MATH",
+      "topic": "Çarpma Tablosu",
+      "difficulty": "MEDIUM",
+      "questionText": "2 x 3 kaç eder?",
+      "imageKey": "",
+      "ttsText": "2 x 3 kaç eder?",
+      "options": [
+        "7",
+        "9",
+        "6",
+        "8"
+      ],
+      "correctIndex": 2,
+      "explanation": "2 x 3 = 6"
+    },
+    {
+      "id": "g3_q037",
+      "grade": 3,
+      "subject": "MATH",
+      "topic": "Bölme",
+      "difficulty": "MEDIUM",
+      "questionText": "15 : 3 kaç eder?",
+      "imageKey": "",
+      "ttsText": "15 : 3 kaç eder?",
+      "options": [
+        "4",
+        "6",
+        "8",
+        "5"
+      ],
+      "correctIndex": 3,
+      "explanation": "15 sayısı 3 ile 5 kez bölünebilir."
+    },
+    {
+      "id": "g3_q038",
+      "grade": 3,
+      "subject": "MATH",
+      "topic": "Toplama ve Çıkarma (1000'e kadar)",
+      "difficulty": "HARD",
+      "questionText": "155 + 314 kaç eder?",
+      "imageKey": "",
+      "ttsText": "155 + 314 kaç eder?",
+      "options": [
+        "442",
+        "369",
+        "439",
+        "469"
+      ],
+      "correctIndex": 3,
+      "explanation": "155 + 314 = 469"
+    },
+    {
+      "id": "g3_q039",
+      "grade": 3,
+      "subject": "MATH",
+      "topic": "Çarpma Tablosu",
+      "difficulty": "MEDIUM",
+      "questionText": "2 x 6 kaç eder?",
+      "imageKey": "",
+      "ttsText": "2 x 6 kaç eder?",
+      "options": [
+        "15",
+        "8",
+        "12",
+        "14"
+      ],
+      "correctIndex": 2,
+      "explanation": "2 x 6 = 12"
+    },
+    {
+      "id": "g3_q040",
+      "grade": 3,
+      "subject": "MATH",
+      "topic": "Toplama ve Çıkarma (1000'e kadar)",
+      "difficulty": "HARD",
+      "questionText": "238 + 479 kaç eder?",
+      "imageKey": "",
+      "ttsText": "238 + 479 kaç eder?",
+      "options": [
+        "664",
+        "758",
+        "717",
+        "852"
+      ],
+      "correctIndex": 2,
+      "explanation": "238 + 479 = 717"
+    },
+    {
+      "id": "g3_q041",
+      "grade": 3,
+      "subject": "MATH",
+      "topic": "Bölme",
+      "difficulty": "MEDIUM",
+      "questionText": "60 : 6 kaç eder?",
+      "imageKey": "",
+      "ttsText": "60 : 6 kaç eder?",
+      "options": [
+        "8",
+        "7",
+        "13",
+        "10"
+      ],
+      "correctIndex": 3,
+      "explanation": "60 sayısı 6 ile 10 kez bölünebilir."
+    },
+    {
+      "id": "g3_q042",
+      "grade": 3,
+      "subject": "MATH",
+      "topic": "Toplama ve Çıkarma (1000'e kadar)",
+      "difficulty": "HARD",
+      "questionText": "453 + 215 kaç eder?",
+      "imageKey": "",
+      "ttsText": "453 + 215 kaç eder?",
+      "options": [
+        "811",
+        "870",
+        "668",
+        "624"
+      ],
+      "correctIndex": 2,
+      "explanation": "453 + 215 = 668"
+    },
+    {
+      "id": "g3_q043",
+      "grade": 3,
+      "subject": "MATH",
+      "topic": "Çarpma Tablosu",
+      "difficulty": "MEDIUM",
+      "questionText": "3 x 8 kaç eder?",
+      "imageKey": "",
+      "ttsText": "3 x 8 kaç eder?",
+      "options": [
+        "21",
+        "24",
+        "32",
+        "28"
+      ],
+      "correctIndex": 1,
+      "explanation": "3 x 8 = 24"
+    },
+    {
+      "id": "g3_q044",
+      "grade": 3,
+      "subject": "MATH",
+      "topic": "Bölme",
+      "difficulty": "MEDIUM",
+      "questionText": "24 : 4 kaç eder?",
+      "imageKey": "",
+      "ttsText": "24 : 4 kaç eder?",
+      "options": [
+        "3",
+        "7",
+        "8",
+        "6"
+      ],
+      "correctIndex": 3,
+      "explanation": "24 sayısı 4 ile 6 kez bölünebilir."
+    },
+    {
+      "id": "g3_q045",
+      "grade": 3,
+      "subject": "MATH",
+      "topic": "Toplama ve Çıkarma (1000'e kadar)",
+      "difficulty": "HARD",
+      "questionText": "237 + 332 kaç eder?",
+      "imageKey": "",
+      "ttsText": "237 + 332 kaç eder?",
+      "options": [
+        "596",
+        "490",
+        "569",
+        "502"
+      ],
+      "correctIndex": 2,
+      "explanation": "237 + 332 = 569"
+    },
+    {
+      "id": "g3_q046",
+      "grade": 3,
+      "subject": "MATH",
+      "topic": "Çarpma Tablosu",
+      "difficulty": "MEDIUM",
+      "questionText": "7 x 6 kaç eder?",
+      "imageKey": "",
+      "ttsText": "7 x 6 kaç eder?",
+      "options": [
+        "40",
+        "45",
+        "42",
+        "55"
+      ],
+      "correctIndex": 2,
+      "explanation": "7 x 6 = 42"
+    },
+    {
+      "id": "g3_q047",
+      "grade": 3,
+      "subject": "MATH",
+      "topic": "Bölme",
+      "difficulty": "MEDIUM",
+      "questionText": "50 : 5 kaç eder?",
+      "imageKey": "",
+      "ttsText": "50 : 5 kaç eder?",
+      "options": [
+        "7",
+        "12",
+        "9",
+        "10"
+      ],
+      "correctIndex": 3,
+      "explanation": "50 sayısı 5 ile 10 kez bölünebilir."
+    },
+    {
+      "id": "g3_q048",
+      "grade": 3,
+      "subject": "TURKISH",
+      "topic": "Eş Anlam",
+      "difficulty": "MEDIUM",
+      "questionText": "'hızlı' kelimesinin eş anlamlısı hangisidir?",
+      "imageKey": "",
+      "ttsText": "'hızlı' kelimesinin eş anlamlısı hangisidir?",
+      "options": [
+        "çabuk",
+        "fazla",
+        "konut",
+        "dingin"
+      ],
+      "correctIndex": 0,
+      "explanation": "'hızlı' ve 'çabuk' kelimeleri aynı anlama gelir."
+    },
+    {
+      "id": "g3_q049",
+      "grade": 3,
+      "subject": "TURKISH",
+      "topic": "Eş Anlam",
+      "difficulty": "MEDIUM",
+      "questionText": "'çabuk' kelimesinin eş anlamlısı hangisidir?",
+      "imageKey": "",
+      "ttsText": "'çabuk' kelimesinin eş anlamlısı hangisidir?",
+      "options": [
+        "hızlı",
+        "aşırı",
+        "sevinç",
+        "güzel"
+      ],
+      "correctIndex": 0,
+      "explanation": "'hızlı' ve 'çabuk' kelimeleri aynı anlama gelir."
+    },
+    {
+      "id": "g3_q050",
+      "grade": 3,
+      "subject": "TURKISH",
+      "topic": "Eş Anlam",
+      "difficulty": "MEDIUM",
+      "questionText": "'güzel' kelimesinin eş anlamlısı hangisidir?",
+      "imageKey": "",
+      "ttsText": "'güzel' kelimesinin eş anlamlısı hangisidir?",
+      "options": [
+        "hoş",
+        "çabuk",
+        "iri",
+        "konut"
+      ],
+      "correctIndex": 0,
+      "explanation": "'güzel' ve 'hoş' kelimeleri aynı anlama gelir."
+    },
+    {
+      "id": "g3_q051",
+      "grade": 3,
+      "subject": "TURKISH",
+      "topic": "Eş Anlam",
+      "difficulty": "MEDIUM",
+      "questionText": "'hoş' kelimesinin eş anlamlısı hangisidir?",
+      "imageKey": "",
+      "ttsText": "'hoş' kelimesinin eş anlamlısı hangisidir?",
+      "options": [
+        "hızlı",
+        "güzel",
+        "büyük",
+        "konuşmak"
+      ],
+      "correctIndex": 1,
+      "explanation": "'güzel' ve 'hoş' kelimeleri aynı anlama gelir."
+    },
+    {
+      "id": "g3_q052",
+      "grade": 3,
+      "subject": "TURKISH",
+      "topic": "Eş Anlam",
+      "difficulty": "MEDIUM",
+      "questionText": "'sevinç' kelimesinin eş anlamlısı hangisidir?",
+      "imageKey": "",
+      "ttsText": "'sevinç' kelimesinin eş anlamlısı hangisidir?",
+      "options": [
+        "söylemek",
+        "endişe",
+        "çabuk",
+        "mutluluk"
+      ],
+      "correctIndex": 3,
+      "explanation": "'sevinç' ve 'mutluluk' kelimeleri aynı anlama gelir."
+    },
+    {
+      "id": "g3_q053",
+      "grade": 3,
+      "subject": "TURKISH",
+      "topic": "Eş Anlam",
+      "difficulty": "MEDIUM",
+      "questionText": "'mutluluk' kelimesinin eş anlamlısı hangisidir?",
+      "imageKey": "",
+      "ttsText": "'mutluluk' kelimesinin eş anlamlısı hangisidir?",
+      "options": [
+        "konuşmak",
+        "sakin",
+        "güzel",
+        "sevinç"
+      ],
+      "correctIndex": 3,
+      "explanation": "'sevinç' ve 'mutluluk' kelimeleri aynı anlama gelir."
+    },
+    {
+      "id": "g3_q054",
+      "grade": 3,
+      "subject": "TURKISH",
+      "topic": "Eş Anlam",
+      "difficulty": "MEDIUM",
+      "questionText": "'büyük' kelimesinin eş anlamlısı hangisidir?",
+      "imageKey": "",
+      "ttsText": "'büyük' kelimesinin eş anlamlısı hangisidir?",
+      "options": [
+        "mutluluk",
+        "söylemek",
+        "hoş",
+        "iri"
+      ],
+      "correctIndex": 3,
+      "explanation": "'büyük' ve 'iri' kelimeleri aynı anlama gelir."
+    },
+    {
+      "id": "g3_q055",
+      "grade": 3,
+      "subject": "TURKISH",
+      "topic": "Eş Anlam",
+      "difficulty": "MEDIUM",
+      "questionText": "'iri' kelimesinin eş anlamlısı hangisidir?",
+      "imageKey": "",
+      "ttsText": "'iri' kelimesinin eş anlamlısı hangisidir?",
+      "options": [
+        "korku",
+        "sakin",
+        "büyük",
+        "ev"
+      ],
+      "correctIndex": 2,
+      "explanation": "'büyük' ve 'iri' kelimeleri aynı anlama gelir."
+    },
+    {
+      "id": "g3_q056",
+      "grade": 3,
+      "subject": "TURKISH",
+      "topic": "Eş Anlam",
+      "difficulty": "MEDIUM",
+      "questionText": "'konuşmak' kelimesinin eş anlamlısı hangisidir?",
+      "imageKey": "",
+      "ttsText": "'konuşmak' kelimesinin eş anlamlısı hangisidir?",
+      "options": [
+        "endişe",
+        "bitkin",
+        "söylemek",
+        "fazla"
+      ],
+      "correctIndex": 2,
+      "explanation": "'konuşmak' ve 'söylemek' kelimeleri aynı anlama gelir."
+    },
+    {
+      "id": "g3_q057",
+      "grade": 3,
+      "subject": "TURKISH",
+      "topic": "Eş Anlam",
+      "difficulty": "MEDIUM",
+      "questionText": "'söylemek' kelimesinin eş anlamlısı hangisidir?",
+      "imageKey": "",
+      "ttsText": "'söylemek' kelimesinin eş anlamlısı hangisidir?",
+      "options": [
+        "sevinç",
+        "konuşmak",
+        "hızlı",
+        "yorgun"
+      ],
+      "correctIndex": 1,
+      "explanation": "'konuşmak' ve 'söylemek' kelimeleri aynı anlama gelir."
+    },
+    {
+      "id": "g3_q058",
+      "grade": 3,
+      "subject": "TURKISH",
+      "topic": "Eş Anlam",
+      "difficulty": "MEDIUM",
+      "questionText": "'ev' kelimesinin eş anlamlısı hangisidir?",
+      "imageKey": "",
+      "ttsText": "'ev' kelimesinin eş anlamlısı hangisidir?",
+      "options": [
+        "bitkin",
+        "çabuk",
+        "konut",
+        "dingin"
+      ],
+      "correctIndex": 2,
+      "explanation": "'ev' ve 'konut' kelimeleri aynı anlama gelir."
+    },
+    {
+      "id": "g3_q059",
+      "grade": 3,
+      "subject": "TURKISH",
+      "topic": "Eş Anlam",
+      "difficulty": "MEDIUM",
+      "questionText": "'konut' kelimesinin eş anlamlısı hangisidir?",
+      "imageKey": "",
+      "ttsText": "'konut' kelimesinin eş anlamlısı hangisidir?",
+      "options": [
+        "korku",
+        "hızlı",
+        "ev",
+        "sevinç"
+      ],
+      "correctIndex": 2,
+      "explanation": "'ev' ve 'konut' kelimeleri aynı anlama gelir."
+    },
+    {
+      "id": "g3_q060",
+      "grade": 3,
+      "subject": "TURKISH",
+      "topic": "Eş Anlam",
+      "difficulty": "MEDIUM",
+      "questionText": "'korku' kelimesinin eş anlamlısı hangisidir?",
+      "imageKey": "",
+      "ttsText": "'korku' kelimesinin eş anlamlısı hangisidir?",
+      "options": [
+        "fazla",
+        "konut",
+        "çabuk",
+        "endişe"
+      ],
+      "correctIndex": 3,
+      "explanation": "'korku' ve 'endişe' kelimeleri aynı anlama gelir."
+    },
+    {
+      "id": "g3_q061",
+      "grade": 3,
+      "subject": "TURKISH",
+      "topic": "Eş Anlam",
+      "difficulty": "MEDIUM",
+      "questionText": "'endişe' kelimesinin eş anlamlısı hangisidir?",
+      "imageKey": "",
+      "ttsText": "'endişe' kelimesinin eş anlamlısı hangisidir?",
+      "options": [
+        "aşırı",
+        "konuşmak",
+        "korku",
+        "hızlı"
+      ],
+      "correctIndex": 2,
+      "explanation": "'korku' ve 'endişe' kelimeleri aynı anlama gelir."
+    },
+    {
+      "id": "g3_q062",
+      "grade": 3,
+      "subject": "TURKISH",
+      "topic": "Eş Anlam",
+      "difficulty": "MEDIUM",
+      "questionText": "'yorgun' kelimesinin eş anlamlısı hangisidir?",
+      "imageKey": "",
+      "ttsText": "'yorgun' kelimesinin eş anlamlısı hangisidir?",
+      "options": [
+        "hoş",
+        "bitkin",
+        "dingin",
+        "konut"
+      ],
+      "correctIndex": 1,
+      "explanation": "'yorgun' ve 'bitkin' kelimeleri aynı anlama gelir."
+    },
+    {
+      "id": "g3_q063",
+      "grade": 3,
+      "subject": "TURKISH",
+      "topic": "Eş Anlam",
+      "difficulty": "MEDIUM",
+      "questionText": "'bitkin' kelimesinin eş anlamlısı hangisidir?",
+      "imageKey": "",
+      "ttsText": "'bitkin' kelimesinin eş anlamlısı hangisidir?",
+      "options": [
+        "büyük",
+        "ev",
+        "yorgun",
+        "konuşmak"
+      ],
+      "correctIndex": 2,
+      "explanation": "'yorgun' ve 'bitkin' kelimeleri aynı anlama gelir."
+    },
+    {
+      "id": "g3_q064",
+      "grade": 3,
+      "subject": "TURKISH",
+      "topic": "Eş Anlam",
+      "difficulty": "MEDIUM",
+      "questionText": "'aşırı' kelimesinin eş anlamlısı hangisidir?",
+      "imageKey": "",
+      "ttsText": "'aşırı' kelimesinin eş anlamlısı hangisidir?",
+      "options": [
+        "fazla",
+        "bitkin",
+        "endişe",
+        "çabuk"
+      ],
+      "correctIndex": 0,
+      "explanation": "'aşırı' ve 'fazla' kelimeleri aynı anlama gelir."
+    },
+    {
+      "id": "g3_q065",
+      "grade": 3,
+      "subject": "TURKISH",
+      "topic": "Eş Anlam",
+      "difficulty": "MEDIUM",
+      "questionText": "'fazla' kelimesinin eş anlamlısı hangisidir?",
+      "imageKey": "",
+      "ttsText": "'fazla' kelimesinin eş anlamlısı hangisidir?",
+      "options": [
+        "aşırı",
+        "büyük",
+        "sakin",
+        "hızlı"
+      ],
+      "correctIndex": 0,
+      "explanation": "'aşırı' ve 'fazla' kelimeleri aynı anlama gelir."
+    },
+    {
+      "id": "g3_q066",
+      "grade": 3,
+      "subject": "TURKISH",
+      "topic": "Eş Anlam",
+      "difficulty": "MEDIUM",
+      "questionText": "'sakin' kelimesinin eş anlamlısı hangisidir?",
+      "imageKey": "",
+      "ttsText": "'sakin' kelimesinin eş anlamlısı hangisidir?",
+      "options": [
+        "mutluluk",
+        "söylemek",
+        "dingin",
+        "çabuk"
+      ],
+      "correctIndex": 2,
+      "explanation": "'sakin' ve 'dingin' kelimeleri aynı anlama gelir."
+    },
+    {
+      "id": "g3_q067",
+      "grade": 3,
+      "subject": "TURKISH",
+      "topic": "Eş Anlam",
+      "difficulty": "MEDIUM",
+      "questionText": "'dingin' kelimesinin eş anlamlısı hangisidir?",
+      "imageKey": "",
+      "ttsText": "'dingin' kelimesinin eş anlamlısı hangisidir?",
+      "options": [
+        "sakin",
+        "ev",
+        "güzel",
+        "konuşmak"
+      ],
+      "correctIndex": 0,
+      "explanation": "'sakin' ve 'dingin' kelimeleri aynı anlama gelir."
+    },
+    {
+      "id": "g3_q068",
+      "grade": 3,
+      "subject": "TURKISH",
+      "topic": "Büyük Harf",
+      "difficulty": "EASY",
+      "questionText": "Aşağıdakilerden hangisi özel isimdir?",
+      "imageKey": "",
+      "ttsText": "Aşağıdakilerden hangisi özel isimdir?",
+      "options": [
+        "öğretmen",
+        "kitap",
+        "şehir",
+        "Ankara"
+      ],
+      "correctIndex": 3,
+      "explanation": "Ankara bir şehrin özel adıdır; özel isimler büyük harfle başlar."
+    },
+    {
+      "id": "g3_q069",
+      "grade": 3,
+      "subject": "TURKISH",
+      "topic": "Büyük Harf",
+      "difficulty": "EASY",
+      "questionText": "Aşağıdakilerden hangisi cins isimdir?",
+      "imageKey": "",
+      "ttsText": "Aşağıdakilerden hangisi cins isimdir?",
+      "options": [
+        "Türkiye",
+        "Ayşe",
+        "Ankara",
+        "kitap"
+      ],
+      "correctIndex": 3,
+      "explanation": "Kitap bir türü adlandıran cins isimdir."
+    },
+    {
+      "id": "g3_q070",
+      "grade": 3,
+      "subject": "TURKISH",
+      "topic": "Büyük Harf",
+      "difficulty": "MEDIUM",
+      "questionText": "Hangi cümlede büyük harf kullanımı doğrudur?",
+      "imageKey": "",
+      "ttsText": "Hangi cümlede büyük harf kullanımı doğrudur?",
+      "options": [
+        "ALİ okula gitti.",
+        "Ali okula gitti.",
+        "ali okula gitti.",
+        "Ali Okula gitti."
+      ],
+      "correctIndex": 1,
+      "explanation": "Cümle büyük harfle başlar, özel isimler de büyük harfle yazılır."
+    },
+    {
+      "id": "g3_q071",
+      "grade": 3,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Toplum Kuralları",
+      "difficulty": "EASY",
+      "questionText": "Derste söz almak istediğinde ne yapmalısın?",
+      "imageKey": "",
+      "ttsText": "Derste söz almak istediğinde ne yapmalısın?",
+      "options": [
+        "Arkadaşımın sözünü keserim",
+        "Elimi kaldırırım",
+        "Sıranın önüne geçerim",
+        "Yüksek sesle bağırırım"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sınıfta düzeni korumak için söz isterken el kaldırılır."
+    },
+    {
+      "id": "g3_q072",
+      "grade": 3,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Toplum Kuralları",
+      "difficulty": "EASY",
+      "questionText": "Otobüste yaşlı bir yolcu ayaktaysa ne yapılır?",
+      "imageKey": "",
+      "ttsText": "Otobüste yaşlı bir yolcu ayaktaysa ne yapılır?",
+      "options": [
+        "Yüksek sesle müzik dinleriz",
+        "Görmezden geliriz",
+        "Koltuğu bırakmayız",
+        "Yerimizi veririz"
+      ],
+      "correctIndex": 3,
+      "explanation": "Saygı ve yardımlaşma gereği yerimizi yaşlılara veririz."
+    },
+    {
+      "id": "g3_q073",
+      "grade": 3,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Doğayı Koruma",
+      "difficulty": "EASY",
+      "questionText": "Doğayı korumak için hangisi yapılmalıdır?",
+      "imageKey": "",
+      "ttsText": "Doğayı korumak için hangisi yapılmalıdır?",
+      "options": [
+        "Çöpleri yere atmak",
+        "Çöpleri çöp kutusuna atmak",
+        "Ağaç dallarını kırmak",
+        "Suyu boşa akıtmak"
+      ],
+      "correctIndex": 1,
+      "explanation": "Çevreyi temiz tutmak doğayı korumanın en basit yoludur."
+    },
+    {
+      "id": "g3_q074",
+      "grade": 3,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Doğayı Koruma",
+      "difficulty": "MEDIUM",
+      "questionText": "Diş fırçalarken musluğu açık bırakmak nasıl bir davranıştır?",
+      "imageKey": "",
+      "ttsText": "Diş fırçalarken musluğu açık bırakmak nasıl bir davranıştır?",
+      "options": [
+        "Sağlıklıdır",
+        "Su israfıdır",
+        "Temizliktir",
+        "Gereklidir"
+      ],
+      "correctIndex": 1,
+      "explanation": "Gereksiz yere akan su israf edilmiş olur."
+    },
+    {
+      "id": "g3_q075",
+      "grade": 3,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Toplum Kuralları",
+      "difficulty": "MEDIUM",
+      "questionText": "Her çocuğun hangi hakkı vardır?",
+      "imageKey": "",
+      "ttsText": "Her çocuğun hangi hakkı vardır?",
+      "options": [
+        "Ders çalışmama hakkı",
+        "Kurallara uymama hakkı",
+        "Eğitim hakkı",
+        "Sınırsız oyun hakkı"
+      ],
+      "correctIndex": 2,
+      "explanation": "Her çocuğun eğitim alma hakkı vardır."
+    },
+    {
+      "id": "g3_q076",
+      "grade": 3,
+      "subject": "SCIENCE",
+      "topic": "Canlılar",
+      "difficulty": "EASY",
+      "questionText": "Kendi besinini kendisi üretebilen canlı hangisidir?",
+      "imageKey": "",
+      "ttsText": "Kendi besinini kendisi üretebilen canlı hangisidir?",
+      "options": [
+        "Bitki",
+        "Balık",
+        "İnsan",
+        "Kedi"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bitkiler güneş ışığı, su ve karbondioksitle kendi besinlerini üretir."
+    },
+    {
+      "id": "g3_q077",
+      "grade": 3,
+      "subject": "SCIENCE",
+      "topic": "Canlılar",
+      "difficulty": "EASY",
+      "questionText": "Aşağıdakilerden hangisi canlı değildir?",
+      "imageKey": "",
+      "ttsText": "Aşağıdakilerden hangisi canlı değildir?",
+      "options": [
+        "Kuş",
+        "Taş",
+        "Ağaç",
+        "Mantar"
+      ],
+      "correctIndex": 1,
+      "explanation": "Taş canlı değildir; büyümez, beslenmez ve üremez."
+    },
+    {
+      "id": "g3_q078",
+      "grade": 3,
+      "subject": "SCIENCE",
+      "topic": "Maddenin Halleri",
+      "difficulty": "EASY",
+      "questionText": "Taş hangi madde halindedir?",
+      "imageKey": "",
+      "ttsText": "Taş hangi madde halindedir?",
+      "options": [
+        "Buhar",
+        "Gaz",
+        "Katı",
+        "Sıvı"
+      ],
+      "correctIndex": 2,
+      "explanation": "Taş katı haldedir; belirli bir şekli vardır."
+    },
+    {
+      "id": "g3_q079",
+      "grade": 3,
+      "subject": "SCIENCE",
+      "topic": "Maddenin Halleri",
+      "difficulty": "EASY",
+      "questionText": "Süt hangi madde halindedir?",
+      "imageKey": "",
+      "ttsText": "Süt hangi madde halindedir?",
+      "options": [
+        "Gaz",
+        "Sıvı",
+        "Hiçbiri",
+        "Katı"
+      ],
+      "correctIndex": 1,
+      "explanation": "Süt sıvı haldedir; bulunduğu kabın şeklini alır."
+    },
+    {
+      "id": "g3_q080",
+      "grade": 3,
+      "subject": "SCIENCE",
+      "topic": "Maddenin Halleri",
+      "difficulty": "MEDIUM",
+      "questionText": "Hava hangi madde halindedir?",
+      "imageKey": "",
+      "ttsText": "Hava hangi madde halindedir?",
+      "options": [
+        "Hiçbiri",
+        "Katı",
+        "Gaz",
+        "Sıvı"
+      ],
+      "correctIndex": 2,
+      "explanation": "Hava gaz halindedir ve kabı tamamen doldurur."
+    },
+    {
+      "id": "g3_q081",
+      "grade": 3,
+      "subject": "SCIENCE",
+      "topic": "Maddenin Halleri",
+      "difficulty": "MEDIUM",
+      "questionText": "Buz hangi madde halindedir?",
+      "imageKey": "",
+      "ttsText": "Buz hangi madde halindedir?",
+      "options": [
+        "Sıvı",
+        "Katı",
+        "Hiçbiri",
+        "Gaz"
+      ],
+      "correctIndex": 1,
+      "explanation": "Buz, suyun katı halidir."
+    },
+    {
+      "id": "g3_q082",
+      "grade": 3,
+      "subject": "SCIENCE",
+      "topic": "Kuvvet",
+      "difficulty": "EASY",
+      "questionText": "Bir cismi iten ya da çeken etkiye ne ad verilir?",
+      "imageKey": "",
+      "ttsText": "Bir cismi iten ya da çeken etkiye ne ad verilir?",
+      "options": [
+        "Sıcaklık",
+        "Işık",
+        "Ses",
+        "Kuvvet"
+      ],
+      "correctIndex": 3,
+      "explanation": "Cisimleri hareket ettiren ya da durduran etki kuvvettir."
+    },
+    {
+      "id": "g3_q083",
+      "grade": 3,
+      "subject": "SCIENCE",
+      "topic": "Kuvvet",
+      "difficulty": "MEDIUM",
+      "questionText": "Yerçekimi cisimleri hangi yöne çeker?",
+      "imageKey": "",
+      "ttsText": "Yerçekimi cisimleri hangi yöne çeker?",
+      "options": [
+        "Yana doğru",
+        "Yere doğru",
+        "Gökyüzüne doğru",
+        "Hiçbir yöne"
+      ],
+      "correctIndex": 1,
+      "explanation": "Yerçekimi cisimleri Dünya'nın merkezine doğru çeker."
+    },
+    {
+      "id": "g3_q084",
+      "grade": 3,
+      "subject": "SCIENCE",
+      "topic": "Kuvvet",
+      "difficulty": "MEDIUM",
+      "questionText": "Sürtünme kuvveti bir cismin hareketine ne yapar?",
+      "imageKey": "",
+      "ttsText": "Sürtünme kuvveti bir cismin hareketine ne yapar?",
+      "options": [
+        "Yavaşlatır",
+        "Hiçbir etkisi olmaz",
+        "Hızlandırır",
+        "Yönünü değiştirmez"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sürtünme hareket eden cisimleri yavaşlatan bir kuvvettir."
+    },
+    {
+      "id": "g3_q085",
+      "grade": 3,
+      "subject": "ENGLISH",
+      "topic": "Family",
+      "difficulty": "MEDIUM",
+      "questionText": "'mother' kelimesinin Türkçe karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'mother' kelimesinin Türkçe karşılığı nedir?",
+      "options": [
+        "büyükanne",
+        "anne",
+        "amca",
+        "büyükbaba"
+      ],
+      "correctIndex": 1,
+      "explanation": "'mother' kelimesi Türkçe'de 'anne' demektir."
+    },
+    {
+      "id": "g3_q086",
+      "grade": 3,
+      "subject": "ENGLISH",
+      "topic": "Family",
+      "difficulty": "MEDIUM",
+      "questionText": "'anne' kelimesinin İngilizce karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'anne' kelimesinin İngilizce karşılığı nedir?",
+      "options": [
+        "grandfather",
+        "mother",
+        "sister",
+        "father"
+      ],
+      "correctIndex": 1,
+      "explanation": "'anne' kelimesi İngilizce'de 'mother' demektir."
+    },
+    {
+      "id": "g3_q087",
+      "grade": 3,
+      "subject": "ENGLISH",
+      "topic": "Family",
+      "difficulty": "MEDIUM",
+      "questionText": "'father' kelimesinin Türkçe karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'father' kelimesinin Türkçe karşılığı nedir?",
+      "options": [
+        "anne",
+        "erkek kardeş",
+        "baba",
+        "büyükanne"
+      ],
+      "correctIndex": 2,
+      "explanation": "'father' kelimesi Türkçe'de 'baba' demektir."
+    },
+    {
+      "id": "g3_q088",
+      "grade": 3,
+      "subject": "ENGLISH",
+      "topic": "Family",
+      "difficulty": "MEDIUM",
+      "questionText": "'baba' kelimesinin İngilizce karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'baba' kelimesinin İngilizce karşılığı nedir?",
+      "options": [
+        "uncle",
+        "mother",
+        "father",
+        "grandfather"
+      ],
+      "correctIndex": 2,
+      "explanation": "'baba' kelimesi İngilizce'de 'father' demektir."
+    },
+    {
+      "id": "g3_q089",
+      "grade": 3,
+      "subject": "ENGLISH",
+      "topic": "Family",
+      "difficulty": "MEDIUM",
+      "questionText": "'sister' kelimesinin Türkçe karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'sister' kelimesinin Türkçe karşılığı nedir?",
+      "options": [
+        "kız kardeş",
+        "büyükbaba",
+        "amca",
+        "büyükanne"
+      ],
+      "correctIndex": 0,
+      "explanation": "'sister' kelimesi Türkçe'de 'kız kardeş' demektir."
+    },
+    {
+      "id": "g3_q090",
+      "grade": 3,
+      "subject": "ENGLISH",
+      "topic": "Family",
+      "difficulty": "MEDIUM",
+      "questionText": "'kız kardeş' kelimesinin İngilizce karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'kız kardeş' kelimesinin İngilizce karşılığı nedir?",
+      "options": [
+        "sister",
+        "grandfather",
+        "brother",
+        "father"
+      ],
+      "correctIndex": 0,
+      "explanation": "'kız kardeş' kelimesi İngilizce'de 'sister' demektir."
+    },
+    {
+      "id": "g3_q091",
+      "grade": 3,
+      "subject": "ENGLISH",
+      "topic": "Family",
+      "difficulty": "MEDIUM",
+      "questionText": "'brother' kelimesinin Türkçe karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'brother' kelimesinin Türkçe karşılığı nedir?",
+      "options": [
+        "amca",
+        "büyükbaba",
+        "erkek kardeş",
+        "büyükanne"
+      ],
+      "correctIndex": 2,
+      "explanation": "'brother' kelimesi Türkçe'de 'erkek kardeş' demektir."
+    },
+    {
+      "id": "g3_q092",
+      "grade": 3,
+      "subject": "ENGLISH",
+      "topic": "Family",
+      "difficulty": "MEDIUM",
+      "questionText": "'erkek kardeş' kelimesinin İngilizce karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'erkek kardeş' kelimesinin İngilizce karşılığı nedir?",
+      "options": [
+        "brother",
+        "grandmother",
+        "aunt",
+        "grandfather"
+      ],
+      "correctIndex": 0,
+      "explanation": "'erkek kardeş' kelimesi İngilizce'de 'brother' demektir."
+    },
+    {
+      "id": "g3_q093",
+      "grade": 3,
+      "subject": "ENGLISH",
+      "topic": "Family",
+      "difficulty": "MEDIUM",
+      "questionText": "'grandmother' kelimesinin Türkçe karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'grandmother' kelimesinin Türkçe karşılığı nedir?",
+      "options": [
+        "amca",
+        "baba",
+        "büyükanne",
+        "erkek kardeş"
+      ],
+      "correctIndex": 2,
+      "explanation": "'grandmother' kelimesi Türkçe'de 'büyükanne' demektir."
+    },
+    {
+      "id": "g3_q094",
+      "grade": 3,
+      "subject": "ENGLISH",
+      "topic": "Family",
+      "difficulty": "MEDIUM",
+      "questionText": "'büyükanne' kelimesinin İngilizce karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'büyükanne' kelimesinin İngilizce karşılığı nedir?",
+      "options": [
+        "brother",
+        "father",
+        "grandmother",
+        "sister"
+      ],
+      "correctIndex": 2,
+      "explanation": "'büyükanne' kelimesi İngilizce'de 'grandmother' demektir."
+    },
+    {
+      "id": "g3_q095",
+      "grade": 3,
+      "subject": "ENGLISH",
+      "topic": "Family",
+      "difficulty": "MEDIUM",
+      "questionText": "'grandfather' kelimesinin Türkçe karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'grandfather' kelimesinin Türkçe karşılığı nedir?",
+      "options": [
+        "büyükanne",
+        "anne",
+        "amca",
+        "büyükbaba"
+      ],
+      "correctIndex": 3,
+      "explanation": "'grandfather' kelimesi Türkçe'de 'büyükbaba' demektir."
+    },
+    {
+      "id": "g3_q096",
+      "grade": 3,
+      "subject": "ENGLISH",
+      "topic": "Family",
+      "difficulty": "MEDIUM",
+      "questionText": "'büyükbaba' kelimesinin İngilizce karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'büyükbaba' kelimesinin İngilizce karşılığı nedir?",
+      "options": [
+        "aunt",
+        "mother",
+        "sister",
+        "grandfather"
+      ],
+      "correctIndex": 3,
+      "explanation": "'büyükbaba' kelimesi İngilizce'de 'grandfather' demektir."
+    },
+    {
+      "id": "g3_q097",
+      "grade": 3,
+      "subject": "ENGLISH",
+      "topic": "Family",
+      "difficulty": "MEDIUM",
+      "questionText": "'aunt' kelimesinin Türkçe karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'aunt' kelimesinin Türkçe karşılığı nedir?",
+      "options": [
+        "büyükbaba",
+        "anne",
+        "baba",
+        "teyze"
+      ],
+      "correctIndex": 3,
+      "explanation": "'aunt' kelimesi Türkçe'de 'teyze' demektir."
+    },
+    {
+      "id": "g3_q098",
+      "grade": 3,
+      "subject": "ENGLISH",
+      "topic": "Family",
+      "difficulty": "MEDIUM",
+      "questionText": "'teyze' kelimesinin İngilizce karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'teyze' kelimesinin İngilizce karşılığı nedir?",
+      "options": [
+        "father",
+        "brother",
+        "aunt",
+        "uncle"
+      ],
+      "correctIndex": 2,
+      "explanation": "'teyze' kelimesi İngilizce'de 'aunt' demektir."
+    },
+    {
+      "id": "g3_q099",
+      "grade": 3,
+      "subject": "ENGLISH",
+      "topic": "Family",
+      "difficulty": "MEDIUM",
+      "questionText": "'uncle' kelimesinin Türkçe karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'uncle' kelimesinin Türkçe karşılığı nedir?",
+      "options": [
+        "büyükanne",
+        "anne",
+        "amca",
+        "kız kardeş"
+      ],
+      "correctIndex": 2,
+      "explanation": "'uncle' kelimesi Türkçe'de 'amca' demektir."
+    },
+    {
+      "id": "g3_q100",
+      "grade": 3,
+      "subject": "ENGLISH",
+      "topic": "Family",
+      "difficulty": "MEDIUM",
+      "questionText": "'amca' kelimesinin İngilizce karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'amca' kelimesinin İngilizce karşılığı nedir?",
+      "options": [
+        "uncle",
+        "sister",
+        "brother",
+        "grandmother"
+      ],
+      "correctIndex": 0,
+      "explanation": "'amca' kelimesi İngilizce'de 'uncle' demektir."
+    },
+    {
+      "id": "g3_q101",
+      "grade": 3,
+      "subject": "ARTS_MUSIC",
+      "topic": "Nota Süreleri",
+      "difficulty": "EASY",
+      "questionText": "4/4'lük bir ölçüde dörtlük nota kaç vuruş alır?",
+      "imageKey": "",
+      "ttsText": "4/4'lük bir ölçüde dörtlük nota kaç vuruş alır?",
+      "options": [
+        "Yarım vuruş",
+        "1 vuruş",
+        "2 vuruş",
+        "4 vuruş"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dörtlük nota bir vuruş alır."
+    },
+    {
+      "id": "g3_q102",
+      "grade": 3,
+      "subject": "ARTS_MUSIC",
+      "topic": "Nota Süreleri",
+      "difficulty": "MEDIUM",
+      "questionText": "4/4'lük bir ölçüde bütün nota kaç vuruş alır?",
+      "imageKey": "",
+      "ttsText": "4/4'lük bir ölçüde bütün nota kaç vuruş alır?",
+      "options": [
+        "1 vuruş",
+        "4 vuruş",
+        "2 vuruş",
+        "Yarım vuruş"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bütün nota ölçünün tamamını, yani 4 vuruşu kaplar."
+    },
+    {
+      "id": "g3_q103",
+      "grade": 3,
+      "subject": "ARTS_MUSIC",
+      "topic": "Nota Süreleri",
+      "difficulty": "MEDIUM",
+      "questionText": "4/4'lük bir ölçüde yarım nota kaç vuruş alır?",
+      "imageKey": "",
+      "ttsText": "4/4'lük bir ölçüde yarım nota kaç vuruş alır?",
+      "options": [
+        "1 vuruş",
+        "4 vuruş",
+        "2 vuruş",
+        "Yarım vuruş"
+      ],
+      "correctIndex": 2,
+      "explanation": "Yarım nota iki vuruş alır."
+    },
+    {
+      "id": "g3_q104",
+      "grade": 3,
+      "subject": "ARTS_MUSIC",
+      "topic": "Sanat Eserleri",
+      "difficulty": "EASY",
+      "questionText": "Heykel hangi tür sanat eseridir?",
+      "imageKey": "",
+      "ttsText": "Heykel hangi tür sanat eseridir?",
+      "options": [
+        "Üç boyutlu",
+        "İki boyutlu",
+        "Sadece dijital",
+        "Dört boyutlu sayılamaz"
+      ],
+      "correctIndex": 0,
+      "explanation": "Heykel genişlik, yükseklik ve derinlik taşıdığı için üç boyutludur."
+    },
+    {
+      "id": "g3_q105",
+      "grade": 3,
+      "subject": "ARTS_MUSIC",
+      "topic": "Sanat Eserleri",
+      "difficulty": "EASY",
+      "questionText": "Resim hangi tür sanat eseridir?",
+      "imageKey": "",
+      "ttsText": "Resim hangi tür sanat eseridir?",
+      "options": [
+        "İki boyutlu",
+        "Hareketli",
+        "Hiçbiri",
+        "Üç boyutlu"
+      ],
+      "correctIndex": 0,
+      "explanation": "Resim genellikle genişlik ve yükseklikten oluşan iki boyutlu bir eserdir."
+    },
+    {
+      "id": "g3_q106",
+      "grade": 3,
+      "subject": "ARTS_MUSIC",
+      "topic": "Sanat Eserleri",
+      "difficulty": "MEDIUM",
+      "questionText": "Mozaik nedir?",
+      "imageKey": "",
+      "ttsText": "Mozaik nedir?",
+      "options": [
+        "Küçük parçalardan oluşturulan desen",
+        "Müzik aleti",
+        "Bir heykel türü",
+        "Tek renkli bir boya"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mozaik, küçük renkli parçaların birleştirilmesiyle yapılan bir sanat türüdür."
+    },
+    {
+      "id": "g3_q107",
+      "grade": 3,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Doğayı Koruma",
+      "difficulty": "EASY",
+      "questionText": "Geri dönüşüm kutusuna hangi atıklar atılır?",
+      "imageKey": "",
+      "ttsText": "Geri dönüşüm kutusuna hangi atıklar atılır?",
+      "options": [
+        "Hava",
+        "Kağıt ve plastik",
+        "Yemek artıkları",
+        "Kum ve toprak"
+      ],
+      "correctIndex": 1,
+      "explanation": "Kağıt ve plastik geri dönüştürülebilen atıklardır."
+    },
+    {
+      "id": "g3_q108",
+      "grade": 3,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Toplum Kuralları",
+      "difficulty": "MEDIUM",
+      "questionText": "Bir arkadaşının eşyasını izinsiz almak nasıl bir davranıştır?",
+      "imageKey": "",
+      "ttsText": "Bir arkadaşının eşyasını izinsiz almak nasıl bir davranıştır?",
+      "options": [
+        "Dürüstlük",
+        "Cömertlik",
+        "Yardımseverlik",
+        "Saygısızlık"
+      ],
+      "correctIndex": 3,
+      "explanation": "İzinsiz başkasının eşyasını almak saygısızlık ve hak ihlalidir."
+    },
+    {
+      "id": "g3_q109",
+      "grade": 3,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Toplum Kuralları",
+      "difficulty": "MEDIUM",
+      "questionText": "Kanunların toplumdaki temel işlevi nedir?",
+      "imageKey": "",
+      "ttsText": "Kanunların toplumdaki temel işlevi nedir?",
+      "options": [
+        "Oyun kurallarını belirlemek",
+        "Düzeni sağlamak",
+        "Yemek yapmayı öğretmek",
+        "Sadece cezalandırmak"
+      ],
+      "correctIndex": 1,
+      "explanation": "Kanunlar toplumda düzen ve adaleti sağlamak için vardır."
+    },
+    {
+      "id": "g3_q110",
+      "grade": 3,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Doğayı Koruma",
+      "difficulty": "MEDIUM",
+      "questionText": "Tarihi bir eser nasıl korunur?",
+      "imageKey": "",
+      "ttsText": "Tarihi bir eser nasıl korunur?",
+      "options": [
+        "Yakınına çöp atarak",
+        "Zarar vermeden ve bakım yaparak",
+        "Üzerine yazı yazarak",
+        "Parçalarını alarak"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tarihi eserlere zarar vermemek ve düzenli bakım yapmak korumanın yoludur."
+    },
+    {
+      "id": "g3_q111",
+      "grade": 3,
+      "subject": "SCIENCE",
+      "topic": "Canlılar",
+      "difficulty": "EASY",
+      "questionText": "Hangi canlı yumurtlayarak çoğalır?",
+      "imageKey": "",
+      "ttsText": "Hangi canlı yumurtlayarak çoğalır?",
+      "options": [
+        "Köpek",
+        "At",
+        "İnsan",
+        "Kuş"
+      ],
+      "correctIndex": 3,
+      "explanation": "Kuşlar yumurta bırakarak çoğalan canlılardır."
+    },
+    {
+      "id": "g3_q112",
+      "grade": 3,
+      "subject": "SCIENCE",
+      "topic": "Canlılar",
+      "difficulty": "MEDIUM",
+      "questionText": "Bitkinin suyu ve tuzları topraktan emen kısmı hangisidir?",
+      "imageKey": "",
+      "ttsText": "Bitkinin suyu ve tuzları topraktan emen kısmı hangisidir?",
+      "options": [
+        "Meyve",
+        "Çiçek",
+        "Kök",
+        "Yaprak"
+      ],
+      "correctIndex": 2,
+      "explanation": "Bitki kökleri topraktan su ve mineral emer."
+    },
+    {
+      "id": "g3_q113",
+      "grade": 3,
+      "subject": "SCIENCE",
+      "topic": "Canlılar",
+      "difficulty": "MEDIUM",
+      "questionText": "Yapraklarda hangi besin üretimi gerçekleşir?",
+      "imageKey": "",
+      "ttsText": "Yapraklarda hangi besin üretimi gerçekleşir?",
+      "options": [
+        "Fotosentez",
+        "Sindirim",
+        "Solunum",
+        "Boşaltım"
+      ],
+      "correctIndex": 0,
+      "explanation": "Yapraklar güneş ışığını kullanarak besin üretir; bu olaya fotosentez denir."
+    },
+    {
+      "id": "g3_q114",
+      "grade": 3,
+      "subject": "SCIENCE",
+      "topic": "Kuvvet",
+      "difficulty": "MEDIUM",
+      "questionText": "Sürtünmeyi azaltmak için ne yapılır?",
+      "imageKey": "",
+      "ttsText": "Sürtünmeyi azaltmak için ne yapılır?",
+      "options": [
+        "Yüzeyi pürüzlendirmek",
+        "Hızı artırmak",
+        "Yağlama",
+        "Ağırlık eklemek"
+      ],
+      "correctIndex": 2,
+      "explanation": "Yağlama, yüzeyler arasındaki sürtünmeyi azaltır."
+    },
+    {
+      "id": "g3_q115",
+      "grade": 3,
+      "subject": "SCIENCE",
+      "topic": "Maddenin Halleri",
+      "difficulty": "MEDIUM",
+      "questionText": "Metal bir kaşığın sıcak suda ısınması hangi olayı gösterir?",
+      "imageKey": "",
+      "ttsText": "Metal bir kaşığın sıcak suda ısınması hangi olayı gösterir?",
+      "options": [
+        "Buharlaşma",
+        "Isı iletimi",
+        "Yoğunlaşma",
+        "Donma"
+      ],
+      "correctIndex": 1,
+      "explanation": "Isı, sıcak bölgeden soğuk bölgeye iletildiği için kaşık ısınır."
+    },
+    {
+      "id": "g3_q116",
+      "grade": 3,
+      "subject": "TURKISH",
+      "topic": "Sözcük Türleri",
+      "difficulty": "EASY",
+      "questionText": "'Yürümek' sözcüğü hangi türdendir?",
+      "imageKey": "",
+      "ttsText": "'Yürümek' sözcüğü hangi türdendir?",
+      "options": [
+        "İsim",
+        "Fiil",
+        "Sıfat",
+        "Zamir"
+      ],
+      "correctIndex": 1,
+      "explanation": "Yürümek bir eylem bildirdiği için fiildir."
+    },
+    {
+      "id": "g3_q117",
+      "grade": 3,
+      "subject": "TURKISH",
+      "topic": "Sözcük Türleri",
+      "difficulty": "EASY",
+      "questionText": "'Kalem' sözcüğü hangi türdendir?",
+      "imageKey": "",
+      "ttsText": "'Kalem' sözcüğü hangi türdendir?",
+      "options": [
+        "İsim",
+        "Sıfat",
+        "Edat",
+        "Fiil"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kalem bir varlığı adlandırdığı için isimdir."
+    },
+    {
+      "id": "g3_q118",
+      "grade": 3,
+      "subject": "TURKISH",
+      "topic": "Harf Tanıma",
+      "difficulty": "EASY",
+      "questionText": "Aşağıdakilerden hangisi ünlü harftir?",
+      "imageKey": "",
+      "ttsText": "Aşağıdakilerden hangisi ünlü harftir?",
+      "options": [
+        "m",
+        "t",
+        "k",
+        "a"
+      ],
+      "correctIndex": 3,
+      "explanation": "Türkçede a, e, ı, i, o, ö, u, ü harfleri ünlüdür."
+    },
+    {
+      "id": "g3_q119",
+      "grade": 3,
+      "subject": "TURKISH",
+      "topic": "Sözcük Yapısı",
+      "difficulty": "MEDIUM",
+      "questionText": "Aşağıdakilerden hangisi birleşik kelimedir?",
+      "imageKey": "",
+      "ttsText": "Aşağıdakilerden hangisi birleşik kelimedir?",
+      "options": [
+        "Gül",
+        "Ev",
+        "Başparmak",
+        "Kitap"
+      ],
+      "correctIndex": 2,
+      "explanation": "Başparmak iki kelimenin birleşmesiyle oluşmuş birleşik kelimedir."
+    },
+    {
+      "id": "g3_q120",
+      "grade": 3,
+      "subject": "ARTS_MUSIC",
+      "topic": "Nota Süreleri",
+      "difficulty": "MEDIUM",
+      "questionText": "Müzikte tempo ne anlama gelir?",
+      "imageKey": "",
+      "ttsText": "Müzikte tempo ne anlama gelir?",
+      "options": [
+        "Sesin şiddeti",
+        "Şarkının dili",
+        "Çalgının türü",
+        "Müziğin hızı"
+      ],
+      "correctIndex": 3,
+      "explanation": "Tempo, müziğin ne kadar hızlı ya da yavaş çalınacağını belirtir."
+    },
+    {
+      "id": "g3_q121",
+      "grade": 3,
+      "subject": "ARTS_MUSIC",
+      "topic": "Sanat Eserleri",
+      "difficulty": "EASY",
+      "questionText": "Fotoğraf hangi sanat dalına girer?",
+      "imageKey": "",
+      "ttsText": "Fotoğraf hangi sanat dalına girer?",
+      "options": [
+        "Dans",
+        "Görsel sanat",
+        "Tiyatro",
+        "Müzik"
+      ],
+      "correctIndex": 1,
+      "explanation": "Fotoğraf, görsel sanatların bir dalıdır."
+    },
+    {
+      "id": "g3_q122",
+      "grade": 3,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Toplum Kuralları",
+      "difficulty": "EASY",
+      "questionText": "Öğretmen ne iş yapar?",
+      "imageKey": "",
+      "ttsText": "Öğretmen ne iş yapar?",
+      "options": [
+        "uçağı uçurur",
+        "hastaları tedavi eder",
+        "yemek hazırlar",
+        "öğrencilere ders verir"
+      ],
+      "correctIndex": 3,
+      "explanation": "Öğretmen öğrencilere ders verir."
+    },
+    {
+      "id": "g3_q123",
+      "grade": 3,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Toplum Kuralları",
+      "difficulty": "EASY",
+      "questionText": "Itfaiyeci ne iş yapar?",
+      "imageKey": "",
+      "ttsText": "Itfaiyeci ne iş yapar?",
+      "options": [
+        "yangınla mücadele eder",
+        "trafiği ve güvenliği sağlar",
+        "ürün yetiştirir",
+        "uçağı uçurur"
+      ],
+      "correctIndex": 0,
+      "explanation": "Itfaiyeci yangınla mücadele eder."
+    },
+    {
+      "id": "g3_q124",
+      "grade": 3,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Toplum Kuralları",
+      "difficulty": "EASY",
+      "questionText": "Doktor ne iş yapar?",
+      "imageKey": "",
+      "ttsText": "Doktor ne iş yapar?",
+      "options": [
+        "uçağı uçurur",
+        "mektupları ve paketleri dağıtır",
+        "ürün yetiştirir",
+        "hastaları tedavi eder"
+      ],
+      "correctIndex": 3,
+      "explanation": "Doktor hastaları tedavi eder."
+    },
+    {
+      "id": "g3_q125",
+      "grade": 3,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Toplum Kuralları",
+      "difficulty": "EASY",
+      "questionText": "Postacı ne iş yapar?",
+      "imageKey": "",
+      "ttsText": "Postacı ne iş yapar?",
+      "options": [
+        "öğrencilere ders verir",
+        "yemek hazırlar",
+        "mektupları ve paketleri dağıtır",
+        "ürün yetiştirir"
+      ],
+      "correctIndex": 2,
+      "explanation": "Postacı mektupları ve paketleri dağıtır."
+    },
+    {
+      "id": "g3_q126",
+      "grade": 3,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Toplum Kuralları",
+      "difficulty": "EASY",
+      "questionText": "Polis ne iş yapar?",
+      "imageKey": "",
+      "ttsText": "Polis ne iş yapar?",
+      "options": [
+        "trafiği ve güvenliği sağlar",
+        "yemek hazırlar",
+        "uçağı uçurur",
+        "ürün yetiştirir"
+      ],
+      "correctIndex": 0,
+      "explanation": "Polis trafiği ve güvenliği sağlar."
+    },
+    {
+      "id": "g3_q127",
+      "grade": 3,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Toplum Kuralları",
+      "difficulty": "EASY",
+      "questionText": "Aşçı ne iş yapar?",
+      "imageKey": "",
+      "ttsText": "Aşçı ne iş yapar?",
+      "options": [
+        "trafiği ve güvenliği sağlar",
+        "uçağı uçurur",
+        "mektupları ve paketleri dağıtır",
+        "yemek hazırlar"
+      ],
+      "correctIndex": 3,
+      "explanation": "Aşçı yemek hazırlar."
+    },
+    {
+      "id": "g3_q128",
+      "grade": 3,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Toplum Kuralları",
+      "difficulty": "EASY",
+      "questionText": "Çiftçi ne iş yapar?",
+      "imageKey": "",
+      "ttsText": "Çiftçi ne iş yapar?",
+      "options": [
+        "yangınla mücadele eder",
+        "yemek hazırlar",
+        "ürün yetiştirir",
+        "öğrencilere ders verir"
+      ],
+      "correctIndex": 2,
+      "explanation": "Çiftçi ürün yetiştirir."
+    },
+    {
+      "id": "g3_q129",
+      "grade": 3,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Toplum Kuralları",
+      "difficulty": "EASY",
+      "questionText": "Pilot ne iş yapar?",
+      "imageKey": "",
+      "ttsText": "Pilot ne iş yapar?",
+      "options": [
+        "uçağı uçurur",
+        "ürün yetiştirir",
+        "yemek hazırlar",
+        "öğrencilere ders verir"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pilot uçağı uçurur."
+    },
+    {
+      "id": "g3_q130",
+      "grade": 3,
+      "subject": "SCIENCE",
+      "topic": "Canlılar",
+      "difficulty": "MEDIUM",
+      "questionText": "Kedi hangi canlı grubunda yer alır?",
+      "imageKey": "",
+      "ttsText": "Kedi hangi canlı grubunda yer alır?",
+      "options": [
+        "sürüngen",
+        "amfibi",
+        "balık",
+        "memeli"
+      ],
+      "correctIndex": 3,
+      "explanation": "Kedi memeli sınıfındadır."
+    },
+    {
+      "id": "g3_q131",
+      "grade": 3,
+      "subject": "SCIENCE",
+      "topic": "Canlılar",
+      "difficulty": "MEDIUM",
+      "questionText": "Balina hangi canlı grubunda yer alır?",
+      "imageKey": "",
+      "ttsText": "Balina hangi canlı grubunda yer alır?",
+      "options": [
+        "memeli",
+        "amfibi",
+        "balık",
+        "sürüngen"
+      ],
+      "correctIndex": 0,
+      "explanation": "Balina memeli sınıfındadır."
+    },
+    {
+      "id": "g3_q132",
+      "grade": 3,
+      "subject": "SCIENCE",
+      "topic": "Canlılar",
+      "difficulty": "MEDIUM",
+      "questionText": "Yarasa hangi canlı grubunda yer alır?",
+      "imageKey": "",
+      "ttsText": "Yarasa hangi canlı grubunda yer alır?",
+      "options": [
+        "amfibi",
+        "sürüngen",
+        "kuş",
+        "memeli"
+      ],
+      "correctIndex": 3,
+      "explanation": "Yarasa memeli sınıfındadır."
+    },
+    {
+      "id": "g3_q133",
+      "grade": 3,
+      "subject": "SCIENCE",
+      "topic": "Canlılar",
+      "difficulty": "MEDIUM",
+      "questionText": "Köpek hangi canlı grubunda yer alır?",
+      "imageKey": "",
+      "ttsText": "Köpek hangi canlı grubunda yer alır?",
+      "options": [
+        "amfibi",
+        "kuş",
+        "memeli",
+        "balık"
+      ],
+      "correctIndex": 2,
+      "explanation": "Köpek memeli sınıfındadır."
+    },
+    {
+      "id": "g3_q134",
+      "grade": 3,
+      "subject": "SCIENCE",
+      "topic": "Canlılar",
+      "difficulty": "MEDIUM",
+      "questionText": "Kartal hangi canlı grubunda yer alır?",
+      "imageKey": "",
+      "ttsText": "Kartal hangi canlı grubunda yer alır?",
+      "options": [
+        "memeli",
+        "kuş",
+        "amfibi",
+        "sürüngen"
+      ],
+      "correctIndex": 1,
+      "explanation": "Kartal kuş sınıfındadır."
+    },
+    {
+      "id": "g3_q135",
+      "grade": 3,
+      "subject": "SCIENCE",
+      "topic": "Canlılar",
+      "difficulty": "MEDIUM",
+      "questionText": "Penguen hangi canlı grubunda yer alır?",
+      "imageKey": "",
+      "ttsText": "Penguen hangi canlı grubunda yer alır?",
+      "options": [
+        "kuş",
+        "balık",
+        "memeli",
+        "amfibi"
+      ],
+      "correctIndex": 0,
+      "explanation": "Penguen kuş sınıfındadır."
+    },
+    {
+      "id": "g3_q136",
+      "grade": 3,
+      "subject": "SCIENCE",
+      "topic": "Canlılar",
+      "difficulty": "MEDIUM",
+      "questionText": "Yılan hangi canlı grubunda yer alır?",
+      "imageKey": "",
+      "ttsText": "Yılan hangi canlı grubunda yer alır?",
+      "options": [
+        "balık",
+        "sürüngen",
+        "memeli",
+        "kuş"
+      ],
+      "correctIndex": 1,
+      "explanation": "Yılan sürüngen sınıfındadır."
+    },
+    {
+      "id": "g3_q137",
+      "grade": 3,
+      "subject": "SCIENCE",
+      "topic": "Canlılar",
+      "difficulty": "MEDIUM",
+      "questionText": "Kaplumbağa hangi canlı grubunda yer alır?",
+      "imageKey": "",
+      "ttsText": "Kaplumbağa hangi canlı grubunda yer alır?",
+      "options": [
+        "balık",
+        "amfibi",
+        "sürüngen",
+        "memeli"
+      ],
+      "correctIndex": 2,
+      "explanation": "Kaplumbağa sürüngen sınıfındadır."
+    },
+    {
+      "id": "g3_q138",
+      "grade": 3,
+      "subject": "SCIENCE",
+      "topic": "Canlılar",
+      "difficulty": "MEDIUM",
+      "questionText": "Timsah hangi canlı grubunda yer alır?",
+      "imageKey": "",
+      "ttsText": "Timsah hangi canlı grubunda yer alır?",
+      "options": [
+        "memeli",
+        "kuş",
+        "sürüngen",
+        "amfibi"
+      ],
+      "correctIndex": 2,
+      "explanation": "Timsah sürüngen sınıfındadır."
+    },
+    {
+      "id": "g3_q139",
+      "grade": 3,
+      "subject": "SCIENCE",
+      "topic": "Canlılar",
+      "difficulty": "MEDIUM",
+      "questionText": "Kurbağa hangi canlı grubunda yer alır?",
+      "imageKey": "",
+      "ttsText": "Kurbağa hangi canlı grubunda yer alır?",
+      "options": [
+        "sürüngen",
+        "amfibi",
+        "memeli",
+        "balık"
+      ],
+      "correctIndex": 1,
+      "explanation": "Kurbağa amfibi sınıfındadır."
+    },
+    {
+      "id": "g3_q140",
+      "grade": 3,
+      "subject": "SCIENCE",
+      "topic": "Canlılar",
+      "difficulty": "MEDIUM",
+      "questionText": "Sazan hangi canlı grubunda yer alır?",
+      "imageKey": "",
+      "ttsText": "Sazan hangi canlı grubunda yer alır?",
+      "options": [
+        "memeli",
+        "kuş",
+        "amfibi",
+        "balık"
+      ],
+      "correctIndex": 3,
+      "explanation": "Sazan balık sınıfındadır."
+    },
+    {
+      "id": "g3_q141",
+      "grade": 3,
+      "subject": "SCIENCE",
+      "topic": "Maddenin Halleri",
+      "difficulty": "EASY",
+      "questionText": "Su hangi madde halindedir?",
+      "imageKey": "",
+      "ttsText": "Su hangi madde halindedir?",
+      "options": [
+        "katı",
+        "sıvı",
+        "gaz",
+        "hiçbiri"
+      ],
+      "correctIndex": 1,
+      "explanation": "Su sıvı haldedir."
+    },
+    {
+      "id": "g3_q142",
+      "grade": 3,
+      "subject": "SCIENCE",
+      "topic": "Maddenin Halleri",
+      "difficulty": "EASY",
+      "questionText": "Buhar hangi madde halindedir?",
+      "imageKey": "",
+      "ttsText": "Buhar hangi madde halindedir?",
+      "options": [
+        "katı",
+        "gaz",
+        "sıvı",
+        "hiçbiri"
+      ],
+      "correctIndex": 1,
+      "explanation": "Buhar gaz haldedir."
+    },
+    {
+      "id": "g3_q143",
+      "grade": 3,
+      "subject": "SCIENCE",
+      "topic": "Maddenin Halleri",
+      "difficulty": "EASY",
+      "questionText": "Oksijen hangi madde halindedir?",
+      "imageKey": "",
+      "ttsText": "Oksijen hangi madde halindedir?",
+      "options": [
+        "sıvı",
+        "katı",
+        "hiçbiri",
+        "gaz"
+      ],
+      "correctIndex": 3,
+      "explanation": "Oksijen gaz haldedir."
+    },
+    {
+      "id": "g3_q144",
+      "grade": 3,
+      "subject": "SCIENCE",
+      "topic": "Maddenin Halleri",
+      "difficulty": "EASY",
+      "questionText": "Demir hangi madde halindedir?",
+      "imageKey": "",
+      "ttsText": "Demir hangi madde halindedir?",
+      "options": [
+        "gaz",
+        "hiçbiri",
+        "katı",
+        "sıvı"
+      ],
+      "correctIndex": 2,
+      "explanation": "Demir katı haldedir."
+    },
+    {
+      "id": "g3_q145",
+      "grade": 3,
+      "subject": "SCIENCE",
+      "topic": "Maddenin Halleri",
+      "difficulty": "EASY",
+      "questionText": "Zeytinyağı hangi madde halindedir?",
+      "imageKey": "",
+      "ttsText": "Zeytinyağı hangi madde halindedir?",
+      "options": [
+        "katı",
+        "hiçbiri",
+        "sıvı",
+        "gaz"
+      ],
+      "correctIndex": 2,
+      "explanation": "Zeytinyağı sıvı haldedir."
+    },
+    {
+      "id": "g3_q146",
+      "grade": 3,
+      "subject": "SCIENCE",
+      "topic": "Maddenin Halleri",
+      "difficulty": "EASY",
+      "questionText": "Karbondioksit hangi madde halindedir?",
+      "imageKey": "",
+      "ttsText": "Karbondioksit hangi madde halindedir?",
+      "options": [
+        "gaz",
+        "katı",
+        "hiçbiri",
+        "sıvı"
+      ],
+      "correctIndex": 0,
+      "explanation": "Karbondioksit gaz haldedir."
+    },
+    {
+      "id": "g3_q147",
+      "grade": 3,
+      "subject": "SCIENCE",
+      "topic": "Maddenin Halleri",
+      "difficulty": "EASY",
+      "questionText": "Çakıl taşı hangi madde halindedir?",
+      "imageKey": "",
+      "ttsText": "Çakıl taşı hangi madde halindedir?",
+      "options": [
+        "gaz",
+        "sıvı",
+        "hiçbiri",
+        "katı"
+      ],
+      "correctIndex": 3,
+      "explanation": "Çakıl taşı katı haldedir."
+    },
+    {
+      "id": "g3_q148",
+      "grade": 3,
+      "subject": "SCIENCE",
+      "topic": "Maddenin Halleri",
+      "difficulty": "EASY",
+      "questionText": "Alkol hangi madde halindedir?",
+      "imageKey": "",
+      "ttsText": "Alkol hangi madde halindedir?",
+      "options": [
+        "hiçbiri",
+        "sıvı",
+        "gaz",
+        "katı"
+      ],
+      "correctIndex": 1,
+      "explanation": "Alkol sıvı haldedir."
+    },
+    {
+      "id": "g3_q149",
+      "grade": 3,
+      "subject": "SCIENCE",
+      "topic": "Maddenin Halleri",
+      "difficulty": "EASY",
+      "questionText": "Tuz hangi madde halindedir?",
+      "imageKey": "",
+      "ttsText": "Tuz hangi madde halindedir?",
+      "options": [
+        "katı",
+        "sıvı",
+        "gaz",
+        "hiçbiri"
+      ],
+      "correctIndex": 0,
+      "explanation": "Tuz katı haldedir."
+    },
+    {
+      "id": "g3_q150",
+      "grade": 3,
+      "subject": "SCIENCE",
+      "topic": "Canlılar",
+      "difficulty": "MEDIUM",
+      "questionText": "Bitkinin kök kısmının görevi nedir?",
+      "imageKey": "",
+      "ttsText": "Bitkinin kök kısmının görevi nedir?",
+      "options": [
+        "bitkiyi ayakta tutar ve suyu taşır",
+        "tohumu korur",
+        "su ve tuzları topraktan emer",
+        "tohum oluşumunu sağlar"
+      ],
+      "correctIndex": 2,
+      "explanation": "Bitkinin kök kısmı su ve tuzları topraktan emer."
+    },
+    {
+      "id": "g3_q151",
+      "grade": 3,
+      "subject": "SCIENCE",
+      "topic": "Canlılar",
+      "difficulty": "MEDIUM",
+      "questionText": "Bitkinin gövde kısmının görevi nedir?",
+      "imageKey": "",
+      "ttsText": "Bitkinin gövde kısmının görevi nedir?",
+      "options": [
+        "bitkiyi ayakta tutar ve suyu taşır",
+        "su ve tuzları topraktan emer",
+        "güneş ışığıyla besin üretir",
+        "tohum oluşumunu sağlar"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bitkinin gövde kısmı bitkiyi ayakta tutar ve suyu taşır."
+    },
+    {
+      "id": "g3_q152",
+      "grade": 3,
+      "subject": "SCIENCE",
+      "topic": "Canlılar",
+      "difficulty": "MEDIUM",
+      "questionText": "Bitkinin yaprak kısmının görevi nedir?",
+      "imageKey": "",
+      "ttsText": "Bitkinin yaprak kısmının görevi nedir?",
+      "options": [
+        "su ve tuzları topraktan emer",
+        "tohum oluşumunu sağlar",
+        "tohumu korur",
+        "güneş ışığıyla besin üretir"
+      ],
+      "correctIndex": 3,
+      "explanation": "Bitkinin yaprak kısmı güneş ışığıyla besin üretir."
+    },
+    {
+      "id": "g3_q153",
+      "grade": 3,
+      "subject": "SCIENCE",
+      "topic": "Canlılar",
+      "difficulty": "MEDIUM",
+      "questionText": "Bitkinin çiçek kısmının görevi nedir?",
+      "imageKey": "",
+      "ttsText": "Bitkinin çiçek kısmının görevi nedir?",
+      "options": [
+        "güneş ışığıyla besin üretir",
+        "tohum oluşumunu sağlar",
+        "su ve tuzları topraktan emer",
+        "tohumu korur"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bitkinin çiçek kısmı tohum oluşumunu sağlar."
+    },
+    {
+      "id": "g3_q154",
+      "grade": 3,
+      "subject": "SCIENCE",
+      "topic": "Canlılar",
+      "difficulty": "MEDIUM",
+      "questionText": "Bitkinin meyve kısmının görevi nedir?",
+      "imageKey": "",
+      "ttsText": "Bitkinin meyve kısmının görevi nedir?",
+      "options": [
+        "su ve tuzları topraktan emer",
+        "tohumu korur",
+        "bitkiyi ayakta tutar ve suyu taşır",
+        "güneş ışığıyla besin üretir"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bitkinin meyve kısmı tohumu korur."
+    },
+    {
+      "id": "g3_q155",
+      "grade": 3,
+      "subject": "ARTS_MUSIC",
+      "topic": "Nota Süreleri",
+      "difficulty": "MEDIUM",
+      "questionText": "4/4'lük bir ölçüde sekizlik nota kaç vuruş alır?",
+      "imageKey": "",
+      "ttsText": "4/4'lük bir ölçüde sekizlik nota kaç vuruş alır?",
+      "options": [
+        "yarım vuruş",
+        "1 vuruş",
+        "2 vuruş",
+        "4 vuruş"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sekizlik nota yarım vuruş alır."
+    },
+    {
+      "id": "g3_q156",
+      "grade": 3,
+      "subject": "ARTS_MUSIC",
+      "topic": "Nota Süreleri",
+      "difficulty": "MEDIUM",
+      "questionText": "4/4'lük bir ölçüde onaltılık nota kaç vuruş alır?",
+      "imageKey": "",
+      "ttsText": "4/4'lük bir ölçüde onaltılık nota kaç vuruş alır?",
+      "options": [
+        "2 vuruş",
+        "1 vuruş",
+        "çeyrek vuruş",
+        "yarım vuruş"
+      ],
+      "correctIndex": 2,
+      "explanation": "Onaltılık nota çeyrek vuruş alır."
+    },
+    {
+      "id": "g3_q157",
+      "grade": 3,
+      "subject": "ARTS_MUSIC",
+      "topic": "Sanat Eserleri",
+      "difficulty": "EASY",
+      "questionText": "Resim hangi boyutta bir sanat eseridir?",
+      "imageKey": "",
+      "ttsText": "Resim hangi boyutta bir sanat eseridir?",
+      "options": [
+        "üç boyutlu",
+        "hareketli",
+        "dört boyutlu",
+        "iki boyutlu"
+      ],
+      "correctIndex": 3,
+      "explanation": "Resim iki boyutlu bir sanat eseridir."
+    },
+    {
+      "id": "g3_q158",
+      "grade": 3,
+      "subject": "ARTS_MUSIC",
+      "topic": "Sanat Eserleri",
+      "difficulty": "EASY",
+      "questionText": "Heykel hangi boyutta bir sanat eseridir?",
+      "imageKey": "",
+      "ttsText": "Heykel hangi boyutta bir sanat eseridir?",
+      "options": [
+        "üç boyutlu",
+        "hareketli",
+        "dört boyutlu",
+        "iki boyutlu"
+      ],
+      "correctIndex": 0,
+      "explanation": "Heykel üç boyutlu bir sanat eseridir."
+    },
+    {
+      "id": "g3_q159",
+      "grade": 3,
+      "subject": "ARTS_MUSIC",
+      "topic": "Sanat Eserleri",
+      "difficulty": "EASY",
+      "questionText": "Fotoğraf hangi boyutta bir sanat eseridir?",
+      "imageKey": "",
+      "ttsText": "Fotoğraf hangi boyutta bir sanat eseridir?",
+      "options": [
+        "hareketli",
+        "dört boyutlu",
+        "iki boyutlu",
+        "üç boyutlu"
+      ],
+      "correctIndex": 2,
+      "explanation": "Fotoğraf iki boyutlu bir sanat eseridir."
+    },
+    {
+      "id": "g3_q160",
+      "grade": 3,
+      "subject": "ARTS_MUSIC",
+      "topic": "Sanat Eserleri",
+      "difficulty": "EASY",
+      "questionText": "Seramik hangi boyutta bir sanat eseridir?",
+      "imageKey": "",
+      "ttsText": "Seramik hangi boyutta bir sanat eseridir?",
+      "options": [
+        "hareketli",
+        "üç boyutlu",
+        "iki boyutlu",
+        "dört boyutlu"
+      ],
+      "correctIndex": 1,
+      "explanation": "Seramik üç boyutlu bir sanat eseridir."
+    },
+    {
+      "id": "g3_q161",
+      "grade": 3,
+      "subject": "ARTS_MUSIC",
+      "topic": "Sanat Eserleri",
+      "difficulty": "EASY",
+      "questionText": "Maket hangi boyutta bir sanat eseridir?",
+      "imageKey": "",
+      "ttsText": "Maket hangi boyutta bir sanat eseridir?",
+      "options": [
+        "üç boyutlu",
+        "dört boyutlu",
+        "iki boyutlu",
+        "hareketli"
+      ],
+      "correctIndex": 0,
+      "explanation": "Maket üç boyutlu bir sanat eseridir."
+    },
+    {
+      "id": "g3_q162",
+      "grade": 3,
+      "subject": "TURKISH",
+      "topic": "Sözcük Türleri",
+      "difficulty": "EASY",
+      "questionText": "'Kitap' sözcüğü hangi türdendir?",
+      "imageKey": "",
+      "ttsText": "'Kitap' sözcüğü hangi türdendir?",
+      "options": [
+        "isim",
+        "sıfat",
+        "zarf",
+        "fiil"
+      ],
+      "correctIndex": 0,
+      "explanation": "'kitap' bir isim'dir."
+    },
+    {
+      "id": "g3_q163",
+      "grade": 3,
+      "subject": "TURKISH",
+      "topic": "Sözcük Türleri",
+      "difficulty": "EASY",
+      "questionText": "'Ağaç' sözcüğü hangi türdendir?",
+      "imageKey": "",
+      "ttsText": "'Ağaç' sözcüğü hangi türdendir?",
+      "options": [
+        "zarf",
+        "sıfat",
+        "fiil",
+        "isim"
+      ],
+      "correctIndex": 3,
+      "explanation": "'ağaç' bir isim'dir."
+    },
+    {
+      "id": "g3_q164",
+      "grade": 3,
+      "subject": "TURKISH",
+      "topic": "Sözcük Türleri",
+      "difficulty": "EASY",
+      "questionText": "'Öğrenci' sözcüğü hangi türdendir?",
+      "imageKey": "",
+      "ttsText": "'Öğrenci' sözcüğü hangi türdendir?",
+      "options": [
+        "fiil",
+        "isim",
+        "zarf",
+        "sıfat"
+      ],
+      "correctIndex": 1,
+      "explanation": "'öğrenci' bir isim'dir."
+    },
+    {
+      "id": "g3_q165",
+      "grade": 3,
+      "subject": "TURKISH",
+      "topic": "Sözcük Türleri",
+      "difficulty": "EASY",
+      "questionText": "'Araba' sözcüğü hangi türdendir?",
+      "imageKey": "",
+      "ttsText": "'Araba' sözcüğü hangi türdendir?",
+      "options": [
+        "isim",
+        "sıfat",
+        "zarf",
+        "fiil"
+      ],
+      "correctIndex": 0,
+      "explanation": "'araba' bir isim'dir."
+    },
+    {
+      "id": "g3_q166",
+      "grade": 3,
+      "subject": "TURKISH",
+      "topic": "Sözcük Türleri",
+      "difficulty": "EASY",
+      "questionText": "'Masa' sözcüğü hangi türdendir?",
+      "imageKey": "",
+      "ttsText": "'Masa' sözcüğü hangi türdendir?",
+      "options": [
+        "fiil",
+        "isim",
+        "zarf",
+        "sıfat"
+      ],
+      "correctIndex": 1,
+      "explanation": "'masa' bir isim'dir."
+    },
+    {
+      "id": "g3_q167",
+      "grade": 3,
+      "subject": "TURKISH",
+      "topic": "Sözcük Türleri",
+      "difficulty": "EASY",
+      "questionText": "'Defter' sözcüğü hangi türdendir?",
+      "imageKey": "",
+      "ttsText": "'Defter' sözcüğü hangi türdendir?",
+      "options": [
+        "zarf",
+        "isim",
+        "sıfat",
+        "fiil"
+      ],
+      "correctIndex": 1,
+      "explanation": "'defter' bir isim'dir."
+    },
+    {
+      "id": "g3_q168",
+      "grade": 3,
+      "subject": "TURKISH",
+      "topic": "Sözcük Türleri",
+      "difficulty": "EASY",
+      "questionText": "'Koşmak' sözcüğü hangi türdendir?",
+      "imageKey": "",
+      "ttsText": "'Koşmak' sözcüğü hangi türdendir?",
+      "options": [
+        "sıfat",
+        "fiil",
+        "isim",
+        "zarf"
+      ],
+      "correctIndex": 1,
+      "explanation": "'koşmak' bir fiil'dir."
+    },
+    {
+      "id": "g3_q169",
+      "grade": 3,
+      "subject": "TURKISH",
+      "topic": "Sözcük Türleri",
+      "difficulty": "EASY",
+      "questionText": "'Yazmak' sözcüğü hangi türdendir?",
+      "imageKey": "",
+      "ttsText": "'Yazmak' sözcüğü hangi türdendir?",
+      "options": [
+        "zarf",
+        "sıfat",
+        "isim",
+        "fiil"
+      ],
+      "correctIndex": 3,
+      "explanation": "'yazmak' bir fiil'dir."
+    },
+    {
+      "id": "g3_q170",
+      "grade": 3,
+      "subject": "TURKISH",
+      "topic": "Sözcük Türleri",
+      "difficulty": "EASY",
+      "questionText": "'Okumak' sözcüğü hangi türdendir?",
+      "imageKey": "",
+      "ttsText": "'Okumak' sözcüğü hangi türdendir?",
+      "options": [
+        "sıfat",
+        "zarf",
+        "fiil",
+        "isim"
+      ],
+      "correctIndex": 2,
+      "explanation": "'okumak' bir fiil'dir."
+    },
+    {
+      "id": "g3_q171",
+      "grade": 3,
+      "subject": "TURKISH",
+      "topic": "Sözcük Türleri",
+      "difficulty": "EASY",
+      "questionText": "'Gülmek' sözcüğü hangi türdendir?",
+      "imageKey": "",
+      "ttsText": "'Gülmek' sözcüğü hangi türdendir?",
+      "options": [
+        "sıfat",
+        "fiil",
+        "zarf",
+        "isim"
+      ],
+      "correctIndex": 1,
+      "explanation": "'gülmek' bir fiil'dir."
+    },
+    {
+      "id": "g3_q172",
+      "grade": 3,
+      "subject": "TURKISH",
+      "topic": "Sözcük Türleri",
+      "difficulty": "EASY",
+      "questionText": "'Uyumak' sözcüğü hangi türdendir?",
+      "imageKey": "",
+      "ttsText": "'Uyumak' sözcüğü hangi türdendir?",
+      "options": [
+        "isim",
+        "sıfat",
+        "fiil",
+        "zarf"
+      ],
+      "correctIndex": 2,
+      "explanation": "'uyumak' bir fiil'dir."
+    },
+    {
+      "id": "g3_q173",
+      "grade": 3,
+      "subject": "TURKISH",
+      "topic": "Sözcük Türleri",
+      "difficulty": "EASY",
+      "questionText": "'Yüzmek' sözcüğü hangi türdendir?",
+      "imageKey": "",
+      "ttsText": "'Yüzmek' sözcüğü hangi türdendir?",
+      "options": [
+        "isim",
+        "zarf",
+        "sıfat",
+        "fiil"
+      ],
+      "correctIndex": 3,
+      "explanation": "'yüzmek' bir fiil'dir."
+    },
+    {
+      "id": "g3_q174",
+      "grade": 3,
+      "subject": "TURKISH",
+      "topic": "Sözcük Türleri",
+      "difficulty": "EASY",
+      "questionText": "'Güzel' sözcüğü hangi türdendir?",
+      "imageKey": "",
+      "ttsText": "'Güzel' sözcüğü hangi türdendir?",
+      "options": [
+        "isim",
+        "fiil",
+        "zarf",
+        "sıfat"
+      ],
+      "correctIndex": 3,
+      "explanation": "'güzel' bir sıfat'dir."
+    },
+    {
+      "id": "g3_q175",
+      "grade": 3,
+      "subject": "TURKISH",
+      "topic": "Sözcük Türleri",
+      "difficulty": "EASY",
+      "questionText": "'Büyük' sözcüğü hangi türdendir?",
+      "imageKey": "",
+      "ttsText": "'Büyük' sözcüğü hangi türdendir?",
+      "options": [
+        "isim",
+        "zarf",
+        "sıfat",
+        "fiil"
+      ],
+      "correctIndex": 2,
+      "explanation": "'büyük' bir sıfat'dir."
+    },
+    {
+      "id": "g3_q176",
+      "grade": 3,
+      "subject": "TURKISH",
+      "topic": "Sözcük Türleri",
+      "difficulty": "EASY",
+      "questionText": "'Sarı' sözcüğü hangi türdendir?",
+      "imageKey": "",
+      "ttsText": "'Sarı' sözcüğü hangi türdendir?",
+      "options": [
+        "sıfat",
+        "isim",
+        "fiil",
+        "zarf"
+      ],
+      "correctIndex": 0,
+      "explanation": "'sarı' bir sıfat'dir."
+    },
+    {
+      "id": "g3_q177",
+      "grade": 3,
+      "subject": "TURKISH",
+      "topic": "Sözcük Türleri",
+      "difficulty": "EASY",
+      "questionText": "'Hızlı' sözcüğü hangi türdendir?",
+      "imageKey": "",
+      "ttsText": "'Hızlı' sözcüğü hangi türdendir?",
+      "options": [
+        "sıfat",
+        "zarf",
+        "fiil",
+        "isim"
+      ],
+      "correctIndex": 0,
+      "explanation": "'hızlı' bir sıfat'dir."
+    },
+    {
+      "id": "g3_q178",
+      "grade": 3,
+      "subject": "TURKISH",
+      "topic": "Sözcük Türleri",
+      "difficulty": "EASY",
+      "questionText": "'Yeşil' sözcüğü hangi türdendir?",
+      "imageKey": "",
+      "ttsText": "'Yeşil' sözcüğü hangi türdendir?",
+      "options": [
+        "isim",
+        "zarf",
+        "sıfat",
+        "fiil"
+      ],
+      "correctIndex": 2,
+      "explanation": "'yeşil' bir sıfat'dir."
+    },
+    {
+      "id": "g3_q179",
+      "grade": 3,
+      "subject": "TURKISH",
+      "topic": "Sözcük Türleri",
+      "difficulty": "EASY",
+      "questionText": "'Uzun' sözcüğü hangi türdendir?",
+      "imageKey": "",
+      "ttsText": "'Uzun' sözcüğü hangi türdendir?",
+      "options": [
+        "fiil",
+        "zarf",
+        "isim",
+        "sıfat"
+      ],
+      "correctIndex": 3,
+      "explanation": "'uzun' bir sıfat'dir."
+    },
+    {
+      "id": "g3_q180",
+      "grade": 3,
+      "subject": "TURKISH",
+      "topic": "Büyük Harf",
+      "difficulty": "EASY",
+      "questionText": "Hangi yazım doğrudur?",
+      "imageKey": "",
+      "ttsText": "Hangi yazım doğrudur?",
+      "options": [
+        "İstanbul",
+        "istanbul",
+        "İSTANBUL",
+        "ISTANBUL"
+      ],
+      "correctIndex": 0,
+      "explanation": "Özel isimler büyük harfle başlar: İstanbul."
+    },
+    {
+      "id": "g3_q181",
+      "grade": 3,
+      "subject": "ENGLISH",
+      "topic": "Animals",
+      "difficulty": "MEDIUM",
+      "questionText": "'cat' kelimesinin Türkçe karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'cat' kelimesinin Türkçe karşılığı nedir?",
+      "options": [
+        "koyun",
+        "kedi",
+        "inek",
+        "ördek"
+      ],
+      "correctIndex": 1,
+      "explanation": "'cat' Türkçe'de 'kedi' demektir."
+    },
+    {
+      "id": "g3_q182",
+      "grade": 3,
+      "subject": "ENGLISH",
+      "topic": "Animals",
+      "difficulty": "MEDIUM",
+      "questionText": "'kedi' kelimesinin İngilizce karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'kedi' kelimesinin İngilizce karşılığı nedir?",
+      "options": [
+        "lion",
+        "cat",
+        "bird",
+        "dog"
+      ],
+      "correctIndex": 1,
+      "explanation": "'kedi' İngilizce'de 'cat' demektir."
+    },
+    {
+      "id": "g3_q183",
+      "grade": 3,
+      "subject": "ENGLISH",
+      "topic": "Animals",
+      "difficulty": "MEDIUM",
+      "questionText": "'dog' kelimesinin Türkçe karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'dog' kelimesinin Türkçe karşılığı nedir?",
+      "options": [
+        "aslan",
+        "köpek",
+        "koyun",
+        "balık"
+      ],
+      "correctIndex": 1,
+      "explanation": "'dog' Türkçe'de 'köpek' demektir."
+    },
+    {
+      "id": "g3_q184",
+      "grade": 3,
+      "subject": "ENGLISH",
+      "topic": "Animals",
+      "difficulty": "MEDIUM",
+      "questionText": "'köpek' kelimesinin İngilizce karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'köpek' kelimesinin İngilizce karşılığı nedir?",
+      "options": [
+        "fish",
+        "duck",
+        "cat",
+        "dog"
+      ],
+      "correctIndex": 3,
+      "explanation": "'köpek' İngilizce'de 'dog' demektir."
+    },
+    {
+      "id": "g3_q185",
+      "grade": 3,
+      "subject": "ENGLISH",
+      "topic": "Animals",
+      "difficulty": "MEDIUM",
+      "questionText": "'bird' kelimesinin Türkçe karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'bird' kelimesinin Türkçe karşılığı nedir?",
+      "options": [
+        "inek",
+        "kuş",
+        "kedi",
+        "aslan"
+      ],
+      "correctIndex": 1,
+      "explanation": "'bird' Türkçe'de 'kuş' demektir."
+    },
+    {
+      "id": "g3_q186",
+      "grade": 3,
+      "subject": "ENGLISH",
+      "topic": "Animals",
+      "difficulty": "MEDIUM",
+      "questionText": "'kuş' kelimesinin İngilizce karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'kuş' kelimesinin İngilizce karşılığı nedir?",
+      "options": [
+        "bird",
+        "cat",
+        "rabbit",
+        "sheep"
+      ],
+      "correctIndex": 0,
+      "explanation": "'kuş' İngilizce'de 'bird' demektir."
+    },
+    {
+      "id": "g3_q187",
+      "grade": 3,
+      "subject": "ENGLISH",
+      "topic": "Animals",
+      "difficulty": "MEDIUM",
+      "questionText": "'fish' kelimesinin Türkçe karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'fish' kelimesinin Türkçe karşılığı nedir?",
+      "options": [
+        "at",
+        "tavşan",
+        "koyun",
+        "balık"
+      ],
+      "correctIndex": 3,
+      "explanation": "'fish' Türkçe'de 'balık' demektir."
+    },
+    {
+      "id": "g3_q188",
+      "grade": 3,
+      "subject": "ENGLISH",
+      "topic": "Animals",
+      "difficulty": "MEDIUM",
+      "questionText": "'balık' kelimesinin İngilizce karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'balık' kelimesinin İngilizce karşılığı nedir?",
+      "options": [
+        "fish",
+        "cat",
+        "dog",
+        "duck"
+      ],
+      "correctIndex": 0,
+      "explanation": "'balık' İngilizce'de 'fish' demektir."
+    },
+    {
+      "id": "g3_q189",
+      "grade": 3,
+      "subject": "ENGLISH",
+      "topic": "Animals",
+      "difficulty": "MEDIUM",
+      "questionText": "'horse' kelimesinin Türkçe karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'horse' kelimesinin Türkçe karşılığı nedir?",
+      "options": [
+        "koyun",
+        "ördek",
+        "inek",
+        "at"
+      ],
+      "correctIndex": 3,
+      "explanation": "'horse' Türkçe'de 'at' demektir."
+    },
+    {
+      "id": "g3_q190",
+      "grade": 3,
+      "subject": "ENGLISH",
+      "topic": "Animals",
+      "difficulty": "MEDIUM",
+      "questionText": "'at' kelimesinin İngilizce karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'at' kelimesinin İngilizce karşılığı nedir?",
+      "options": [
+        "dog",
+        "cat",
+        "horse",
+        "sheep"
+      ],
+      "correctIndex": 2,
+      "explanation": "'at' İngilizce'de 'horse' demektir."
+    },
+    {
+      "id": "g3_q191",
+      "grade": 3,
+      "subject": "ENGLISH",
+      "topic": "Animals",
+      "difficulty": "MEDIUM",
+      "questionText": "'cow' kelimesinin Türkçe karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'cow' kelimesinin Türkçe karşılığı nedir?",
+      "options": [
+        "koyun",
+        "balık",
+        "köpek",
+        "inek"
+      ],
+      "correctIndex": 3,
+      "explanation": "'cow' Türkçe'de 'inek' demektir."
+    },
+    {
+      "id": "g3_q192",
+      "grade": 3,
+      "subject": "ENGLISH",
+      "topic": "Animals",
+      "difficulty": "MEDIUM",
+      "questionText": "'inek' kelimesinin İngilizce karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'inek' kelimesinin İngilizce karşılığı nedir?",
+      "options": [
+        "cow",
+        "cat",
+        "rabbit",
+        "fish"
+      ],
+      "correctIndex": 0,
+      "explanation": "'inek' İngilizce'de 'cow' demektir."
+    },
+    {
+      "id": "g3_q193",
+      "grade": 3,
+      "subject": "ENGLISH",
+      "topic": "Animals",
+      "difficulty": "MEDIUM",
+      "questionText": "'duck' kelimesinin Türkçe karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'duck' kelimesinin Türkçe karşılığı nedir?",
+      "options": [
+        "ördek",
+        "at",
+        "koyun",
+        "kuş"
+      ],
+      "correctIndex": 0,
+      "explanation": "'duck' Türkçe'de 'ördek' demektir."
+    },
+    {
+      "id": "g3_q194",
+      "grade": 3,
+      "subject": "ENGLISH",
+      "topic": "Animals",
+      "difficulty": "MEDIUM",
+      "questionText": "'ördek' kelimesinin İngilizce karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'ördek' kelimesinin İngilizce karşılığı nedir?",
+      "options": [
+        "horse",
+        "sheep",
+        "fish",
+        "duck"
+      ],
+      "correctIndex": 3,
+      "explanation": "'ördek' İngilizce'de 'duck' demektir."
+    },
+    {
+      "id": "g3_q195",
+      "grade": 3,
+      "subject": "ENGLISH",
+      "topic": "Animals",
+      "difficulty": "MEDIUM",
+      "questionText": "'lion' kelimesinin Türkçe karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'lion' kelimesinin Türkçe karşılığı nedir?",
+      "options": [
+        "aslan",
+        "koyun",
+        "tavşan",
+        "at"
+      ],
+      "correctIndex": 0,
+      "explanation": "'lion' Türkçe'de 'aslan' demektir."
+    },
+    {
+      "id": "g3_q196",
+      "grade": 3,
+      "subject": "ENGLISH",
+      "topic": "Animals",
+      "difficulty": "MEDIUM",
+      "questionText": "'aslan' kelimesinin İngilizce karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'aslan' kelimesinin İngilizce karşılığı nedir?",
+      "options": [
+        "lion",
+        "bird",
+        "rabbit",
+        "cow"
+      ],
+      "correctIndex": 0,
+      "explanation": "'aslan' İngilizce'de 'lion' demektir."
+    },
+    {
+      "id": "g3_q197",
+      "grade": 3,
+      "subject": "ENGLISH",
+      "topic": "Animals",
+      "difficulty": "MEDIUM",
+      "questionText": "'rabbit' kelimesinin Türkçe karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'rabbit' kelimesinin Türkçe karşılığı nedir?",
+      "options": [
+        "koyun",
+        "köpek",
+        "ördek",
+        "tavşan"
+      ],
+      "correctIndex": 3,
+      "explanation": "'rabbit' Türkçe'de 'tavşan' demektir."
+    },
+    {
+      "id": "g3_q198",
+      "grade": 3,
+      "subject": "ENGLISH",
+      "topic": "Animals",
+      "difficulty": "MEDIUM",
+      "questionText": "'tavşan' kelimesinin İngilizce karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'tavşan' kelimesinin İngilizce karşılığı nedir?",
+      "options": [
+        "sheep",
+        "lion",
+        "rabbit",
+        "cat"
+      ],
+      "correctIndex": 2,
+      "explanation": "'tavşan' İngilizce'de 'rabbit' demektir."
+    },
+    {
+      "id": "g3_q199",
+      "grade": 3,
+      "subject": "ENGLISH",
+      "topic": "Animals",
+      "difficulty": "MEDIUM",
+      "questionText": "'sheep' kelimesinin Türkçe karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'sheep' kelimesinin Türkçe karşılığı nedir?",
+      "options": [
+        "köpek",
+        "inek",
+        "tavşan",
+        "koyun"
+      ],
+      "correctIndex": 3,
+      "explanation": "'sheep' Türkçe'de 'koyun' demektir."
+    },
+    {
+      "id": "g3_q200",
+      "grade": 3,
+      "subject": "ENGLISH",
+      "topic": "Animals",
+      "difficulty": "MEDIUM",
+      "questionText": "'koyun' kelimesinin İngilizce karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'koyun' kelimesinin İngilizce karşılığı nedir?",
+      "options": [
+        "fish",
+        "dog",
+        "cat",
+        "sheep"
+      ],
+      "correctIndex": 3,
+      "explanation": "'koyun' İngilizce'de 'sheep' demektir."
+    },
+    {
+      "id": "g3_q201",
+      "grade": 3,
+      "subject": "ARTS_MUSIC",
+      "topic": "Renk Karışımları",
+      "difficulty": "MEDIUM",
+      "questionText": "Hangi iki renk karıştırılınca turuncu elde edilir?",
+      "imageKey": "",
+      "ttsText": "Hangi iki renk karıştırılınca turuncu elde edilir?",
+      "options": [
+        "sarı ve mavi",
+        "kırmızı ve sarı",
+        "kırmızı ve beyaz",
+        "kırmızı ve mavi"
+      ],
+      "correctIndex": 1,
+      "explanation": "Turuncu rengi kırmızı ve sarı karışımıyla oluşur."
+    },
+    {
+      "id": "g3_q202",
+      "grade": 3,
+      "subject": "ARTS_MUSIC",
+      "topic": "Renk Karışımları",
+      "difficulty": "MEDIUM",
+      "questionText": "Hangi iki renk karıştırılınca yeşil elde edilir?",
+      "imageKey": "",
+      "ttsText": "Hangi iki renk karıştırılınca yeşil elde edilir?",
+      "options": [
+        "sarı ve mavi",
+        "kırmızı ve beyaz",
+        "kırmızı ve sarı",
+        "kırmızı ve mavi"
+      ],
+      "correctIndex": 0,
+      "explanation": "Yeşil rengi sarı ve mavi karışımıyla oluşur."
+    },
+    {
+      "id": "g3_q203",
+      "grade": 3,
+      "subject": "ARTS_MUSIC",
+      "topic": "Renk Karışımları",
+      "difficulty": "MEDIUM",
+      "questionText": "Hangi iki renk karıştırılınca mor elde edilir?",
+      "imageKey": "",
+      "ttsText": "Hangi iki renk karıştırılınca mor elde edilir?",
+      "options": [
+        "kırmızı ve mavi",
+        "kırmızı ve beyaz",
+        "sarı ve mavi",
+        "kırmızı ve sarı"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mor rengi kırmızı ve mavi karışımıyla oluşur."
+    },
+    {
+      "id": "g3_q204",
+      "grade": 3,
+      "subject": "ARTS_MUSIC",
+      "topic": "Renk Karışımları",
+      "difficulty": "MEDIUM",
+      "questionText": "Hangi iki renk karıştırılınca pembe elde edilir?",
+      "imageKey": "",
+      "ttsText": "Hangi iki renk karıştırılınca pembe elde edilir?",
+      "options": [
+        "sarı ve mavi",
+        "kırmızı ve sarı",
+        "kırmızı ve mavi",
+        "kırmızı ve beyaz"
+      ],
+      "correctIndex": 3,
+      "explanation": "Pembe rengi kırmızı ve beyaz karışımıyla oluşur."
+    },
+    {
+      "id": "g3_q205",
+      "grade": 3,
+      "subject": "ARTS_MUSIC",
+      "topic": "Renk Karışımları",
+      "difficulty": "MEDIUM",
+      "questionText": "Hangi iki renk karıştırılınca gri elde edilir?",
+      "imageKey": "",
+      "ttsText": "Hangi iki renk karıştırılınca gri elde edilir?",
+      "options": [
+        "siyah ve beyaz",
+        "kırmızı ve mavi",
+        "kırmızı ve sarı",
+        "sarı ve mavi"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gri rengi siyah ve beyaz karışımıyla oluşur."
+    },
+    {
+      "id": "g3_q206",
+      "grade": 3,
+      "subject": "ARTS_MUSIC",
+      "topic": "Renk Karışımları",
+      "difficulty": "MEDIUM",
+      "questionText": "Hangi iki renk karıştırılınca açık mavi elde edilir?",
+      "imageKey": "",
+      "ttsText": "Hangi iki renk karıştırılınca açık mavi elde edilir?",
+      "options": [
+        "sarı ve mavi",
+        "mavi ve beyaz",
+        "kırmızı ve mavi",
+        "kırmızı ve sarı"
+      ],
+      "correctIndex": 1,
+      "explanation": "Açık mavi rengi mavi ve beyaz karışımıyla oluşur."
+    },
+    {
+      "id": "g3_q207",
+      "grade": 3,
+      "subject": "ARTS_MUSIC",
+      "topic": "Türk Müziği",
+      "difficulty": "MEDIUM",
+      "questionText": "Aşık tarzı hangi müzik türüne aittir?",
+      "imageKey": "",
+      "ttsText": "Aşık tarzı hangi müzik türüne aittir?",
+      "options": [
+        "Türk halk müziği",
+        "Osmanlı askerî müziği",
+        "Rock müziği",
+        "Osmanlı saray ve şehir müziği"
+      ],
+      "correctIndex": 0,
+      "explanation": "Aşık tarzı, Türk halk müziği içinde yer alır."
+    },
+    {
+      "id": "g3_q208",
+      "grade": 3,
+      "subject": "ARTS_MUSIC",
+      "topic": "Türk Müziği",
+      "difficulty": "MEDIUM",
+      "questionText": "Mehter müziği hangi müzik türüne aittir?",
+      "imageKey": "",
+      "ttsText": "Mehter müziği hangi müzik türüne aittir?",
+      "options": [
+        "Osmanlı askerî müziği",
+        "Caz müziği",
+        "Osmanlı saray ve şehir müziği",
+        "Türk halk müziği"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mehter müziği, Osmanlı askerî müziği içinde yer alır."
+    },
+    {
+      "id": "g3_q209",
+      "grade": 3,
+      "subject": "ARTS_MUSIC",
+      "topic": "Türk Müziği",
+      "difficulty": "MEDIUM",
+      "questionText": "Türk sanat müziği hangi müzik türüne aittir?",
+      "imageKey": "",
+      "ttsText": "Türk sanat müziği hangi müzik türüne aittir?",
+      "options": [
+        "Osmanlı askerî müziği",
+        "Klasik batı müziği",
+        "Osmanlı saray ve şehir müziği",
+        "Rock müziği"
+      ],
+      "correctIndex": 2,
+      "explanation": "Türk sanat müziği, Osmanlı saray ve şehir müziği içinde yer alır."
+    },
+    {
+      "id": "g3_q210",
+      "grade": 3,
+      "subject": "ARTS_MUSIC",
+      "topic": "Çalgılar",
+      "difficulty": "EASY",
+      "questionText": "Bağlama hangi tür çalgıdır?",
+      "imageKey": "",
+      "ttsText": "Bağlama hangi tür çalgıdır?",
+      "options": [
+        "telli çalgı",
+        "üflemeli çalgı",
+        "tuşlu çalgı",
+        "yaylı çalgı"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bağlama bir telli çalgıdır."
+    },
+    {
+      "id": "g3_q211",
+      "grade": 3,
+      "subject": "ARTS_MUSIC",
+      "topic": "Çalgılar",
+      "difficulty": "EASY",
+      "questionText": "Keman hangi tür çalgıdır?",
+      "imageKey": "",
+      "ttsText": "Keman hangi tür çalgıdır?",
+      "options": [
+        "üflemeli çalgı",
+        "telli çalgı",
+        "yaylı çalgı",
+        "vurmalı çalgı"
+      ],
+      "correctIndex": 2,
+      "explanation": "Keman bir yaylı çalgıdır."
+    },
+    {
+      "id": "g3_q212",
+      "grade": 3,
+      "subject": "ARTS_MUSIC",
+      "topic": "Çalgılar",
+      "difficulty": "EASY",
+      "questionText": "Davul hangi tür çalgıdır?",
+      "imageKey": "",
+      "ttsText": "Davul hangi tür çalgıdır?",
+      "options": [
+        "üflemeli çalgı",
+        "yaylı çalgı",
+        "tuşlu çalgı",
+        "vurmalı çalgı"
+      ],
+      "correctIndex": 3,
+      "explanation": "Davul bir vurmalı çalgıdır."
+    },
+    {
+      "id": "g3_q213",
+      "grade": 3,
+      "subject": "ARTS_MUSIC",
+      "topic": "Çalgılar",
+      "difficulty": "EASY",
+      "questionText": "Ney hangi tür çalgıdır?",
+      "imageKey": "",
+      "ttsText": "Ney hangi tür çalgıdır?",
+      "options": [
+        "vurmalı çalgı",
+        "üflemeli çalgı",
+        "yaylı çalgı",
+        "telli çalgı"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ney bir üflemeli çalgıdır."
+    },
+    {
+      "id": "g3_q214",
+      "grade": 3,
+      "subject": "ARTS_MUSIC",
+      "topic": "Çalgılar",
+      "difficulty": "EASY",
+      "questionText": "Piyano hangi tür çalgıdır?",
+      "imageKey": "",
+      "ttsText": "Piyano hangi tür çalgıdır?",
+      "options": [
+        "tuşlu çalgı",
+        "üflemeli çalgı",
+        "vurmalı çalgı",
+        "telli çalgı"
+      ],
+      "correctIndex": 0,
+      "explanation": "Piyano bir tuşlu çalgıdır."
+    },
+    {
+      "id": "g3_q215",
+      "grade": 3,
+      "subject": "ARTS_MUSIC",
+      "topic": "Çalgılar",
+      "difficulty": "EASY",
+      "questionText": "Tambur hangi tür çalgıdır?",
+      "imageKey": "",
+      "ttsText": "Tambur hangi tür çalgıdır?",
+      "options": [
+        "vurmalı çalgı",
+        "telli çalgı",
+        "tuşlu çalgı",
+        "yaylı çalgı"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tambur bir telli çalgıdır."
+    },
+    {
+      "id": "g3_q216",
+      "grade": 3,
+      "subject": "ARTS_MUSIC",
+      "topic": "Çalgılar",
+      "difficulty": "EASY",
+      "questionText": "Çello hangi tür çalgıdır?",
+      "imageKey": "",
+      "ttsText": "Çello hangi tür çalgıdır?",
+      "options": [
+        "vurmalı çalgı",
+        "tuşlu çalgı",
+        "üflemeli çalgı",
+        "yaylı çalgı"
+      ],
+      "correctIndex": 3,
+      "explanation": "Çello bir yaylı çalgıdır."
+    },
+    {
+      "id": "g3_q217",
+      "grade": 3,
+      "subject": "ARTS_MUSIC",
+      "topic": "Çalgılar",
+      "difficulty": "EASY",
+      "questionText": "Darbuka hangi tür çalgıdır?",
+      "imageKey": "",
+      "ttsText": "Darbuka hangi tür çalgıdır?",
+      "options": [
+        "vurmalı çalgı",
+        "telli çalgı",
+        "üflemeli çalgı",
+        "yaylı çalgı"
+      ],
+      "correctIndex": 0,
+      "explanation": "Darbuka bir vurmalı çalgıdır."
+    },
+    {
+      "id": "g3_q218",
+      "grade": 3,
+      "subject": "ARTS_MUSIC",
+      "topic": "Çalgılar",
+      "difficulty": "EASY",
+      "questionText": "Klarnet hangi tür çalgıdır?",
+      "imageKey": "",
+      "ttsText": "Klarnet hangi tür çalgıdır?",
+      "options": [
+        "yaylı çalgı",
+        "üflemeli çalgı",
+        "vurmalı çalgı",
+        "tuşlu çalgı"
+      ],
+      "correctIndex": 1,
+      "explanation": "Klarnet bir üflemeli çalgıdır."
+    },
+    {
+      "id": "g3_q219",
+      "grade": 3,
+      "subject": "ARTS_MUSIC",
+      "topic": "Çalgılar",
+      "difficulty": "EASY",
+      "questionText": "Ksilofon hangi tür çalgıdır?",
+      "imageKey": "",
+      "ttsText": "Ksilofon hangi tür çalgıdır?",
+      "options": [
+        "yaylı çalgı",
+        "telli çalgı",
+        "üflemeli çalgı",
+        "vurmalı çalgı"
+      ],
+      "correctIndex": 3,
+      "explanation": "Ksilofon bir vurmalı çalgıdır."
+    },
+    {
+      "id": "g3_q220",
+      "grade": 3,
+      "subject": "ARTS_MUSIC",
+      "topic": "Çalgılar",
+      "difficulty": "EASY",
+      "questionText": "Org hangi tür çalgıdır?",
+      "imageKey": "",
+      "ttsText": "Org hangi tür çalgıdır?",
+      "options": [
+        "yaylı çalgı",
+        "tuşlu çalgı",
+        "üflemeli çalgı",
+        "vurmalı çalgı"
+      ],
+      "correctIndex": 1,
+      "explanation": "Org bir tuşlu çalgıdır."
+    },
+    {
+      "id": "g3_q221",
+      "grade": 3,
+      "subject": "ARTS_MUSIC",
+      "topic": "Çalgılar",
+      "difficulty": "EASY",
+      "questionText": "Kanun hangi tür çalgıdır?",
+      "imageKey": "",
+      "ttsText": "Kanun hangi tür çalgıdır?",
+      "options": [
+        "tuşlu çalgı",
+        "telli çalgı",
+        "yaylı çalgı",
+        "vurmalı çalgı"
+      ],
+      "correctIndex": 1,
+      "explanation": "Kanun bir telli çalgıdır."
+    },
+    {
+      "id": "g3_q222",
+      "grade": 3,
+      "subject": "ARTS_MUSIC",
+      "topic": "Çalgılar",
+      "difficulty": "EASY",
+      "questionText": "Trompet hangi tür çalgıdır?",
+      "imageKey": "",
+      "ttsText": "Trompet hangi tür çalgıdır?",
+      "options": [
+        "tuşlu çalgı",
+        "vurmalı çalgı",
+        "üflemeli çalgı",
+        "yaylı çalgı"
+      ],
+      "correctIndex": 2,
+      "explanation": "Trompet bir üflemeli çalgıdır."
+    },
+    {
+      "id": "g3_q223",
+      "grade": 3,
+      "subject": "ARTS_MUSIC",
+      "topic": "Çalgılar",
+      "difficulty": "EASY",
+      "questionText": "Bendir hangi tür çalgıdır?",
+      "imageKey": "",
+      "ttsText": "Bendir hangi tür çalgıdır?",
+      "options": [
+        "vurmalı çalgı",
+        "üflemeli çalgı",
+        "telli çalgı",
+        "tuşlu çalgı"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bendir bir vurmalı çalgıdır."
+    },
+    {
+      "id": "g3_q224",
+      "grade": 3,
+      "subject": "ARTS_MUSIC",
+      "topic": "Sanat Eserleri",
+      "difficulty": "EASY",
+      "questionText": "Karakalem çizim hangi boyutta bir sanat eseridir?",
+      "imageKey": "",
+      "ttsText": "Karakalem çizim hangi boyutta bir sanat eseridir?",
+      "options": [
+        "dört boyutlu",
+        "üç boyutlu",
+        "iki boyutlu",
+        "hareketli"
+      ],
+      "correctIndex": 2,
+      "explanation": "Karakalem çizim iki boyutlu bir sanat eseridir."
+    },
+    {
+      "id": "g3_q225",
+      "grade": 3,
+      "subject": "ARTS_MUSIC",
+      "topic": "Sanat Eserleri",
+      "difficulty": "EASY",
+      "questionText": "Baskı hangi boyutta bir sanat eseridir?",
+      "imageKey": "",
+      "ttsText": "Baskı hangi boyutta bir sanat eseridir?",
+      "options": [
+        "üç boyutlu",
+        "hareketli",
+        "dört boyutlu",
+        "iki boyutlu"
+      ],
+      "correctIndex": 3,
+      "explanation": "Baskı iki boyutlu bir sanat eseridir."
+    },
+    {
+      "id": "g3_q226",
+      "grade": 3,
+      "subject": "ARTS_MUSIC",
+      "topic": "Sanat Eserleri",
+      "difficulty": "EASY",
+      "questionText": "Kolaj hangi boyutta bir sanat eseridir?",
+      "imageKey": "",
+      "ttsText": "Kolaj hangi boyutta bir sanat eseridir?",
+      "options": [
+        "hareketli",
+        "üç boyutlu",
+        "iki boyutlu",
+        "dört boyutlu"
+      ],
+      "correctIndex": 2,
+      "explanation": "Kolaj iki boyutlu bir sanat eseridir."
+    },
+    {
+      "id": "g3_q227",
+      "grade": 3,
+      "subject": "ARTS_MUSIC",
+      "topic": "Sanat Eserleri",
+      "difficulty": "EASY",
+      "questionText": "Vazo hangi boyutta bir sanat eseridir?",
+      "imageKey": "",
+      "ttsText": "Vazo hangi boyutta bir sanat eseridir?",
+      "options": [
+        "hareketli",
+        "dört boyutlu",
+        "üç boyutlu",
+        "iki boyutlu"
+      ],
+      "correctIndex": 2,
+      "explanation": "Vazo üç boyutlu bir sanat eseridir."
+    },
+    {
+      "id": "g3_q228",
+      "grade": 3,
+      "subject": "ARTS_MUSIC",
+      "topic": "Sanat Eserleri",
+      "difficulty": "EASY",
+      "questionText": "Kukla hangi boyutta bir sanat eseridir?",
+      "imageKey": "",
+      "ttsText": "Kukla hangi boyutta bir sanat eseridir?",
+      "options": [
+        "hareketli",
+        "iki boyutlu",
+        "dört boyutlu",
+        "üç boyutlu"
+      ],
+      "correctIndex": 3,
+      "explanation": "Kukla üç boyutlu bir sanat eseridir."
+    },
+    {
+      "id": "g3_q229",
+      "grade": 3,
+      "subject": "ARTS_MUSIC",
+      "topic": "Sanat Eserleri",
+      "difficulty": "EASY",
+      "questionText": "Origami hangi boyutta bir sanat eseridir?",
+      "imageKey": "",
+      "ttsText": "Origami hangi boyutta bir sanat eseridir?",
+      "options": [
+        "üç boyutlu",
+        "dört boyutlu",
+        "hareketli",
+        "iki boyutlu"
+      ],
+      "correctIndex": 0,
+      "explanation": "Origami üç boyutlu bir sanat eseridir."
+    },
+    {
+      "id": "g3_q230",
+      "grade": 3,
+      "subject": "ARTS_MUSIC",
+      "topic": "Sanat Eserleri",
+      "difficulty": "EASY",
+      "questionText": "Maske hangi boyutta bir sanat eseridir?",
+      "imageKey": "",
+      "ttsText": "Maske hangi boyutta bir sanat eseridir?",
+      "options": [
+        "hareketli",
+        "üç boyutlu",
+        "dört boyutlu",
+        "iki boyutlu"
+      ],
+      "correctIndex": 1,
+      "explanation": "Maske üç boyutlu bir sanat eseridir."
+    },
+    {
+      "id": "g3_q231",
+      "grade": 3,
+      "subject": "ARTS_MUSIC",
+      "topic": "Görsel Öğeler",
+      "difficulty": "MEDIUM",
+      "questionText": "Bir noktanın hareketiyle oluşan iz hangi görsel sanat öğesidir?",
+      "imageKey": "",
+      "ttsText": "Bir noktanın hareketiyle oluşan iz hangi görsel sanat öğesidir?",
+      "options": [
+        "ışık-gölge",
+        "ton",
+        "çizgi",
+        "doku"
+      ],
+      "correctIndex": 2,
+      "explanation": "Çizgi bu tanıma karşılık gelen görsel öğedir."
+    },
+    {
+      "id": "g3_q232",
+      "grade": 3,
+      "subject": "ARTS_MUSIC",
+      "topic": "Görsel Öğeler",
+      "difficulty": "MEDIUM",
+      "questionText": "Yüzeyin pürüzlü ya da pürüzsüz görünümü hangi görsel sanat öğesidir?",
+      "imageKey": "",
+      "ttsText": "Yüzeyin pürüzlü ya da pürüzsüz görünümü hangi görsel sanat öğesidir?",
+      "options": [
+        "ışık-gölge",
+        "ton",
+        "biçim",
+        "doku"
+      ],
+      "correctIndex": 3,
+      "explanation": "Doku bu tanıma karşılık gelen görsel öğedir."
+    },
+    {
+      "id": "g3_q233",
+      "grade": 3,
+      "subject": "ARTS_MUSIC",
+      "topic": "Görsel Öğeler",
+      "difficulty": "MEDIUM",
+      "questionText": "Parlak ve karanlık alanların birlikte oluşturduğu etki hangi görsel sanat öğesidir?",
+      "imageKey": "",
+      "ttsText": "Parlak ve karanlık alanların birlikte oluşturduğu etki hangi görsel sanat öğesidir?",
+      "options": [
+        "doku",
+        "çizgi",
+        "ışık-gölge",
+        "ton"
+      ],
+      "correctIndex": 2,
+      "explanation": "Işık-gölge bu tanıma karşılık gelen görsel öğedir."
+    },
+    {
+      "id": "g3_q234",
+      "grade": 3,
+      "subject": "ARTS_MUSIC",
+      "topic": "Görsel Öğeler",
+      "difficulty": "MEDIUM",
+      "questionText": "Bir yüzeyin dış sınırlarıyla oluşan görünüm hangi görsel sanat öğesidir?",
+      "imageKey": "",
+      "ttsText": "Bir yüzeyin dış sınırlarıyla oluşan görünüm hangi görsel sanat öğesidir?",
+      "options": [
+        "biçim",
+        "çizgi",
+        "ışık-gölge",
+        "ton"
+      ],
+      "correctIndex": 0,
+      "explanation": "Biçim bu tanıma karşılık gelen görsel öğedir."
+    },
+    {
+      "id": "g3_q235",
+      "grade": 3,
+      "subject": "ARTS_MUSIC",
+      "topic": "Görsel Öğeler",
+      "difficulty": "MEDIUM",
+      "questionText": "Renklerin açık ya da koyu tonlarının dengesi hangi görsel sanat öğesidir?",
+      "imageKey": "",
+      "ttsText": "Renklerin açık ya da koyu tonlarının dengesi hangi görsel sanat öğesidir?",
+      "options": [
+        "ışık-gölge",
+        "biçim",
+        "ton",
+        "doku"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ton bu tanıma karşılık gelen görsel öğedir."
+    },
+    {
+      "id": "g3_q236",
+      "grade": 3,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Toplum Kuralları",
+      "difficulty": "MEDIUM",
+      "questionText": "Eğitim alma için hangi ifade doğrudur?",
+      "imageKey": "",
+      "ttsText": "Eğitim alma için hangi ifade doğrudur?",
+      "options": [
+        "Yalnızca yetişkinlerin hakkıdır",
+        "Her çocuğun hakkıdır",
+        "Sadece okulun hakkıdır",
+        "Hiçbir kişinin hakkı değildir"
+      ],
+      "correctIndex": 1,
+      "explanation": "Eğitim alma herkesin hakkıdır."
+    },
+    {
+      "id": "g3_q237",
+      "grade": 3,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Toplum Kuralları",
+      "difficulty": "MEDIUM",
+      "questionText": "Sağlık hizmeti alma için hangi ifade doğrudur?",
+      "imageKey": "",
+      "ttsText": "Sağlık hizmeti alma için hangi ifade doğrudur?",
+      "options": [
+        "Her insanın hakkıdır",
+        "Sadece okulun hakkıdır",
+        "Yalnızca yetişkinlerin hakkıdır",
+        "Hiçbir kişinin hakkı değildir"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sağlık hizmeti alma herkesin hakkıdır."
+    },
+    {
+      "id": "g3_q238",
+      "grade": 3,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Toplum Kuralları",
+      "difficulty": "MEDIUM",
+      "questionText": "Ailesiyle yaşama için hangi ifade doğrudur?",
+      "imageKey": "",
+      "ttsText": "Ailesiyle yaşama için hangi ifade doğrudur?",
+      "options": [
+        "Çocuğun temel hakkıdır",
+        "Yalnızca yetişkinlerin hakkıdır",
+        "Hiçbir kişinin hakkı değildir",
+        "Sadece okulun hakkıdır"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ailesiyle yaşama herkesin hakkıdır."
+    },
+    {
+      "id": "g3_q239",
+      "grade": 3,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Toplum Kuralları",
+      "difficulty": "EASY",
+      "questionText": "Otobüs hangi ulaşım türüne girer?",
+      "imageKey": "",
+      "ttsText": "Otobüs hangi ulaşım türüne girer?",
+      "options": [
+        "kara ulaşımı",
+        "yer altı ulaşımı",
+        "deniz ulaşımı",
+        "hava ulaşımı"
+      ],
+      "correctIndex": 0,
+      "explanation": "Otobüs, kara ulaşımına aittir."
+    },
+    {
+      "id": "g3_q240",
+      "grade": 3,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Toplum Kuralları",
+      "difficulty": "EASY",
+      "questionText": "Gemi hangi ulaşım türüne girer?",
+      "imageKey": "",
+      "ttsText": "Gemi hangi ulaşım türüne girer?",
+      "options": [
+        "kara ulaşımı",
+        "deniz ulaşımı",
+        "yer altı ulaşımı",
+        "hava ulaşımı"
+      ],
+      "correctIndex": 1,
+      "explanation": "Gemi, deniz ulaşımına aittir."
+    },
+    {
+      "id": "g3_q241",
+      "grade": 3,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Toplum Kuralları",
+      "difficulty": "EASY",
+      "questionText": "Uçak hangi ulaşım türüne girer?",
+      "imageKey": "",
+      "ttsText": "Uçak hangi ulaşım türüne girer?",
+      "options": [
+        "hava ulaşımı",
+        "kara ulaşımı",
+        "deniz ulaşımı",
+        "yer altı ulaşımı"
+      ],
+      "correctIndex": 0,
+      "explanation": "Uçak, hava ulaşımına aittir."
+    },
+    {
+      "id": "g3_q242",
+      "grade": 3,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Toplum Kuralları",
+      "difficulty": "EASY",
+      "questionText": "Tren hangi ulaşım türüne girer?",
+      "imageKey": "",
+      "ttsText": "Tren hangi ulaşım türüne girer?",
+      "options": [
+        "deniz ulaşımı",
+        "yer altı ulaşımı",
+        "kara ulaşımı",
+        "hava ulaşımı"
+      ],
+      "correctIndex": 2,
+      "explanation": "Tren, kara ulaşımına aittir."
+    },
+    {
+      "id": "g3_q243",
+      "grade": 3,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Toplum Kuralları",
+      "difficulty": "EASY",
+      "questionText": "Vapur hangi ulaşım türüne girer?",
+      "imageKey": "",
+      "ttsText": "Vapur hangi ulaşım türüne girer?",
+      "options": [
+        "kara ulaşımı",
+        "deniz ulaşımı",
+        "hava ulaşımı",
+        "yer altı ulaşımı"
+      ],
+      "correctIndex": 1,
+      "explanation": "Vapur, deniz ulaşımına aittir."
+    },
+    {
+      "id": "g3_q244",
+      "grade": 3,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Toplum Kuralları",
+      "difficulty": "EASY",
+      "questionText": "Helikopter hangi ulaşım türüne girer?",
+      "imageKey": "",
+      "ttsText": "Helikopter hangi ulaşım türüne girer?",
+      "options": [
+        "yer altı ulaşımı",
+        "hava ulaşımı",
+        "kara ulaşımı",
+        "deniz ulaşımı"
+      ],
+      "correctIndex": 1,
+      "explanation": "Helikopter, hava ulaşımına aittir."
+    },
+    {
+      "id": "g3_q245",
+      "grade": 3,
+      "subject": "MATH",
+      "topic": "Problem Çözme",
+      "difficulty": "MEDIUM",
+      "questionText": "Bir kutuda 4 kitap var. 8 kutu olduğunda toplam kaç kitap olur?",
+      "imageKey": "",
+      "ttsText": "Bir kutuda 4 kitap var. 8 kutu olduğunda toplam kaç kitap olur?",
+      "options": [
+        "34",
+        "35",
+        "30",
+        "32"
+      ],
+      "correctIndex": 3,
+      "explanation": "Problemi işlem sırasına göre çözdük."
+    },
+    {
+      "id": "g3_q246",
+      "grade": 3,
+      "subject": "MATH",
+      "topic": "Problem Çözme",
+      "difficulty": "MEDIUM",
+      "questionText": "Bir kutuda 6 kitap var. 9 kutu olduğunda toplam kaç kitap olur?",
+      "imageKey": "",
+      "ttsText": "Bir kutuda 6 kitap var. 9 kutu olduğunda toplam kaç kitap olur?",
+      "options": [
+        "54",
+        "52",
+        "57",
+        "56"
+      ],
+      "correctIndex": 0,
+      "explanation": "Problemi işlem sırasına göre çözdük."
+    },
+    {
+      "id": "g3_q247",
+      "grade": 3,
+      "subject": "MATH",
+      "topic": "Problem Çözme",
+      "difficulty": "MEDIUM",
+      "questionText": "Bir kutuda 7 kitap var. 3 kutu olduğunda toplam kaç kitap olur?",
+      "imageKey": "",
+      "ttsText": "Bir kutuda 7 kitap var. 3 kutu olduğunda toplam kaç kitap olur?",
+      "options": [
+        "21",
+        "23",
+        "24",
+        "20"
+      ],
+      "correctIndex": 0,
+      "explanation": "Problemi işlem sırasına göre çözdük."
+    },
+    {
+      "id": "g3_q248",
+      "grade": 3,
+      "subject": "MATH",
+      "topic": "Problem Çözme",
+      "difficulty": "MEDIUM",
+      "questionText": "Bir kutuda 7 kitap var. 10 kutu olduğunda toplam kaç kitap olur?",
+      "imageKey": "",
+      "ttsText": "Bir kutuda 7 kitap var. 10 kutu olduğunda toplam kaç kitap olur?",
+      "options": [
+        "68",
+        "70",
+        "72",
+        "69"
+      ],
+      "correctIndex": 1,
+      "explanation": "Problemi işlem sırasına göre çözdük."
+    },
+    {
+      "id": "g3_q249",
+      "grade": 3,
+      "subject": "MATH",
+      "topic": "Problem Çözme",
+      "difficulty": "MEDIUM",
+      "questionText": "Bir kutuda 6 bilye var. 7 kutu olduğunda toplam kaç bilye olur?",
+      "imageKey": "",
+      "ttsText": "Bir kutuda 6 bilye var. 7 kutu olduğunda toplam kaç bilye olur?",
+      "options": [
+        "40",
+        "42",
+        "43",
+        "44"
+      ],
+      "correctIndex": 1,
+      "explanation": "Problemi işlem sırasına göre çözdük."
+    },
+    {
+      "id": "g3_q250",
+      "grade": 3,
+      "subject": "MATH",
+      "topic": "Problem Çözme",
+      "difficulty": "MEDIUM",
+      "questionText": "Bir kutuda 3 çiçek var. 5 kutu olduğunda toplam kaç çiçek olur?",
+      "imageKey": "",
+      "ttsText": "Bir kutuda 3 çiçek var. 5 kutu olduğunda toplam kaç çiçek olur?",
+      "options": [
+        "16",
+        "18",
+        "14",
+        "15"
+      ],
+      "correctIndex": 3,
+      "explanation": "Problemi işlem sırasına göre çözdük."
+    },
+    {
+      "id": "g3_q251",
+      "grade": 3,
+      "subject": "MATH",
+      "topic": "Problem Çözme",
+      "difficulty": "MEDIUM",
+      "questionText": "Bir kutuda 7 elma var. 2 kutu olduğunda toplam kaç elma olur?",
+      "imageKey": "",
+      "ttsText": "Bir kutuda 7 elma var. 2 kutu olduğunda toplam kaç elma olur?",
+      "options": [
+        "13",
+        "15",
+        "14",
+        "17"
+      ],
+      "correctIndex": 2,
+      "explanation": "Problemi işlem sırasına göre çözdük."
+    },
+    {
+      "id": "g3_q252",
+      "grade": 3,
+      "subject": "MATH",
+      "topic": "Problem Çözme",
+      "difficulty": "MEDIUM",
+      "questionText": "Bir kutuda 7 elma var. 8 kutu olduğunda toplam kaç elma olur?",
+      "imageKey": "",
+      "ttsText": "Bir kutuda 7 elma var. 8 kutu olduğunda toplam kaç elma olur?",
+      "options": [
+        "54",
+        "59",
+        "57",
+        "56"
+      ],
+      "correctIndex": 3,
+      "explanation": "Problemi işlem sırasına göre çözdük."
+    },
+    {
+      "id": "g3_q253",
+      "grade": 3,
+      "subject": "MATH",
+      "topic": "Problem Çözme",
+      "difficulty": "MEDIUM",
+      "questionText": "Bir kutuda 7 kalem var. 3 kutu olduğunda toplam kaç kalem olur?",
+      "imageKey": "",
+      "ttsText": "Bir kutuda 7 kalem var. 3 kutu olduğunda toplam kaç kalem olur?",
+      "options": [
+        "21",
+        "24",
+        "20",
+        "19"
+      ],
+      "correctIndex": 0,
+      "explanation": "Problemi işlem sırasına göre çözdük."
+    },
+    {
+      "id": "g3_q254",
+      "grade": 3,
+      "subject": "MATH",
+      "topic": "Problem Çözme",
+      "difficulty": "MEDIUM",
+      "questionText": "Bir kutuda 3 kalem var. 3 kutu olduğunda toplam kaç kalem olur?",
+      "imageKey": "",
+      "ttsText": "Bir kutuda 3 kalem var. 3 kutu olduğunda toplam kaç kalem olur?",
+      "options": [
+        "11",
+        "8",
+        "9",
+        "7"
+      ],
+      "correctIndex": 2,
+      "explanation": "Problemi işlem sırasına göre çözdük."
+    },
+    {
+      "id": "g3_q255",
+      "grade": 3,
+      "subject": "MATH",
+      "topic": "Problem Çözme",
+      "difficulty": "MEDIUM",
+      "questionText": "Bir kutuda 8 çiçek var. 5 kutu olduğunda toplam kaç çiçek olur?",
+      "imageKey": "",
+      "ttsText": "Bir kutuda 8 çiçek var. 5 kutu olduğunda toplam kaç çiçek olur?",
+      "options": [
+        "41",
+        "40",
+        "38",
+        "39"
+      ],
+      "correctIndex": 1,
+      "explanation": "Problemi işlem sırasına göre çözdük."
+    },
+    {
+      "id": "g3_q256",
+      "grade": 3,
+      "subject": "MATH",
+      "topic": "Problem Çözme",
+      "difficulty": "MEDIUM",
+      "questionText": "Bir kutuda 5 kalem var. 3 kutu olduğunda toplam kaç kalem olur?",
+      "imageKey": "",
+      "ttsText": "Bir kutuda 5 kalem var. 3 kutu olduğunda toplam kaç kalem olur?",
+      "options": [
+        "15",
+        "18",
+        "16",
+        "17"
+      ],
+      "correctIndex": 0,
+      "explanation": "Problemi işlem sırasına göre çözdük."
+    },
+    {
+      "id": "g3_q257",
+      "grade": 3,
+      "subject": "MATH",
+      "topic": "Problem Çözme",
+      "difficulty": "MEDIUM",
+      "questionText": "Bir kutuda 6 çiçek var. 9 kutu olduğunda toplam kaç çiçek olur?",
+      "imageKey": "",
+      "ttsText": "Bir kutuda 6 çiçek var. 9 kutu olduğunda toplam kaç çiçek olur?",
+      "options": [
+        "54",
+        "55",
+        "56",
+        "52"
+      ],
+      "correctIndex": 0,
+      "explanation": "Problemi işlem sırasına göre çözdük."
+    },
+    {
+      "id": "g3_q258",
+      "grade": 3,
+      "subject": "MATH",
+      "topic": "Problem Çözme",
+      "difficulty": "MEDIUM",
+      "questionText": "Bir kutuda 6 çiçek var. 3 kutu olduğunda toplam kaç çiçek olur?",
+      "imageKey": "",
+      "ttsText": "Bir kutuda 6 çiçek var. 3 kutu olduğunda toplam kaç çiçek olur?",
+      "options": [
+        "18",
+        "20",
+        "21",
+        "16"
+      ],
+      "correctIndex": 0,
+      "explanation": "Problemi işlem sırasına göre çözdük."
+    },
+    {
+      "id": "g3_q259",
+      "grade": 3,
+      "subject": "MATH",
+      "topic": "Problem Çözme",
+      "difficulty": "MEDIUM",
+      "questionText": "Bir kutuda 5 elma var. 4 kutu olduğunda toplam kaç elma olur?",
+      "imageKey": "",
+      "ttsText": "Bir kutuda 5 elma var. 4 kutu olduğunda toplam kaç elma olur?",
+      "options": [
+        "20",
+        "22",
+        "18",
+        "23"
+      ],
+      "correctIndex": 0,
+      "explanation": "Problemi işlem sırasına göre çözdük."
+    },
+    {
+      "id": "g3_q260",
+      "grade": 3,
+      "subject": "MATH",
+      "topic": "Problem Çözme",
+      "difficulty": "MEDIUM",
+      "questionText": "Bir kutuda 8 kalem var. 2 kutu olduğunda toplam kaç kalem olur?",
+      "imageKey": "",
+      "ttsText": "Bir kutuda 8 kalem var. 2 kutu olduğunda toplam kaç kalem olur?",
+      "options": [
+        "15",
+        "18",
+        "16",
+        "17"
+      ],
+      "correctIndex": 2,
+      "explanation": "Problemi işlem sırasına göre çözdük."
+    },
+    {
+      "id": "g3_q261",
+      "grade": 3,
+      "subject": "ENGLISH",
+      "topic": "Days",
+      "difficulty": "EASY",
+      "questionText": "'Monday' kelimesinin Türkçe karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'Monday' kelimesinin Türkçe karşılığı nedir?",
+      "options": [
+        "Perşembe",
+        "Pazartesi",
+        "Cumartesi",
+        "Pazar"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Monday' Türkçe'de 'Pazartesi' demektir."
+    },
+    {
+      "id": "g3_q262",
+      "grade": 3,
+      "subject": "ENGLISH",
+      "topic": "Days",
+      "difficulty": "EASY",
+      "questionText": "'Pazartesi' kelimesinin İngilizce karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'Pazartesi' kelimesinin İngilizce karşılığı nedir?",
+      "options": [
+        "Thursday",
+        "Friday",
+        "Monday",
+        "Saturday"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Pazartesi' İngilizce'de 'Monday' demektir."
+    },
+    {
+      "id": "g3_q263",
+      "grade": 3,
+      "subject": "ENGLISH",
+      "topic": "Days",
+      "difficulty": "EASY",
+      "questionText": "'Tuesday' kelimesinin Türkçe karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'Tuesday' kelimesinin Türkçe karşılığı nedir?",
+      "options": [
+        "Cumartesi",
+        "Salı",
+        "Pazartesi",
+        "Perşembe"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Tuesday' Türkçe'de 'Salı' demektir."
+    },
+    {
+      "id": "g3_q264",
+      "grade": 3,
+      "subject": "ENGLISH",
+      "topic": "Days",
+      "difficulty": "EASY",
+      "questionText": "'Salı' kelimesinin İngilizce karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'Salı' kelimesinin İngilizce karşılığı nedir?",
+      "options": [
+        "Wednesday",
+        "Saturday",
+        "Tuesday",
+        "Friday"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Salı' İngilizce'de 'Tuesday' demektir."
+    },
+    {
+      "id": "g3_q265",
+      "grade": 3,
+      "subject": "ENGLISH",
+      "topic": "Days",
+      "difficulty": "EASY",
+      "questionText": "'Wednesday' kelimesinin Türkçe karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'Wednesday' kelimesinin Türkçe karşılığı nedir?",
+      "options": [
+        "Pazar",
+        "Pazartesi",
+        "Çarşamba",
+        "Cumartesi"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Wednesday' Türkçe'de 'Çarşamba' demektir."
+    },
+    {
+      "id": "g3_q266",
+      "grade": 3,
+      "subject": "ENGLISH",
+      "topic": "Days",
+      "difficulty": "EASY",
+      "questionText": "'Çarşamba' kelimesinin İngilizce karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'Çarşamba' kelimesinin İngilizce karşılığı nedir?",
+      "options": [
+        "Thursday",
+        "Sunday",
+        "Wednesday",
+        "Tuesday"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Çarşamba' İngilizce'de 'Wednesday' demektir."
+    },
+    {
+      "id": "g3_q267",
+      "grade": 3,
+      "subject": "ENGLISH",
+      "topic": "Days",
+      "difficulty": "EASY",
+      "questionText": "'Thursday' kelimesinin Türkçe karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'Thursday' kelimesinin Türkçe karşılığı nedir?",
+      "options": [
+        "Çarşamba",
+        "Pazartesi",
+        "Cumartesi",
+        "Perşembe"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Thursday' Türkçe'de 'Perşembe' demektir."
+    },
+    {
+      "id": "g3_q268",
+      "grade": 3,
+      "subject": "ENGLISH",
+      "topic": "Days",
+      "difficulty": "EASY",
+      "questionText": "'Perşembe' kelimesinin İngilizce karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'Perşembe' kelimesinin İngilizce karşılığı nedir?",
+      "options": [
+        "Thursday",
+        "Monday",
+        "Saturday",
+        "Tuesday"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Perşembe' İngilizce'de 'Thursday' demektir."
+    },
+    {
+      "id": "g3_q269",
+      "grade": 3,
+      "subject": "ENGLISH",
+      "topic": "Days",
+      "difficulty": "EASY",
+      "questionText": "'Friday' kelimesinin Türkçe karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'Friday' kelimesinin Türkçe karşılığı nedir?",
+      "options": [
+        "Çarşamba",
+        "Cuma",
+        "Perşembe",
+        "Pazar"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Friday' Türkçe'de 'Cuma' demektir."
+    },
+    {
+      "id": "g3_q270",
+      "grade": 3,
+      "subject": "ENGLISH",
+      "topic": "Days",
+      "difficulty": "EASY",
+      "questionText": "'Cuma' kelimesinin İngilizce karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'Cuma' kelimesinin İngilizce karşılığı nedir?",
+      "options": [
+        "Friday",
+        "Saturday",
+        "Tuesday",
+        "Wednesday"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Cuma' İngilizce'de 'Friday' demektir."
+    },
+    {
+      "id": "g3_q271",
+      "grade": 3,
+      "subject": "ENGLISH",
+      "topic": "Days",
+      "difficulty": "EASY",
+      "questionText": "'Saturday' kelimesinin Türkçe karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'Saturday' kelimesinin Türkçe karşılığı nedir?",
+      "options": [
+        "Pazartesi",
+        "Perşembe",
+        "Cumartesi",
+        "Çarşamba"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Saturday' Türkçe'de 'Cumartesi' demektir."
+    },
+    {
+      "id": "g3_q272",
+      "grade": 3,
+      "subject": "ENGLISH",
+      "topic": "Days",
+      "difficulty": "EASY",
+      "questionText": "'Cumartesi' kelimesinin İngilizce karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'Cumartesi' kelimesinin İngilizce karşılığı nedir?",
+      "options": [
+        "Friday",
+        "Saturday",
+        "Sunday",
+        "Tuesday"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Cumartesi' İngilizce'de 'Saturday' demektir."
+    },
+    {
+      "id": "g3_q273",
+      "grade": 3,
+      "subject": "ENGLISH",
+      "topic": "Days",
+      "difficulty": "EASY",
+      "questionText": "'Sunday' kelimesinin Türkçe karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'Sunday' kelimesinin Türkçe karşılığı nedir?",
+      "options": [
+        "Perşembe",
+        "Çarşamba",
+        "Salı",
+        "Pazar"
+      ],
+      "correctIndex": 3,
+      "explanation": "'Sunday' Türkçe'de 'Pazar' demektir."
+    },
+    {
+      "id": "g3_q274",
+      "grade": 3,
+      "subject": "ENGLISH",
+      "topic": "Days",
+      "difficulty": "EASY",
+      "questionText": "'Pazar' kelimesinin İngilizce karşılığı nedir?",
+      "imageKey": "",
+      "ttsText": "'Pazar' kelimesinin İngilizce karşılığı nedir?",
+      "options": [
+        "Friday",
+        "Sunday",
+        "Wednesday",
+        "Saturday"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Pazar' İngilizce'de 'Sunday' demektir."
+    },
+    {
+      "id": "g3_q275",
+      "grade": 3,
+      "subject": "LIFE_SCIENCE",
+      "topic": "İhtiyaç ve İstek",
+      "difficulty": "EASY",
+      "questionText": "Aşağıdakilerden hangisi temel bir ihtiyaçtır?",
+      "imageKey": "",
+      "ttsText": "Aşağıdakilerden hangisi temel bir ihtiyaçtır?",
+      "options": [
+        "şekerleme",
+        "oyuncak",
+        "su",
+        "süs eşyası"
+      ],
+      "correctIndex": 2,
+      "explanation": "Yaşamımızı sürdürmek için ihtiyacımız olan şeylerdir."
+    },
+    {
+      "id": "g3_q276",
+      "grade": 3,
+      "subject": "LIFE_SCIENCE",
+      "topic": "İhtiyaç ve İstek",
+      "difficulty": "EASY",
+      "questionText": "'Oyuncak' ihtiyaç mıdır, istek midir?",
+      "imageKey": "",
+      "ttsText": "'Oyuncak' ihtiyaç mıdır, istek midir?",
+      "options": [
+        "istek",
+        "ikisi de değil",
+        "hepsi",
+        "ihtiyaç"
+      ],
+      "correctIndex": 0,
+      "explanation": "Yaşam için zorunlu olmayan şeyler istektir."
+    },
+    {
+      "id": "g3_q277",
+      "grade": 3,
+      "subject": "LIFE_SCIENCE",
+      "topic": "İhtiyaç ve İstek",
+      "difficulty": "EASY",
+      "questionText": "'Şekerleme' ihtiyaç mıdır, istek midir?",
+      "imageKey": "",
+      "ttsText": "'Şekerleme' ihtiyaç mıdır, istek midir?",
+      "options": [
+        "istek",
+        "ihtiyaç",
+        "ikisi de değil",
+        "hepsi"
+      ],
+      "correctIndex": 0,
+      "explanation": "Yaşam için zorunlu olmayan şeyler istektir."
+    },
+    {
+      "id": "g3_q278",
+      "grade": 3,
+      "subject": "LIFE_SCIENCE",
+      "topic": "İhtiyaç ve İstek",
+      "difficulty": "EASY",
+      "questionText": "'Video oyunu' ihtiyaç mıdır, istek midir?",
+      "imageKey": "",
+      "ttsText": "'Video oyunu' ihtiyaç mıdır, istek midir?",
+      "options": [
+        "istek",
+        "hepsi",
+        "ikisi de değil",
+        "ihtiyaç"
+      ],
+      "correctIndex": 0,
+      "explanation": "Yaşam için zorunlu olmayan şeyler istektir."
+    },
+    {
+      "id": "g3_q279",
+      "grade": 3,
+      "subject": "LIFE_SCIENCE",
+      "topic": "İhtiyaç ve İstek",
+      "difficulty": "EASY",
+      "questionText": "'Süs eşyası' ihtiyaç mıdır, istek midir?",
+      "imageKey": "",
+      "ttsText": "'Süs eşyası' ihtiyaç mıdır, istek midir?",
+      "options": [
+        "ikisi de değil",
+        "ihtiyaç",
+        "hepsi",
+        "istek"
+      ],
+      "correctIndex": 3,
+      "explanation": "Yaşam için zorunlu olmayan şeyler istektir."
+    },
+    {
+      "id": "g3_q280",
+      "grade": 3,
+      "subject": "LIFE_SCIENCE",
+      "topic": "İhtiyaç ve İstek",
+      "difficulty": "EASY",
+      "questionText": "'Yeni bisiklet' ihtiyaç mıdır, istek midir?",
+      "imageKey": "",
+      "ttsText": "'Yeni bisiklet' ihtiyaç mıdır, istek midir?",
+      "options": [
+        "ikisi de değil",
+        "istek",
+        "hepsi",
+        "ihtiyaç"
+      ],
+      "correctIndex": 1,
+      "explanation": "Yaşam için zorunlu olmayan şeyler istektir."
+    },
+    {
+      "id": "g3_q281",
+      "grade": 3,
+      "subject": "LIFE_SCIENCE",
+      "topic": "İhtiyaç ve İstek",
+      "difficulty": "EASY",
+      "questionText": "'Su' ihtiyaç mıdır, istek midir?",
+      "imageKey": "",
+      "ttsText": "'Su' ihtiyaç mıdır, istek midir?",
+      "options": [
+        "lüks",
+        "hiçbiri",
+        "ihtiyaç",
+        "istek"
+      ],
+      "correctIndex": 2,
+      "explanation": "Yaşamı sürdürmek için gerekli olan şeyler ihtiyaçtır."
+    },
+    {
+      "id": "g3_q282",
+      "grade": 3,
+      "subject": "LIFE_SCIENCE",
+      "topic": "İhtiyaç ve İstek",
+      "difficulty": "EASY",
+      "questionText": "'Yemek' ihtiyaç mıdır, istek midir?",
+      "imageKey": "",
+      "ttsText": "'Yemek' ihtiyaç mıdır, istek midir?",
+      "options": [
+        "lüks",
+        "istek",
+        "ihtiyaç",
+        "hiçbiri"
+      ],
+      "correctIndex": 2,
+      "explanation": "Yaşamı sürdürmek için gerekli olan şeyler ihtiyaçtır."
+    },
+    {
+      "id": "g3_q283",
+      "grade": 3,
+      "subject": "LIFE_SCIENCE",
+      "topic": "İhtiyaç ve İstek",
+      "difficulty": "EASY",
+      "questionText": "'Barınak' ihtiyaç mıdır, istek midir?",
+      "imageKey": "",
+      "ttsText": "'Barınak' ihtiyaç mıdır, istek midir?",
+      "options": [
+        "ihtiyaç",
+        "hiçbiri",
+        "lüks",
+        "istek"
+      ],
+      "correctIndex": 0,
+      "explanation": "Yaşamı sürdürmek için gerekli olan şeyler ihtiyaçtır."
+    },
+    {
+      "id": "g3_q284",
+      "grade": 3,
+      "subject": "LIFE_SCIENCE",
+      "topic": "İhtiyaç ve İstek",
+      "difficulty": "EASY",
+      "questionText": "'Giysi' ihtiyaç mıdır, istek midir?",
+      "imageKey": "",
+      "ttsText": "'Giysi' ihtiyaç mıdır, istek midir?",
+      "options": [
+        "ihtiyaç",
+        "hiçbiri",
+        "lüks",
+        "istek"
+      ],
+      "correctIndex": 0,
+      "explanation": "Yaşamı sürdürmek için gerekli olan şeyler ihtiyaçtır."
+    },
+    {
+      "id": "g3_q285",
+      "grade": 3,
+      "subject": "LIFE_SCIENCE",
+      "topic": "İhtiyaç ve İstek",
+      "difficulty": "EASY",
+      "questionText": "'Sağlık hizmeti' ihtiyaç mıdır, istek midir?",
+      "imageKey": "",
+      "ttsText": "'Sağlık hizmeti' ihtiyaç mıdır, istek midir?",
+      "options": [
+        "lüks",
+        "istek",
+        "hiçbiri",
+        "ihtiyaç"
+      ],
+      "correctIndex": 3,
+      "explanation": "Yaşamı sürdürmek için gerekli olan şeyler ihtiyaçtır."
+    },
+    {
+      "id": "g3_q286",
+      "grade": 3,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Ulusal Bayramlar",
+      "difficulty": "MEDIUM",
+      "questionText": "23 Nisan hangi bayramdır?",
+      "imageKey": "",
+      "ttsText": "23 Nisan hangi bayramdır?",
+      "options": [
+        "Ulusal Egemenlik ve Çocuk Bayramı",
+        "Ramazan Bayramı",
+        "Yılbaşı",
+        "Kurban Bayramı"
+      ],
+      "correctIndex": 0,
+      "explanation": "23 Nisan Ulusal Egemenlik ve Çocuk Bayramı olarak kutlanır."
+    },
+    {
+      "id": "g3_q287",
+      "grade": 3,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Ulusal Bayramlar",
+      "difficulty": "MEDIUM",
+      "questionText": "29 Ekim hangi bayramdır?",
+      "imageKey": "",
+      "ttsText": "29 Ekim hangi bayramdır?",
+      "options": [
+        "Kurban Bayramı",
+        "Yılbaşı",
+        "Ramazan Bayramı",
+        "Cumhuriyet Bayramı"
+      ],
+      "correctIndex": 3,
+      "explanation": "29 Ekim Cumhuriyet Bayramı olarak kutlanır."
+    },
+    {
+      "id": "g3_q288",
+      "grade": 3,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Ulusal Bayramlar",
+      "difficulty": "MEDIUM",
+      "questionText": "19 Mayıs hangi bayramdır?",
+      "imageKey": "",
+      "ttsText": "19 Mayıs hangi bayramdır?",
+      "options": [
+        "Kurban Bayramı",
+        "Atatürk'ü Anma, Gençlik ve Spor Bayramı",
+        "Yılbaşı",
+        "Ramazan Bayramı"
+      ],
+      "correctIndex": 1,
+      "explanation": "19 Mayıs Atatürk'ü Anma, Gençlik ve Spor Bayramı olarak kutlanır."
+    },
+    {
+      "id": "g3_q289",
+      "grade": 3,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Ulusal Bayramlar",
+      "difficulty": "MEDIUM",
+      "questionText": "30 Ağustos hangi bayramdır?",
+      "imageKey": "",
+      "ttsText": "30 Ağustos hangi bayramdır?",
+      "options": [
+        "Yılbaşı",
+        "Zafer Bayramı",
+        "Kurban Bayramı",
+        "Ramazan Bayramı"
+      ],
+      "correctIndex": 1,
+      "explanation": "30 Ağustos Zafer Bayramı olarak kutlanır."
+    },
+    {
+      "id": "g3_q290",
+      "grade": 3,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Ulusal Bayramlar",
+      "difficulty": "MEDIUM",
+      "questionText": "15 Temmuz hangi bayramdır?",
+      "imageKey": "",
+      "ttsText": "15 Temmuz hangi bayramdır?",
+      "options": [
+        "Yılbaşı",
+        "Demokrasi ve Milli Birlik Günü",
+        "Kurban Bayramı",
+        "Ramazan Bayramı"
+      ],
+      "correctIndex": 1,
+      "explanation": "15 Temmuz Demokrasi ve Milli Birlik Günü olarak kutlanır."
+    },
+    {
+      "id": "g3_q291",
+      "grade": 3,
+      "subject": "ARTS_MUSIC",
+      "topic": "Çalgılar",
+      "difficulty": "MEDIUM",
+      "questionText": "Gitar hangi çalgı grubundadır?",
+      "imageKey": "",
+      "ttsText": "Gitar hangi çalgı grubundadır?",
+      "options": [
+        "üflemeli çalgı",
+        "telli çalgı",
+        "yaylı çalgı",
+        "vurmalı çalgı"
+      ],
+      "correctIndex": 1,
+      "explanation": "Gitar telli çalgıdır."
+    },
+    {
+      "id": "g3_q292",
+      "grade": 3,
+      "subject": "ARTS_MUSIC",
+      "topic": "Çalgılar",
+      "difficulty": "MEDIUM",
+      "questionText": "Zurna hangi çalgı grubundadır?",
+      "imageKey": "",
+      "ttsText": "Zurna hangi çalgı grubundadır?",
+      "options": [
+        "üflemeli çalgı",
+        "telli çalgı",
+        "yaylı çalgı",
+        "vurmalı çalgı"
+      ],
+      "correctIndex": 0,
+      "explanation": "Zurna üflemeli çalgıdır."
+    },
+    {
+      "id": "g3_q293",
+      "grade": 3,
+      "subject": "ARTS_MUSIC",
+      "topic": "Çalgılar",
+      "difficulty": "MEDIUM",
+      "questionText": "Def hangi çalgı grubundadır?",
+      "imageKey": "",
+      "ttsText": "Def hangi çalgı grubundadır?",
+      "options": [
+        "üflemeli çalgı",
+        "yaylı çalgı",
+        "vurmalı çalgı",
+        "telli çalgı"
+      ],
+      "correctIndex": 2,
+      "explanation": "Def vurmalı çalgıdır."
+    },
+    {
+      "id": "g3_q294",
+      "grade": 3,
+      "subject": "ARTS_MUSIC",
+      "topic": "Çalgılar",
+      "difficulty": "MEDIUM",
+      "questionText": "Org hangi çalgı grubundadır?",
+      "imageKey": "",
+      "ttsText": "Org hangi çalgı grubundadır?",
+      "options": [
+        "tuşlu çalgı",
+        "üflemeli çalgı",
+        "yaylı çalgı",
+        "telli çalgı"
+      ],
+      "correctIndex": 0,
+      "explanation": "Org tuşlu çalgıdır."
+    },
+    {
+      "id": "g3_q295",
+      "grade": 3,
+      "subject": "ARTS_MUSIC",
+      "topic": "Çalgılar",
+      "difficulty": "MEDIUM",
+      "questionText": "Çello hangi çalgı grubundadır?",
+      "imageKey": "",
+      "ttsText": "Çello hangi çalgı grubundadır?",
+      "options": [
+        "yaylı çalgı",
+        "vurmalı çalgı",
+        "üflemeli çalgı",
+        "telli çalgı"
+      ],
+      "correctIndex": 0,
+      "explanation": "Çello yaylı çalgıdır."
+    },
+    {
+      "id": "g3_q296",
+      "grade": 3,
+      "subject": "ARTS_MUSIC",
+      "topic": "Çalgılar",
+      "difficulty": "MEDIUM",
+      "questionText": "Kanun hangi çalgı grubundadır?",
+      "imageKey": "",
+      "ttsText": "Kanun hangi çalgı grubundadır?",
+      "options": [
+        "yaylı çalgı",
+        "telli çalgı",
+        "üflemeli çalgı",
+        "vurmalı çalgı"
+      ],
+      "correctIndex": 1,
+      "explanation": "Kanun telli çalgıdır."
+    },
+    {
+      "id": "g3_q297",
+      "grade": 3,
+      "subject": "ARTS_MUSIC",
+      "topic": "Nota Süreleri",
+      "difficulty": "MEDIUM",
+      "questionText": "4/4 ölçüde dörtlük nota kaç vuruş alır?",
+      "imageKey": "",
+      "ttsText": "4/4 ölçüde dörtlük nota kaç vuruş alır?",
+      "options": [
+        "2 vuruş",
+        "4 vuruş",
+        "1 vuruş",
+        "yarım vuruş"
+      ],
+      "correctIndex": 2,
+      "explanation": "Dörtlük nota 1 vuruş alır."
+    },
+    {
+      "id": "g3_q298",
+      "grade": 3,
+      "subject": "ARTS_MUSIC",
+      "topic": "Nota Süreleri",
+      "difficulty": "MEDIUM",
+      "questionText": "4/4 ölçüde sekizlik nota kaç vuruş alır?",
+      "imageKey": "",
+      "ttsText": "4/4 ölçüde sekizlik nota kaç vuruş alır?",
+      "options": [
+        "4 vuruş",
+        "2 vuruş",
+        "1 vuruş",
+        "yarım vuruş"
+      ],
+      "correctIndex": 3,
+      "explanation": "Sekizlik nota yarım vuruş alır."
+    },
+    {
+      "id": "g3_q299",
+      "grade": 3,
+      "subject": "ARTS_MUSIC",
+      "topic": "Nota Süreleri",
+      "difficulty": "MEDIUM",
+      "questionText": "4/4 ölçüde yarım nota kaç vuruş alır?",
+      "imageKey": "",
+      "ttsText": "4/4 ölçüde yarım nota kaç vuruş alır?",
+      "options": [
+        "yarım vuruş",
+        "2 vuruş",
+        "1 vuruş",
+        "4 vuruş"
+      ],
+      "correctIndex": 1,
+      "explanation": "Yarım nota 2 vuruş alır."
+    },
+    {
+      "id": "g3_q300",
+      "grade": 3,
+      "subject": "ARTS_MUSIC",
+      "topic": "Nota Süreleri",
+      "difficulty": "MEDIUM",
+      "questionText": "4/4 ölçüde bütün nota kaç vuruş alır?",
+      "imageKey": "",
+      "ttsText": "4/4 ölçüde bütün nota kaç vuruş alır?",
+      "options": [
+        "yarım vuruş",
+        "2 vuruş",
+        "1 vuruş",
+        "4 vuruş"
+      ],
+      "correctIndex": 3,
+      "explanation": "Bütün nota 4 vuruş alır."
+    },
+    {
+      "id": "g3_q301",
+      "grade": 3,
+      "subject": "ARTS_MUSIC",
+      "topic": "Çalgılar",
+      "difficulty": "MEDIUM",
+      "questionText": "Ney hangi çalgı grubundadır?",
+      "imageKey": "",
+      "ttsText": "Ney hangi çalgı grubundadır?",
+      "options": [
+        "üflemeli çalgı",
+        "telli çalgı",
+        "yaylı çalgı",
+        "vurmalı çalgı"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ney üflemeli çalgıdır."
+    },
+    {
+      "id": "g3_q302",
+      "grade": 3,
+      "subject": "ARTS_MUSIC",
+      "topic": "Çalgılar",
+      "difficulty": "MEDIUM",
+      "questionText": "Bendir hangi çalgı grubundadır?",
+      "imageKey": "",
+      "ttsText": "Bendir hangi çalgı grubundadır?",
+      "options": [
+        "vurmalı çalgı",
+        "telli çalgı",
+        "yaylı çalgı",
+        "üflemeli çalgı"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bendir vurmalı çalgıdır."
+    },
+    {
+      "id": "g3_q303",
+      "grade": 3,
+      "subject": "ARTS_MUSIC",
+      "topic": "Sanat Eserleri",
+      "difficulty": "MEDIUM",
+      "questionText": "Mozaik hangi boyutta bir sanat eseridir?",
+      "imageKey": "",
+      "ttsText": "Mozaik hangi boyutta bir sanat eseridir?",
+      "options": [
+        "dört boyutlu",
+        "sadece dijital",
+        "iki boyutlu",
+        "hareketli"
+      ],
+      "correctIndex": 2,
+      "explanation": "Mozaik iki boyutlu bir eserdir."
+    },
+    {
+      "id": "g3_q304",
+      "grade": 3,
+      "subject": "SCIENCE",
+      "topic": "Güneş Sistemi",
+      "difficulty": "MEDIUM",
+      "questionText": "Güneş'e göre birinci gezegen hangisidir?",
+      "imageKey": "",
+      "ttsText": "Güneş'e göre birinci gezegen hangisidir?",
+      "options": [
+        "Mars",
+        "Venüs",
+        "Uranüs",
+        "Merkür"
+      ],
+      "correctIndex": 3,
+      "explanation": "Merkür, Güneş'e göre birinci gezegendir."
+    },
+    {
+      "id": "g3_q305",
+      "grade": 3,
+      "subject": "SCIENCE",
+      "topic": "Güneş Sistemi",
+      "difficulty": "MEDIUM",
+      "questionText": "Güneş'e göre ikinci gezegen hangisidir?",
+      "imageKey": "",
+      "ttsText": "Güneş'e göre ikinci gezegen hangisidir?",
+      "options": [
+        "Jüpiter",
+        "Satürn",
+        "Venüs",
+        "Merkür"
+      ],
+      "correctIndex": 2,
+      "explanation": "Venüs, Güneş'e göre ikinci gezegendir."
+    },
+    {
+      "id": "g3_q306",
+      "grade": 3,
+      "subject": "SCIENCE",
+      "topic": "Güneş Sistemi",
+      "difficulty": "MEDIUM",
+      "questionText": "Güneş'e göre üçüncü gezegen hangisidir?",
+      "imageKey": "",
+      "ttsText": "Güneş'e göre üçüncü gezegen hangisidir?",
+      "options": [
+        "Merkür",
+        "Satürn",
+        "Dünya",
+        "Jüpiter"
+      ],
+      "correctIndex": 2,
+      "explanation": "Dünya, Güneş'e göre üçüncü gezegendir."
+    },
+    {
+      "id": "g3_q307",
+      "grade": 3,
+      "subject": "SCIENCE",
+      "topic": "Güneş Sistemi",
+      "difficulty": "MEDIUM",
+      "questionText": "Güneş'e göre dördüncü gezegen hangisidir?",
+      "imageKey": "",
+      "ttsText": "Güneş'e göre dördüncü gezegen hangisidir?",
+      "options": [
+        "Neptün",
+        "Venüs",
+        "Mars",
+        "Merkür"
+      ],
+      "correctIndex": 2,
+      "explanation": "Mars, Güneş'e göre dördüncü gezegendir."
+    },
+    {
+      "id": "g3_q308",
+      "grade": 3,
+      "subject": "SCIENCE",
+      "topic": "Güneş Sistemi",
+      "difficulty": "MEDIUM",
+      "questionText": "Güneş'e göre beşinci gezegen hangisidir?",
+      "imageKey": "",
+      "ttsText": "Güneş'e göre beşinci gezegen hangisidir?",
+      "options": [
+        "Merkür",
+        "Mars",
+        "Jüpiter",
+        "Satürn"
+      ],
+      "correctIndex": 2,
+      "explanation": "Jüpiter, Güneş'e göre beşinci gezegendir."
+    },
+    {
+      "id": "g3_q309",
+      "grade": 3,
+      "subject": "SCIENCE",
+      "topic": "Güneş Sistemi",
+      "difficulty": "MEDIUM",
+      "questionText": "Güneş'e göre altıncı gezegen hangisidir?",
+      "imageKey": "",
+      "ttsText": "Güneş'e göre altıncı gezegen hangisidir?",
+      "options": [
+        "Satürn",
+        "Uranüs",
+        "Mars",
+        "Neptün"
+      ],
+      "correctIndex": 0,
+      "explanation": "Satürn, Güneş'e göre altıncı gezegendir."
+    },
+    {
+      "id": "g3_q310",
+      "grade": 3,
+      "subject": "SCIENCE",
+      "topic": "Maddenin Halleri",
+      "difficulty": "EASY",
+      "questionText": "Altın hangi madde halindedir?",
+      "imageKey": "",
+      "ttsText": "Altın hangi madde halindedir?",
+      "options": [
+        "hiçbiri",
+        "katı",
+        "sıvı",
+        "gaz"
+      ],
+      "correctIndex": 1,
+      "explanation": "Altın katı haldedir."
+    },
+    {
+      "id": "g3_q311",
+      "grade": 3,
+      "subject": "SCIENCE",
+      "topic": "Maddenin Halleri",
+      "difficulty": "EASY",
+      "questionText": "Sirke hangi madde halindedir?",
+      "imageKey": "",
+      "ttsText": "Sirke hangi madde halindedir?",
+      "options": [
+        "hiçbiri",
+        "sıvı",
+        "katı",
+        "gaz"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sirke sıvı haldedir."
+    },
+    {
+      "id": "g3_q312",
+      "grade": 3,
+      "subject": "SCIENCE",
+      "topic": "Maddenin Halleri",
+      "difficulty": "EASY",
+      "questionText": "Azot hangi madde halindedir?",
+      "imageKey": "",
+      "ttsText": "Azot hangi madde halindedir?",
+      "options": [
+        "hiçbiri",
+        "gaz",
+        "katı",
+        "sıvı"
+      ],
+      "correctIndex": 1,
+      "explanation": "Azot gaz haldedir."
+    },
+    {
+      "id": "g3_q313",
+      "grade": 3,
+      "subject": "SCIENCE",
+      "topic": "Canlılar",
+      "difficulty": "MEDIUM",
+      "questionText": "Yılan hangi sınıfa girer?",
+      "imageKey": "",
+      "ttsText": "Yılan hangi sınıfa girer?",
+      "options": [
+        "amfibi",
+        "memeli",
+        "sürüngen",
+        "kuş"
+      ],
+      "correctIndex": 2,
+      "explanation": "Yılan bir sürüngendir."
+    },
+    {
+      "id": "g3_q314",
+      "grade": 3,
+      "subject": "SCIENCE",
+      "topic": "Canlılar",
+      "difficulty": "MEDIUM",
+      "questionText": "Kurbağa hangi sınıfa girer?",
+      "imageKey": "",
+      "ttsText": "Kurbağa hangi sınıfa girer?",
+      "options": [
+        "memeli",
+        "amfibi",
+        "kuş",
+        "sürüngen"
+      ],
+      "correctIndex": 1,
+      "explanation": "Kurbağa bir amfibidir."
+    },
+    {
+      "id": "g3_q315",
+      "grade": 3,
+      "subject": "SCIENCE",
+      "topic": "Canlılar",
+      "difficulty": "MEDIUM",
+      "questionText": "Kaplumbağa hangi sınıfa girer?",
+      "imageKey": "",
+      "ttsText": "Kaplumbağa hangi sınıfa girer?",
+      "options": [
+        "memeli",
+        "sürüngen",
+        "kuş",
+        "amfibi"
+      ],
+      "correctIndex": 1,
+      "explanation": "Kaplumbağa bir sürüngendir."
+    },
+    {
+      "id": "g3_q316",
+      "grade": 3,
+      "subject": "SCIENCE",
+      "topic": "Canlılar",
+      "difficulty": "MEDIUM",
+      "questionText": "Fok hangi sınıfa girer?",
+      "imageKey": "",
+      "ttsText": "Fok hangi sınıfa girer?",
+      "options": [
+        "memeli",
+        "kuş",
+        "sürüngen",
+        "amfibi"
+      ],
+      "correctIndex": 0,
+      "explanation": "Fok bir memelidir."
+    },
+    {
+      "id": "g3_q317",
+      "grade": 3,
+      "subject": "SCIENCE",
+      "topic": "Canlılar",
+      "difficulty": "MEDIUM",
+      "questionText": "Kartal hangi sınıfa girer?",
+      "imageKey": "",
+      "ttsText": "Kartal hangi sınıfa girer?",
+      "options": [
+        "memeli",
+        "kuş",
+        "amfibi",
+        "sürüngen"
+      ],
+      "correctIndex": 1,
+      "explanation": "Kartal bir kuşdir."
+    },
+    {
+      "id": "g3_q318",
+      "grade": 3,
+      "subject": "SCIENCE",
+      "topic": "Canlılar",
+      "difficulty": "MEDIUM",
+      "questionText": "Sazan hangi sınıfa girer?",
+      "imageKey": "",
+      "ttsText": "Sazan hangi sınıfa girer?",
+      "options": [
+        "memeli",
+        "kuş",
+        "sürüngen",
+        "balık"
+      ],
+      "correctIndex": 3,
+      "explanation": "Sazan bir balıkdir."
+    },
+    {
+      "id": "g3_q319",
+      "grade": 3,
+      "subject": "SCIENCE",
+      "topic": "Canlılar",
+      "difficulty": "MEDIUM",
+      "questionText": "Bitkinin kök kısmı ne işe yarar?",
+      "imageKey": "",
+      "ttsText": "Bitkinin kök kısmı ne işe yarar?",
+      "options": [
+        "ateş yakar",
+        "su ve tuzları emer",
+        "hava almaya yarar",
+        "ses çıkarır"
+      ],
+      "correctIndex": 1,
+      "explanation": "Kök su ve tuzları emer."
+    },
+    {
+      "id": "g3_q320",
+      "grade": 3,
+      "subject": "SCIENCE",
+      "topic": "Canlılar",
+      "difficulty": "MEDIUM",
+      "questionText": "Bitkinin yaprak kısmı ne işe yarar?",
+      "imageKey": "",
+      "ttsText": "Bitkinin yaprak kısmı ne işe yarar?",
+      "options": [
+        "ses çıkarır",
+        "ateş yakar",
+        "besin üretir",
+        "hava almaya yarar"
+      ],
+      "correctIndex": 2,
+      "explanation": "Yaprak besin üretir."
+    },
+    {
+      "id": "g3_q321",
+      "grade": 3,
+      "subject": "SCIENCE",
+      "topic": "Canlılar",
+      "difficulty": "MEDIUM",
+      "questionText": "Bitkinin gövde kısmı ne işe yarar?",
+      "imageKey": "",
+      "ttsText": "Bitkinin gövde kısmı ne işe yarar?",
+      "options": [
+        "bitkiyi taşır",
+        "ateş yakar",
+        "hava almaya yarar",
+        "ses çıkarır"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gövde bitkiyi taşır."
+    },
+    {
+      "id": "g3_q322",
+      "grade": 3,
+      "subject": "SCIENCE",
+      "topic": "Canlılar",
+      "difficulty": "MEDIUM",
+      "questionText": "Bitkinin çiçek kısmı ne işe yarar?",
+      "imageKey": "",
+      "ttsText": "Bitkinin çiçek kısmı ne işe yarar?",
+      "options": [
+        "tohum oluşumunu sağlar",
+        "hava almaya yarar",
+        "ateş yakar",
+        "ses çıkarır"
+      ],
+      "correctIndex": 0,
+      "explanation": "Çiçek tohum oluşumunu sağlar."
+    },
+    {
+      "id": "g3_q323",
+      "grade": 3,
+      "subject": "SCIENCE",
+      "topic": "Işık",
+      "difficulty": "MEDIUM",
+      "questionText": "Cam ışığı nasıl geçirir?",
+      "imageKey": "",
+      "ttsText": "Cam ışığı nasıl geçirir?",
+      "options": [
+        "opak",
+        "saydam",
+        "hiçbiri",
+        "yarı saydam"
+      ],
+      "correctIndex": 1,
+      "explanation": "Cam saydam bir maddedir."
+    },
+    {
+      "id": "g3_q324",
+      "grade": 3,
+      "subject": "SCIENCE",
+      "topic": "Işık",
+      "difficulty": "MEDIUM",
+      "questionText": "Tahta ışığı nasıl geçirir?",
+      "imageKey": "",
+      "ttsText": "Tahta ışığı nasıl geçirir?",
+      "options": [
+        "saydam",
+        "opak",
+        "hiçbiri",
+        "yarı saydam"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tahta opak bir maddedir."
+    },
+    {
+      "id": "g3_q325",
+      "grade": 3,
+      "subject": "SCIENCE",
+      "topic": "Işık",
+      "difficulty": "MEDIUM",
+      "questionText": "Buzlu cam ışığı nasıl geçirir?",
+      "imageKey": "",
+      "ttsText": "Buzlu cam ışığı nasıl geçirir?",
+      "options": [
+        "saydam",
+        "opak",
+        "yarı saydam",
+        "hiçbiri"
+      ],
+      "correctIndex": 2,
+      "explanation": "Buzlu cam yarı saydam bir maddedir."
+    },
+    {
+      "id": "g3_q326",
+      "grade": 3,
+      "subject": "SCIENCE",
+      "topic": "Işık",
+      "difficulty": "MEDIUM",
+      "questionText": "Su ışığı nasıl geçirir?",
+      "imageKey": "",
+      "ttsText": "Su ışığı nasıl geçirir?",
+      "options": [
+        "saydam",
+        "yarı saydam",
+        "opak",
+        "hiçbiri"
+      ],
+      "correctIndex": 0,
+      "explanation": "Su saydam bir maddedir."
+    },
+    {
+      "id": "g3_q327",
+      "grade": 3,
+      "subject": "TURKISH",
+      "topic": "Sözcük Türleri",
+      "difficulty": "EASY",
+      "questionText": "'Mavi' sözcüğü hangi türdendir?",
+      "imageKey": "",
+      "ttsText": "'Mavi' sözcüğü hangi türdendir?",
+      "options": [
+        "zarf",
+        "fiil",
+        "sıfat",
+        "isim"
+      ],
+      "correctIndex": 2,
+      "explanation": "'mavi' bir sıfatdir."
+    },
+    {
+      "id": "g3_q328",
+      "grade": 3,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Toplum Kuralları",
+      "difficulty": "MEDIUM",
+      "questionText": "Belediyenin temel görevi nedir?",
+      "imageKey": "",
+      "ttsText": "Belediyenin temel görevi nedir?",
+      "options": [
+        "Tatil yapmak",
+        "Şehir hizmetlerini sunmak",
+        "Okul açmak",
+        "Ağaç kesmek"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bu bilgi toplum yaşamında önemli bir kuraldır."
+    },
+    {
+      "id": "g3_q329",
+      "grade": 3,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Toplum Kuralları",
+      "difficulty": "MEDIUM",
+      "questionText": "Kütüphanede hangi davranış doğrudur?",
+      "imageKey": "",
+      "ttsText": "Kütüphanede hangi davranış doğrudur?",
+      "options": [
+        "Yiyecek yemek",
+        "Kitapları yere atmak",
+        "Yüksek sesle konuşmak",
+        "Sessiz olmak"
+      ],
+      "correctIndex": 3,
+      "explanation": "Bu bilgi toplum yaşamında önemli bir kuraldır."
+    },
+    {
+      "id": "g3_q330",
+      "grade": 3,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Toplum Kuralları",
+      "difficulty": "MEDIUM",
+      "questionText": "Yaşlılara saygı nasıl gösterilir?",
+      "imageKey": "",
+      "ttsText": "Yaşlılara saygı nasıl gösterilir?",
+      "options": [
+        "Alay ederek",
+        "Yerimizi vererek",
+        "Onlara kaba davranarak",
+        "Görmezden gelerek"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bu bilgi toplum yaşamında önemli bir kuraldır."
+    },
+    {
+      "id": "g3_q331",
+      "grade": 3,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Toplum Kuralları",
+      "difficulty": "MEDIUM",
+      "questionText": "Bayrağa saygı nasıl gösterilir?",
+      "imageKey": "",
+      "ttsText": "Bayrağa saygı nasıl gösterilir?",
+      "options": [
+        "Gülerek",
+        "Yere atarak",
+        "Ayağa kalkarak",
+        "Üzerine oturarak"
+      ],
+      "correctIndex": 2,
+      "explanation": "Bu bilgi toplum yaşamında önemli bir kuraldır."
+    },
+    {
+      "id": "g3_q332",
+      "grade": 3,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Toplum Kuralları",
+      "difficulty": "MEDIUM",
+      "questionText": "Mahallede çevre temizliği kimin sorumluluğundadır?",
+      "imageKey": "",
+      "ttsText": "Mahallede çevre temizliği kimin sorumluluğundadır?",
+      "options": [
+        "Herkesin",
+        "Sadece çocukların",
+        "Sadece belediyenin",
+        "Kimsenin"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bu bilgi toplum yaşamında önemli bir kuraldır."
+    },
+    {
+      "id": "g3_q333",
+      "grade": 3,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Toplum Kuralları",
+      "difficulty": "MEDIUM",
+      "questionText": "Bir hizmetin karşılığında ödenen para neye benzer?",
+      "imageKey": "",
+      "ttsText": "Bir hizmetin karşılığında ödenen para neye benzer?",
+      "options": [
+        "Ücret",
+        "Ceza",
+        "Bağış",
+        "Hediye"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bu bilgi toplum yaşamında önemli bir kuraldır."
+    },
+    {
+      "id": "g3_q334",
+      "grade": 3,
+      "subject": "LIFE_SCIENCE",
+      "topic": "Toplum Kuralları",
+      "difficulty": "MEDIUM",
+      "questionText": "Kişisel bakım hangi alanda önemlidir?",
+      "imageKey": "",
+      "ttsText": "Kişisel bakım hangi alanda önemlidir?",
+      "options": [
+        "Sağlık",
+        "Oyun",
+        "Gösteriş",
+        "Trafik"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bu bilgi toplum yaşamında önemli bir kuraldır."
+    },
+    {
+      "id": "g3_q335",
+      "grade": 3,
+      "subject": "TURKISH",
+      "topic": "Zıt Anlam",
+      "difficulty": "EASY",
+      "questionText": "'Kalın' sözcüğünün zıt anlamlısı hangisidir?",
+      "imageKey": "",
+      "ttsText": "'Kalın' sözcüğünün zıt anlamlısı hangisidir?",
+      "options": [
+        "ince",
+        "geniş",
+        "büyük",
+        "uzun"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Kalın' kelimesinin karşıtı 'ince' kelimesidir."
+    }
+  ]
+}
