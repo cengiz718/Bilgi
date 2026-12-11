@@ -85,9 +85,10 @@ class MainActivity : ComponentActivity() {
                 fontScaleMultiplier = settings.fontScaleMultiplier
             ) {
                 Surface(modifier = Modifier.fillMaxSize(), color = MaterialTheme.colorScheme.background) {
-                    if (!settings.privacyConsentAccepted) {
+                    if (!(consentAccepted ?: settings.privacyConsentAccepted)) {
                         PrivacyConsentOnboarding(
                             onAccept = {
+                                consentAccepted = true
                                 scope.launch { prefs.setPrivacyConsentAccepted(true) }
                             }
                         )
@@ -124,8 +125,7 @@ private fun PrivacyConsentOnboarding(onAccept: () -> Unit) {
         )
         Spacer(modifier = Modifier.height(24.dp))
         Button(
-            onClick = onAccept,
-            modifier = Modifier.adaptiveClickable(onClick = onAccept)
+            onClick = onAccept
         ) {
             Text("Ebeveyn Olarak Onaylıyorum ve Başla")
         }
