@@ -67,6 +67,8 @@ class MainActivity : ComponentActivity() {
             val settings by prefs.settingsFlow.collectAsState(initial = ParentSettings())
             val scope = rememberCoroutineScope()
             var showBreakDialog by remember { mutableStateOf(false) }
+            // Update the onboarding state immediately; DataStore persistence follows asynchronously.
+            var consentAccepted by remember { mutableStateOf<Boolean?>(null) }
 
             // 20-minute gentle break reminder
             LaunchedEffect(Unit) {
